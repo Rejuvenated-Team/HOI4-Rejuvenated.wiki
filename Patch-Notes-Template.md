@@ -19,7 +19,8 @@
 - Localization - In-game text changes.
 
 # PATCH NOTES COPY PASTE
-```**Highlights**
+```
+**Highlights**
 - null
 
 **Additions**
@@ -41,4 +42,5 @@
 - null
 
 **Internal**
-- null```
+- null
+```
