@@ -1,8 +1,8 @@
 **Highlights**
-- null
+- Added Morocco as a starting country.
+- Added states all around the world.
 
 **Additions**
-- Added states all around the world.
 - Added Spanish Morocco and Xikang Clique tags.
 
 **Adjustments**
@@ -16,6 +16,7 @@
 
 **GFX**
 - Replaced VF's Focus Icons.
+- Added a portrait for Muhammad V.
 
 **Localization**
 - Improved Slovak country names.
