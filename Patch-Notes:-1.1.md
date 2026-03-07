@@ -1,5 +1,6 @@
 **Highlights**
 - Overhauled the Brazilian tree.
+- Overhauled the American tree.
 - Added Morocco as a starting country.
 - Added states all around the world.
 
@@ -14,7 +15,7 @@
 - Improved the bookmark selection.
 
 **Bugfixes**
-- null
+- Fixed the German event for the Inner Circle Civil War.
 
 **AI**
 - null
