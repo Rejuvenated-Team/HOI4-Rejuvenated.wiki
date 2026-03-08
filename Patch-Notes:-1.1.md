@@ -1,6 +1,7 @@
 **Highlights**
 - Overhauled the Brazilian tree.
 - Overhauled the American tree.
+- Expanded the Cuban communist path.
 - Added Morocco as a starting country.
 - Added states all around the world.
 
