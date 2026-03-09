@@ -4,6 +4,7 @@
 - Expanded the Cuban communist path.
 - Added Morocco as a starting country.
 - Added states all around the world.
+- Removed Malta, Cyprus, Madagascar, Syria and Lebanon as starting countries.
 
 **Additions**
 - Added Spanish Morocco and Xikang Clique tags.
