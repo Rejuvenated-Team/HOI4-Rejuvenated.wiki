@@ -22,9 +22,6 @@
 - Royal Ordnance Factories focus will be completed if democratic Britain wins the fascist Civil War.
 - Chile will correctly get units if it is deimperialized via game rules.
 
-**AI**
-- null
-
 **GFX**
 - Replaced VF's Focus Icons.
 - Added a portrait for Muhammad V.
