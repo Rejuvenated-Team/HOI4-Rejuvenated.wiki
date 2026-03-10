@@ -16,6 +16,7 @@
 - Egyptian starting leader is now Ahmed Fuad I.
 - Removed the Object to Attaché decision.
 - Improved the bookmark selection.
+- Improved resource distribution.
 
 **Bugfixes**
 - Fixed the German event for the Inner Circle Civil War.
