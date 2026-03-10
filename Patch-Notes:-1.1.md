@@ -3,7 +3,6 @@
 - Overhauled the American tree.
 - Expanded the Cuban communist path.
 - Added Morocco as a starting country.
-- Added states all around the world.
 - Removed Malta, Cyprus, Madagascar, Syria and Lebanon as starting countries.
 
 **Additions**
@@ -11,6 +10,7 @@
 - Added an Illiteracy national spirit to numerous countries such as Liberia and Egypt.
 - Added Ahmed Fuad I as starting country leader and a death event connected with him.
 - Overhauled game rules on the decolonization of the Americas.
+- Added states all around the world.
 
 **Adjustments**
 - Egyptian starting leader is now Ahmed Fuad I.
