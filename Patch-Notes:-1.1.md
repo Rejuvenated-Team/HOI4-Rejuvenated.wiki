@@ -3,7 +3,7 @@
 - Overhauled the American tree.
 - Expanded the Cuban communist path.
 - Added Morocco as a starting country.
-- Removed Malta, Cyprus, Madagascar, Syria and Lebanon as starting countries.
+- Removed Malta, Cyprus, Madagascar, Syria and Lebanon as starting countries. (Temporary for the former 3)
 - Large-scale resource + state adjustments, mostly centered around Africa.
 
 **Additions**
