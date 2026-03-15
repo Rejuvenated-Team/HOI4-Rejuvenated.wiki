@@ -5,6 +5,8 @@
 - Added Morocco as a starting country.
 - Removed Malta, Cyprus, Madagascar, Syria and Lebanon as starting countries. (Temporary for the former 3)
 - Large-scale resource + state adjustments, mostly centered around Africa.
+- Sahara Passages: The Sahara desert is now a bit more interesting!
+- African Resources Overhaul
 
 **Additions**
 - Added Spanish Morocco and Xikang Clique tags.
