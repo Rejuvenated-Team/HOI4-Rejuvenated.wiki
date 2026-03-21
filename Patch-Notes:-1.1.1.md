@@ -10,10 +10,16 @@
 **Bugfixes**
 - null
 
+**AI**
+- null
+
 **GFX**
 - null
 
 **Localization**
+- null
+
+**Internal**
 - null
 
 **Internal**
