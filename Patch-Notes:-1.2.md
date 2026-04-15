@@ -1,19 +1,21 @@
-### **Highlights**
+# **Highlights**
+- Resource & State Updates for:
+* Iraq
+* Iran
+
+## **Additions**
 - null
 
-**Additions**
+## **Adjustments/Tweaks**
 - null
 
-**Adjustments**
+## **Bugfixes**
 - null
 
-**Bugfixes**
+## **AI**
 - null
 
-**AI**
-- null
-
-**GFX**
+## **GFX**
 - null
 
 **Localization**
