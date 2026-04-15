@@ -20,6 +20,7 @@
 * Steady As She Goes branch has been partially refreshed; some focuses were made into events instead.
 * A few small updates for the Fascist & Communist branches.
 * Coastal Defense Ship technology is now enabled.
+* Small new economy-based branch accessible through Democratic & Monarchist paths.
 
 ### Brazil Adjustments:
 * Brazil's "Revolution of 1930" & "Coffee Barons" national spirits have been rebalanced.
