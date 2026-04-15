@@ -2,6 +2,17 @@
 ### Resource & State Updates for:
 * Iraq
 * Iran
+* Afghanistan
+* Turkey
+* Cyprus
+* Greece
+* Bulgaria
+* Romania
+* Mexico
+* Ireland
+* Denmark
+* Luxembourg
+* Portugal
 
 ## **Additions**
 - null
@@ -10,7 +21,7 @@
 - null
 
 ## **Bugfixes**
-- null
+* 
 
 ## **AI**
 - null
