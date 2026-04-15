@@ -1,5 +1,5 @@
 # **Highlights**
-- Resource & State Updates for:
+### Resource & State Updates for:
 * Iraq
 * Iran
 
