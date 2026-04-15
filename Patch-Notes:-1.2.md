@@ -32,7 +32,7 @@
 ## **Adjustments/Tweaks**
 * Performance Enhancements - Xaelor managed to clean up some files, giving the mod a small performance boost.
 * Slight Rebranding - We're dropping the "HOI4" from the mod name, since it's kind of redundant. I've also designed a much nicer new logo, which better captures the spirit of the mod & upcoming content!
-	*The new logo has also been incorporated on the in-game main menu!
+	* The new logo has also been incorporated on the in-game main menu!
 * Limited & Extensive Conscription - Buffed to 3% & 6% recruitable population, respectively.
 
 ## **Bugfixes**
