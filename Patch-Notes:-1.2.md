@@ -2,7 +2,6 @@
 ### Resource & State Updates for:
 * Iraq
 * Iran
-* Afghanistan
 * Turkey
 * Cyprus
 * Greece
@@ -43,8 +42,9 @@
 * Switched Iraq's "Nairn Transport Company" trait to that of a regular transport company (fixes a base-game error).
 * Replaced Turkey's Etibank & Sumerbank traits as a temporary base-game error fix.
 
-## **Detailed State Changes**:
-=Iraq=
+# **Detailed State Changes**:
+
+### Iraq
 *Mosul:
 	*Increased base oil from 8 -> 260. (most oil came from here at the Kirkuk Fields, & it was a lot)
 	*Increased region type from Town -> City.
@@ -58,8 +58,9 @@
 	*Upgraded region type from Wasteland -> Pastoral.
 
 
-=Iran=
+### Iran
 *Note: There weren't resources besides oil historically, at least in commercial quantities. I've already made my own notes about it, & they'll be worked on in the future (largely excavation decisions).
+
 *Khuzestan:
 	*Increased base oil from 28 -> 177.
 *Fars:
@@ -68,12 +69,7 @@
 *Isfahan:
 	*Increased base oil from 12 -> 129.
 
-
-=Afghanistan=
-*Note: Leaving this alone for now. There wasn't commercial mining in 1936, but the area is very resource starved (save for oil), which makes it difficult to simply strip the resources, similar to Iran. Will give some proper solutions consideration going forward. Technically, just like Iran, they had artisanal production, so at least having some can be technically justified.
-
-
-=Turkey=
+### Turkey 
 *Izmit:
 	*Increased base coal from 5 -> 150. (Zonguldak Coal Basin)
 	*Upgraded region type from Rural -> Large Town.
@@ -90,11 +86,11 @@
 	*Upgraded region type from Town -> Large Town.
 
 
-=Cyprus; UK=
+### Cyprus - UK
 *Removed Chromium.
 
 
-=Greece=
+### Greece
 *Attica:
 	*Increased base Chromium from 12 -> 50.
 	*Added 11 base Coal.
@@ -117,8 +113,7 @@
 	*Added +1 Dockyard.
 	*Added +1 Civilian Factory.
 
-
-=Bulgaria=
+### Bulgaria
 *Sofia:
 	*Upgraded region type from City -> Metropolis.
 	*Added 119 base coal.
@@ -130,7 +125,7 @@
 	*Added 5 base Aluminum.
 
 
-=Romania=
+### Romania
 *Transylvania:
 	*Increased base coal from 3 -> 17.
 	*Increased base Steel from 3 -> 9. (Several proxies + Iron)
@@ -141,7 +136,7 @@
 	*Increased base oil from 44 -> 300. (And this is still being very conservative)
 
 
-=Mexico=
+### Mexico
 *Note: Spitballing some of these based on some rough estimates.
 *Coahuila:
 	*Increased base coal from 3 -> 18.
@@ -157,14 +152,14 @@
 *Sonora:
 	*Added 25 base Steel.
 	*Added 40 base Aluminum. (Proxy)
-*Mexico City:
+Mexico City:
 *Note: A lot of resources are centralized here because of oil concessions. The resource rights system is actual trash in implementation.
 	*Upgraded region type from City -> Large City.
 	*Added 67 base Tungsten. (Proxies + Actual Resource)
 	*Increased base Steel from 6 -> 15.
 
 
-=Ireland=
+### Ireland
 *Munster:
 	*Added a Dam (Shannon River's Hydroelectric Scheme).
 	*Upgraded region type from Town -> Large Town.
@@ -174,20 +169,19 @@
 	*Increased base Coal from 1 -> 11.
 	*Removed Steel
 
-
-=Denmark=
+### Denmark
 *Jylland:
 	*Upgraded region type from Rural -> Large City.
 *Sonderjylland:
 	*Upgraded region type from Rural -> Town.
 
 
-=Luxembourg=
+### Luxembourg
 *Upgraded region type from Town -> Large Town.
 *Increased base Steel from 14 -> 239. (Yes it's a lot; I've settled on a number of ~10K annual tons of iron being 1 Steel in-game, with a few exceptions; this doesn't count infrastructure)
 
 
-=Portugal=
+### Portugal
 *Porto:
 	*Upgraded region type from Large Town -> Large City.
 	*Increased base Coal from 2 -> 22.
