@@ -9,7 +9,7 @@
 	* Heavily reworked political branches.
 		* Several Democratic focuses were replaced with events.
 		* Small new economic branch has been added. This is shared between the Democratic branch & the Imperial branch.
-		* Overhauled Monarchist branch.
+		* Overhauled Monarchist branch - It's focuses are now exclusive to monarchy instead of shared with the fascist branch, & have been substantially reworked to provide more & better options.
 		* Completely reworked Fascist branch - It now follows Oswald Mosley's historical ambitions & ideas, such as his economic manifesto, as well as the idea of a European Nation.
 
 * Suez is now back under direct British control.
