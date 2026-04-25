@@ -10,7 +10,7 @@
 		* Several Democratic focuses were replaced with events.
 		* Small new economic branch has been added. This is shared between the Democratic branch & the Imperial branch.
 		* Overhauled Monarchist branch.
-		* Completely reworked Fascist branch.
+		* Completely reworked Fascist branch - It now follows Oswald Mosley's historical ambitions & ideas, such as his economic manifesto, as well as the idea of a European Nation.
 
 * Suez is now back under direct British control.
 * Updated King's Party advisors:
