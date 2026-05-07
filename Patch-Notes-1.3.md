@@ -30,10 +30,10 @@
 		* Royalist Bulldog - Now grants +0.15 daily unaligned support, instead of +0.10.
 	* Updated Oswald Mosley.
 		* Economic Reformer - Now grants +10% factory output (affects country leader trait as well) instead of +5% stability.
-        * Updated Sylvia Pankhurst.
-                * Red Suffragette - Reduced stability penalty from 10% -> 5%, & added +1% recruitable population.
-        * Updated George Orwell.
-                * Socialist Novelist - Reduced daily communism drift from 0.10 -> 0.05, & added +10% stability.
+	* Updated Sylvia Pankhurst.
+		* Red Suffragette - Reduced stability penalty from 10% -> 5%, & added +1% recruitable population.
+	* Updated George Orwell.
+		* Socialist Novelist - Reduced daily communism drift from 0.10 -> 0.05, & added +10% stability.
 		* Unavailable if you choose to follow Moscow (Orwell historically was anti-Stalinist).
 
 * Updated the Scottish Highlands:
