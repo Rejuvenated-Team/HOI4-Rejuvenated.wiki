@@ -13,9 +13,10 @@
 		* Small new economic branch has been added. This is shared between the Democratic branch & the Imperial branch.
 		* Overhauled Monarchist branch - It's focuses are now exclusive to monarchy instead of shared with the fascist branch, & have been substantially reworked to provide more & better options.
 		* Completely reworked Fascist branch - It now follows Oswald Mosley's historical ambitions & ideas, such as his economic manifesto, as well as the idea of a European Nation.
-                * British Communist Alternative branch now gets Spread the Revolution, as well as the ability to ally Japan & the U.S. (if either is communist).
-                * Socialist Science Pool was significantly buffed & can be taken by either alliance path.
-                * 11 new focuses usable by both branches, going into general economics & politics of the historical CPGB.
+		* Overhauled the Communist branch.
+			* British Communist Alternative branch now gets Spread the Revolution, as well as the ability to ally Japan & the U.S. (if either is communist).
+			* Socialist Science Pool was significantly buffed & can be taken by either alliance path.
+			* 11 new focuses usable by both branches, going into general economics & politics of the historical CPGB.
 
 * Suez is now back under direct British control.
 * Updated political advisors:
