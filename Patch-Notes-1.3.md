@@ -21,7 +21,7 @@
 
 * Suez is now back under direct British control.
 * Updated political advisors:
-	* Updated David Lloyd George (Advisor).
+	* Updated David Lloyd George.
 		* New Portrait
 		* Now unlocks via The King's Party focus.
 		* Lower Cost
