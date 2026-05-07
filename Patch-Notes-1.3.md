@@ -17,6 +17,7 @@
 			* British Communist Alternative branch now gets Spread the Revolution, as well as the ability to ally Japan & the U.S. (if either is communist).
 			* Socialist Science Pool was significantly buffed & can be taken by either alliance path.
 			* 11 new focuses usable by both branches, going into general economics & politics of the historical CPGB.
+			* You can now choose to keep your elites instead of forcing them all to retire.
 
 * Suez is now back under direct British control.
 * Updated political advisors:
