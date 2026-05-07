@@ -34,7 +34,7 @@
                 * Red Suffragette - Reduced stability penalty from 10% -> 5%, & added +1% recruitable population.
         * Updated George Orwell.
                 * Socialist Novelist - Reduced daily communism drift from 0.10 -> 0.05, & added +10% stability.
-                * Unavailable if you choose to follow Moscow (Orwell historically was anti-Stalinist).
+		* Unavailable if you choose to follow Moscow (Orwell historically was anti-Stalinist).
 
 * Updated the Scottish Highlands:
 	* Upgraded from Rural -> Town.
