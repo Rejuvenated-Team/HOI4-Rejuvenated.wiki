@@ -38,7 +38,7 @@
 	* Upgraded from Rural -> Town.
 	* Increased Victory Point values of Inverness, Stornoway, Oban, & Scapa Flow (10, 5, 3, & 8, respectively).
 	* Added Wick as a VP (3 value) with a logical level 1 naval base.
-		*This is part of an attempt to make the British a bit harder to capitulate.
+		* This is part of an attempt to make the British a bit harder to capitulate.
 	* Added a level 3 naval base at Inverness.
 	* Added a level 2 naval base at Stornoway.
 	* Extended the Railway from Inverness up to Wick (historical rail lines went up that far; should help with some supply issues).
