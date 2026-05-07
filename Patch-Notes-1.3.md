@@ -7,17 +7,15 @@
 	* Complete rework of the Colonial branches.
 		* Completely yeeted Revisit Colonial Policy (historically the CPGB touted decolonization as an idea, but it was not only unrealistic when they towed the Soviet line, but it's also a gameplay nightmare, especially for players with weaker computers; it also clashes with the premise of "Move to Secure the Dominions".).
                 * Heavily reworked + expanded the Commonwealth branch.
-                * Made fortification it's own branch under Fortify the Empire.
-                       * Many of these focuses were also substantially buffed.
+                * Made fortification it's own branch under Fortify the Empire - Many of these focuses were also substantially buffed.
 	* Heavily reworked political branches.
 		* Several Democratic focuses were replaced with events.
 		* Small new economic branch has been added. This is shared between the Democratic branch & the Imperial branch.
 		* Overhauled Monarchist branch - It's focuses are now exclusive to monarchy instead of shared with the fascist branch, & have been substantially reworked to provide more & better options.
 		* Completely reworked Fascist branch - It now follows Oswald Mosley's historical ambitions & ideas, such as his economic manifesto, as well as the idea of a European Nation.
-                * Overhauled the Communist branch.
-                       * British Communist Alternative branch now gets Spread the Revolution, as well as the ability to ally Japan & the U.S. (if either is communist).
-                       * Socialist Science Pool was significantly buffed & can be taken by either alliance path.
-                       * 11 new focuses usable by both branches, going into general economics & politics of the historical CPGB.
+                * British Communist Alternative branch now gets Spread the Revolution, as well as the ability to ally Japan & the U.S. (if either is communist).
+                * Socialist Science Pool was significantly buffed & can be taken by either alliance path.
+                * 11 new focuses usable by both branches, going into general economics & politics of the historical CPGB.
 
 * Suez is now back under direct British control.
 * Updated political advisors:
