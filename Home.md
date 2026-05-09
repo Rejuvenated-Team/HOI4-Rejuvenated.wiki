@@ -1,1 +1,1 @@
-Welcome to the HOI4-Rejuvinated wiki!
+Welcome to the HOI4-Rejuvenated wiki!
