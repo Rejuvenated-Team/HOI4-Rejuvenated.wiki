@@ -54,3 +54,5 @@
 	* Upgraded from City -> Large City.
 	* Increased Glasgow's VP value from 15 -> 20.
 * Edward VIII can now become a field marshal, following tradition.
+
+###
