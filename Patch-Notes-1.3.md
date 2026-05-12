@@ -55,4 +55,17 @@
 	* Increased Glasgow's VP value from 15 -> 20.
 * Edward VIII can now become a field marshal, following tradition.
 
-###
+### Misc. Adjustments + Fixes
+
+* Fixed broken features from the Czech DLC.
+* Removed a lot of scripted localization (performance improvement.
+
+* Reworked some base-game advisor traits:
+	* Quartermaster General - Now increases building speed for supply-related buildings, as well as a small supply consumption reduction, & reduced supply truck attrition.
+	* Armaments Organizer - Now increases building speed for military factories, while also granting a small boost to factory output.
+	* Fortification Engineer - Reduced Anti-Air construction bonus to 10%, & increased bunker construction speeds by +5% each. Added a bonus to Stronghold Network construction speed.
+	* Captain of Industry - Added bonuses for electrical grids. Replaced bonus to railway construction speed with a small bonus to nuclear reactor construction speed.
+
+* Added new random advisor traits:
+	* Military Industrial Coordinator - Increases the construction speed for military-related buildings (rocket sites, airfields, naval bases, radar, anti-air, etc.)
+	* Naval Enthusiast - Increases construction speed & industrial output of dockyards. Small bonus to naval base construction speed.
