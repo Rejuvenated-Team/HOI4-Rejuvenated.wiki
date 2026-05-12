@@ -65,6 +65,7 @@
 	* Armaments Organizer - Now increases building speed for military factories, while also granting a small boost to factory output.
 	* Fortification Engineer - Reduced Anti-Air construction bonus to 10%, & increased bunker construction speeds by +5% each. Added a bonus to Stronghold Network construction speed.
 	* Captain of Industry - Added bonuses for electrical grids. Replaced bonus to railway construction speed with a small bonus to nuclear reactor construction speed.
+	* Illusive Gentleman - Now provides +1 extra operative slot, & reduces the time that operations take by 10%.
 
 * Added new random advisor traits:
 	* Military Industrial Coordinator - Increases the construction speed for military-related buildings (rocket sites, airfields, naval bases, radar, anti-air, etc.)
