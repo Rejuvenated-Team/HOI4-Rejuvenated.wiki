@@ -1,4 +1,5 @@
 # Highlights
+_Note: Apologies that the tech tree overhaul has been delayed once again. I've been exceedingly busy lately & also semi-burnt out from lack of consistent development help & doing HOI4 for about 5 months straight now, with the vast majority of my hours within those months being dedicated to modding. It's my next biggest priority, but I can't make any promises._
 
 ### UK Overhaul
 * Full Focus Tree Overhaul.
