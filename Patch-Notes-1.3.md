@@ -7,8 +7,8 @@ _Note: Apologies that the tech tree overhaul has been delayed once again. I've b
 		* Quality of Life improvements, as well as a few additional focuses.
 	* Complete rework of the Colonial branches.
 		* Completely yeeted Revisit Colonial Policy (historically the CPGB touted decolonization as an idea, but it was not only unrealistic when they towed the Soviet line, but it's also a gameplay nightmare, especially for players with weaker computers; it also clashes with the premise of "Move to Secure the Dominions".).
-                * Heavily reworked + expanded the Commonwealth branch.
-                * Made fortification it's own branch under Fortify the Empire - Many of these focuses were also substantially buffed.
+		* Heavily reworked + expanded the Commonwealth branch.
+		* Made fortification it's own branch under Fortify the Empire - Many of these focuses were also substantially buffed.
 	* Heavily reworked political branches.
 		* Several Democratic focuses were replaced with events.
 		* Small new economic branch has been added. This is shared between the Democratic branch & the Imperial branch.
