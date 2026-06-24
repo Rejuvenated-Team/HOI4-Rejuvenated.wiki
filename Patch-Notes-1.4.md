@@ -1,7 +1,7 @@
 Placeholder.
 
 ## General Changes
-* New portraits for numerous leaders (Stalin, Hitler, Eamon de Vallera, etc.)
+* New portraits for numerous leaders (Stalin, Hitler, Eamon de Valera, etc.)
 
 
 
