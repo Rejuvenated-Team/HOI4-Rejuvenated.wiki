@@ -1,7 +1,7 @@
 Placeholder.
 
 ## General Changes
-* New portraits for numerous leaders.
+* Numerous portraits have been added!
 * Added in Liu Wenhui to the Sichuan Clique - This is a non-DLC version.
 
 
