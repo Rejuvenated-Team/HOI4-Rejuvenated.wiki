@@ -1,7 +1,8 @@
 Placeholder.
 
 ## General Changes
-* New portraits for numerous leaders (Stalin, Hitler, Eamon de Valera, etc.)
+* New portraits for numerous leaders.
+* Added in Liu Wenhui to the Sichuan Clique - This is a non-DLC version.
 
 
 
