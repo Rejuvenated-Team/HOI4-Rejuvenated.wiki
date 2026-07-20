@@ -1,8 +1,8 @@
-Placeholder.
-
 ## General Changes
-* Numerous portraits have been added!
+* Numerous new portraits have been added!
 * Added in Liu Wenhui to the Sichuan Clique - This is a non-DLC version.
+* Fixed Brazil's missing content.
+* Various tweaks & bugfixes.
 
 
 
