@@ -10,6 +10,6 @@
 # Chinese State Updates
 I spitballed numbers since records are messy & in most cases give either no specific numbers, or a rough estimate.
 * State 325: Yunnan.
-* * Upgraded region type from Town -> City.
-* Increased local supplies from 3 -> 6.
-* Increased based Tungsten from 2 -> 21.
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 3 -> 6.
+  * Increased based Tungsten from 2 -> 21.
