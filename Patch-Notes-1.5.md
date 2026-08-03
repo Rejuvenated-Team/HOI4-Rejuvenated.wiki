@@ -17,3 +17,4 @@ I spitballed numbers since records are messy & in most cases give either no spec
 * State 747: Dali.
   * Upgraded region type from Pastoral -> Rural.
   * Added a base of 7 Tungsten.
+  * Increased local supplies from 0 -> 1.
