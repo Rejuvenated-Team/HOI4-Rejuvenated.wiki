@@ -42,3 +42,19 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Increased local supplies from 0 -> 8.
   * Increased infrastructure from 2 -> 3.
   * Added 9 base Steel (Copper + Manganese Proxy).
+
+* State 1,035: Nanjing
+  * Upgraded region type from Large Town -> Large City.
+  * Increased local supplies from 0 -> 15.
+  * Increased Civilian Factories from 2 - > 3.
+  * Increased infrastructure from 2 -> 3.
+
+* State 594: Nanning
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 1 -> 7.
+  * Removed Chromium.
+  * Increased base Steel from 8 -> 15 (Manganese Proxy).
+  * Increased base Tungsten from 11 -> 17.
+  * Added 1 Military Factory
+  * Added 1 Civilian Factory
+  * Increased Infrastructure from 2 -> 3.
