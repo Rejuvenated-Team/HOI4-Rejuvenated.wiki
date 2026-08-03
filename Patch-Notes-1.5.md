@@ -1,5 +1,5 @@
 # General Changes + Fixes
-* Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types, & added some missing hydroelectric. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer.
+* Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer.
 * Fixed RoC Units that were being started in Sichuan's territory.
 
 
@@ -36,3 +36,9 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Upgraded region type from Town -> Large Town.
   * Increased base Tungsten from 15 -> 25.
   * Increased local supplies from 0 -> 3.
+
+* State 750: Changde
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 8.
+  * Increased infrastructure from 2 -> 3.
+  * Added 5 base Steel (Copper Proxy).
