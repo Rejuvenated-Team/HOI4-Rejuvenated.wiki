@@ -41,4 +41,4 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Upgraded region type from Town -> Large City.
   * Increased local supplies from 0 -> 8.
   * Increased infrastructure from 2 -> 3.
-  * Added 5 base Steel (Copper Proxy).
+  * Added 9 base Steel (Copper + Manganese Proxy).
