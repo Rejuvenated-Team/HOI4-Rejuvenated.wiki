@@ -1,5 +1,6 @@
 # General Changes + Fixes
 * Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types, & added some missing hydroelectric. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer.
+* Fixed RoC Units that were being started in Sichuan's territory.
 
 
 
@@ -18,3 +19,20 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Upgraded region type from Pastoral -> Rural.
   * Added a base of 7 Tungsten.
   * Increased local supplies from 0 -> 1.
+
+* State 600: Jiangxi
+  * Added 37 base Tungsten.
+  * Upgraded region type from Town -> Large Town.
+  * Increased local supplies from 2 -> 5.
+  * Increased infrastructure from 1 -> 2.
+  * Added 1 Military Factory.
+
+* State 602: Hunan
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased base Tungsten from 6 - > 27.
+
+* State 595: Fujian
+  * Upgraded region type from Town -> Large Town.
+  * Increased base Tungsten from 15 -> 25.
+  * Increased local supplies from 0 -> 3.
