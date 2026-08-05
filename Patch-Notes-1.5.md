@@ -61,3 +61,8 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Added 1 Military Factory
   * Added 1 Civilian Factory
   * Increased Infrastructure from 2 -> 3.
+
+* State 603: Guizhou
+  * Removed coal.
+  * Added 7 base Chromium (Nickel Proxy).
+  * Added 10 base Tungsten (Multiple proxies, including Mercury)
