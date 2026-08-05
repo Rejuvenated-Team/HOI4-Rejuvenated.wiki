@@ -82,3 +82,17 @@ I spitballed numbers since records are messy & in most cases give either no spec
 * State 592: Guangzhou
   * Upgraded region type from City -> Metropolis.
   * Increased local supplies from 1 -> 12.
+
+* State 729: Macau
+  * Upgraded region type from Enclave -> Town.
+  * Increased local supplies from 0 -> 3.
+
+* State 326: Hong Kong
+  * Upgraded region type from Large Town -> Large City.
+  * Increased local supplies from 0 -> 15.
+  * Increased infrastructure from 3 -> 4.
+  * Added 1 Civilian Factory.
+
+* State 743: Qingdao
+  * Upgraded region type from Large Town -> City.
+  * Increased local supplies from 0 -> 7.
