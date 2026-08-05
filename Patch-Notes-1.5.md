@@ -3,6 +3,7 @@
 * Fixed RoC Units that were being started in Sichuan's territory.
 * New Portraits:
   * Li Zongren
+  * Eurico Gaspar Dutra
 
 
 
