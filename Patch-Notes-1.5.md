@@ -1,6 +1,8 @@
 # General Changes + Fixes
 * Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer.
 * Fixed RoC Units that were being started in Sichuan's territory.
+* New Portraits:
+  * Li Zongren
 
 
 
