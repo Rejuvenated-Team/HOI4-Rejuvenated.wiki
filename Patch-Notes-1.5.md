@@ -66,3 +66,19 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Removed coal.
   * Added 7 base Chromium (Nickel Proxy).
   * Added 10 base Tungsten (Multiple proxies, including Mercury)
+
+* State 1,037: Chongqing
+  * Added 15 base coal.
+  * Added 5 base aluminum (Zinc Proxy).
+  * Increased local supplies from 0 -> 10.
+  * Upgraded region type from City -> Large City.
+
+* State 599: Guangxi
+  * Upgraded region type from Town -> Large Town.
+  * Increased local supplies from 0 -> 3.
+  * Increased base Chromium from 3 -> 8.
+  * Increased base Tungsten from 15 -> 22 (Multiple Proxies)
+
+* State 592: Guangzhou
+  * Upgraded region type from City -> Metropolis.
+  * Increased local supplies from 1 -> 12.
