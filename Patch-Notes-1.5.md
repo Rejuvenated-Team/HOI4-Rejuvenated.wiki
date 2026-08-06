@@ -1,6 +1,8 @@
 # General Changes + Fixes
 * Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer. Keep in mind that a lot of resources are hazy at best because of how messy things were back then, so I'm loosely spitballing a lot of numbers on resources.
 * Korean State Updates
+* Bhutan State Update
+* Tibetan State Updates
 * Fixed RoC Units that were being started in Sichuan's territory.
 * New Portraits:
   * Li Zongren
@@ -12,7 +14,7 @@
 
 
 
-## Chinese State Updates
+## State Updates
 I spitballed numbers since records are messy & in most cases give either no specific numbers, or a rough estimate.
 * State 325: Yunnan.
   * Upgraded region type from Town -> City.
@@ -205,3 +207,40 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Increased local supplies from 0 -> 8.
   * Increased Infrastructure from 2 -> 3.
   * Added 1 Civilian Factory.
+
+* State 605: Sichuan
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 754: Golog
+  * Upgraded region type from Rural -> Large Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 617: Urumqi
+  * Upgraded region type from Rural -> Town.
+
+* State 756: Jiuquan
+  * Upgraded region type from Wasteland -> Pastoral.
+
+* State 757: Shigatse
+  * Upgraded region type from Rural -> Town.
+  * Increased local supplies from 0 -> 3.
+  * Increased the Victory Point value of Lhasa from 5 -> 8.
+
+* State 601: Kham
+  * Removed oil.
+  * Upgraded region type from Wasteland -> Pastoral.
+
+* State 324: Bhutan
+  * Removed Tungsten.
+  * Added 5 base Steel (Copper + Iron; being generous for gameplay since it wasn't really commercial)
+  * Increased local supplies from 0 -> 3.
+  * Upgraded region type from Town -> Large Town (gameplay; being generous to the poor single-state Bhutan).
+  * Increased Victory Point value (as if it matters here) for Punakha from 3 -> 10.
+
+* State 1,042: Khotan
+  * Upgraded region type from Wasteland -> Pastoral.
+
+* State 619: Yarkand
+  * Upgraded region type from Pastoral -> Town.
+  * Increased local supplies from 0 -> 3.
