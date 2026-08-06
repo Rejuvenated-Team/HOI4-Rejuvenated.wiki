@@ -1,5 +1,6 @@
 # General Changes + Fixes
 * Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer. Keep in mind that a lot of resources are hazy at best because of how messy things were back then, so I'm loosely spitballing a lot of numbers on resources.
+* Korean State Updates
 * Fixed RoC Units that were being started in Sichuan's territory.
 * New Portraits:
   * Li Zongren
@@ -148,6 +149,7 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Added 1 Military Factory.
   * Added a level 2 Airbase.
   * Added 8 base Tungsten.
+  * Added 15 base Coal.
 
 * State 716: Liaoning
   * Upgraded region type from City -> Metropolis.
@@ -157,5 +159,49 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Increased infrastructure from 2 -> 4.
   * Added 1 Civilian Factory.
   * Increased base Coal from 11 -> 44.
-  * Increased base Steel from 27 -> 31.
+  * Increased base Steel from 27 -> 39.
   * Increased base Oil from 3 -> 5.
+
+* State 714: Heilungkiang
+  * Added 36 base Coal.
+  * Upgraded region type from Rural -> Town.
+  * Added 1 Military Factory.
+  * Increased local supplies from 0 -> 3.
+
+* State 610: Jehol
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 1.
+  * Increased base Coal from 1 -> 27.
+
+* State 745: Dairen
+  * Upgraded region type from Large Town -> City.
+  * Increased Victory Point value from 1 -> 3.
+  * Increased local supplies from 0 -> 6.
+
+* State 1,028: Kankyou
+  * Increased local supplies from 0 -> 2.
+  * Increased base Coal from 4 -> 13.
+
+* State 527: Heian-Koukai
+  * Upgraded the region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+  * Added 30 base Coal.
+  * Increased base Steel from 8 -> 17.
+  * Increased base Tungsten from 8 -> 11.
+  * Increased Infrastructure from 2 -> 3.
+  * Added 6 base Aluminum (Zinc Proxy).
+
+* State 525: Keiki
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 9.
+  * Increased Victory Point value of Keijo/Seoul from 3 -> 5.
+  * Increased Infrastructure from 2 -> 3.
+  * Added 1 Civilian Factory.
+  * Added 15 base Steel.
+  * Added 20 base Coal.
+
+* State 1,030: Keishou
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 8.
+  * Increased Infrastructure from 2 -> 3.
+  * Added 1 Civilian Factory.
