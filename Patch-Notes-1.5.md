@@ -131,3 +131,31 @@ I spitballed numbers since records are messy & in most cases give either no spec
   * Increased infrastructure from 2 -> 3.
   * Added 1 Civilian Factory.
   * Added 1 Military Factory.
+
+* State 717: Sungkiang
+  * Added 4 base Tungsten.
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 2.
+  * Added 5 base Steel (Copper Proxy).
+
+* State 328: Kirin
+  * Increased Victory Point value of Hsinking from 1 -> 12.
+  * Increased Victory Point value of Harbin from 1 -> 9.
+  * Upgraded region type from Town -> Metropolis. (Thanks to Harbin & Hsinking)
+  * Increased local supplies from 0 -> 14.
+  * Increased infrastructure from 2 -> 4.
+  * Added 3 Civilian Factories.
+  * Added 1 Military Factory.
+  * Added a level 2 Airbase.
+  * Added 8 base Tungsten.
+
+* State 716: Liaoning
+  * Upgraded region type from City -> Metropolis.
+  * Increased local supplies from 0 -> 15.
+  * Increased Victory Point value of Mukden from 3 -> 10.
+  * Increased Victory Point value of Yingkou from 1 -> 5.
+  * Increased infrastructure from 2 -> 4.
+  * Added 1 Civilian Factory.
+  * Increased base Coal from 11 -> 44.
+  * Increased base Steel from 27 -> 31.
+  * Increased base Oil from 3 -> 5.
