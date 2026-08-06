@@ -291,14 +291,14 @@ I spitballed numbers for Chinese territories since records are messy & in most c
   * Added 17 base Coal.
 
 * State 560: Nikolayevsk
- * Upgraded region type from Rural -> Large Town. (This comes entirely from the one & only city in the region)
- * Removed Steel (migrated to Vladivostok)
- * Added 7 base Coal.
- * Added 4 base Aluminum (Zinc proxy).
- * Increased local supplies from 0 -> 4.
- * Added Nikolayevsk-on-Amur as a Victory Point.
- * Added a level 2 Naval Base to Nikolayevsk-on-Amur.
- * Added 1 Dockyard.
+  * Upgraded region type from Rural -> Large Town. (This comes entirely from the one & only city in the region)
+  * Removed Steel (migrated to Vladivostok)
+  * Added 7 base Coal.
+  * Added 4 base Aluminum (Zinc proxy).
+  * Increased local supplies from 0 -> 4.
+  * Added Nikolayevsk-on-Amur as a Victory Point.
+  * Added a level 2 Naval Base to Nikolayevsk-on-Amur.
+  * Added 1 Dockyard.
 
 * State 637: Kamchatka
   * Upgraded region type from Pastoral -> Rural.
