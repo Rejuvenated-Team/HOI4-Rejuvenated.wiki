@@ -1,5 +1,5 @@
 # General Changes + Fixes
-* Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer.
+* Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer. Keep in mind that a lot of resources are hazy at best because of how messy things were back then, so I'm loosely spitballing a lot of numbers on resources.
 * Fixed RoC Units that were being started in Sichuan's territory.
 * New Portraits:
   * Li Zongren
@@ -33,7 +33,7 @@ I spitballed numbers since records are messy & in most cases give either no spec
 * State 602: Hunan
   * Upgraded region type from Town -> City.
   * Increased local supplies from 0 -> 6.
-  * Increased base Tungsten from 6 - > 27.
+  * Increased base Tungsten from 6 - > 37 (numerous proxies alongside Tungsten itself).
 
 * State 595: Fujian
   * Upgraded region type from Town -> Large Town.
@@ -96,3 +96,38 @@ I spitballed numbers since records are messy & in most cases give either no spec
 * State 743: Qingdao
   * Upgraded region type from Large Town -> City.
   * Increased local supplies from 0 -> 7.
+
+* State 597: Shandong
+  * Added 4 base Tungsten (Molybdenum Proxy).
+
+* State 1,039: Hebei-Chahar
+  * Added 25 base Steel.
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 2.
+
+* State 611: Chahar
+  * Upgraded region type from Pastoral -> Town.
+  * Increased local supplies from 0 -> 3.
+  * Added 13 base Steel.
+
+* State 608: Beiping
+  * Increased local supplies from 0 -> 10.
+  * Added 20 base Steel.
+
+* State 614: Hebei
+  * Added 15 base Steel.
+  * Increased local supplies from 0 -> 2.
+
+* State 607: Henan
+  * Upgraded region type from Town -> Large Town (Zhengzhou & Kaifeng; the rest of the region was very rural)
+  * Added 5 base coal.
+
+* State 615: Shanxi
+  * Upgraded region type from Town -> Metropolis.
+  * Increased local supplies from 0 -> 13.
+  * Increased base Coal from 19 -> 28.
+  * Increased Victory Points value of Taiyuan from 5 -> 15.
+  * Added 3 base Oil.
+  * Increased infrastructure from 2 -> 3.
+  * Added 1 Civilian Factory.
+  * Added 1 Military Factory.
