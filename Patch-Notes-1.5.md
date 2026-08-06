@@ -3,19 +3,25 @@
 * Korean State Updates
 * Bhutan State Update
 * Tibetan State Updates
+* Soviet State Updates - Primarily focused around Asian regions in an attempt to make gameplay in the area a bit less painful & barren in feeling.
 * Fixed RoC Units that were being started in Sichuan's territory.
 * New Portraits:
   * Li Zongren
   * Eurico Gaspar Dutra
 
 
+## Soviet Updates
+* Updated parts of the Soviet focus tree.
+  * Reinforce Eastern Naval Bases now requires 50 days, but also now reflects new state updates in the region (a total of 4 new naval bases, & adding Chukchi Peninsula's as well).
 
 
 
 
 
-## State Updates
-I spitballed numbers since records are messy & in most cases give either no specific numbers, or a rough estimate.
+
+
+## State Update Details
+I spitballed numbers for Chinese territories since records are messy & in most cases give either no specific numbers, or a rough estimate.
 * State 325: Yunnan.
   * Upgraded region type from Town -> City.
   * Increased local supplies from 3 -> 6.
@@ -244,3 +250,63 @@ I spitballed numbers since records are messy & in most cases give either no spec
 * State 619: Yarkand
   * Upgraded region type from Pastoral -> Town.
   * Increased local supplies from 0 -> 3.
+
+* State 408: Vladivostok
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+  * Removed Chromium
+  * Added 20 base Coal.
+  * Added 22 base Steel (migrated from Nikolayevsk + slightly increased).
+
+* State 409: Khabarovsk
+  * Upgraded region type from Rural -> City (combination of Khabarovsk & Sovetskaya Gavan).
+  * Increased Khabarovsk's Victory Point value from 1 -> 3.
+  * Increased local supplies from 0 -> 5.
+  * Removed Chromium
+  * Added 12 base Oil. (All oil was in North Sakhalin, but only about 33% was under concession to Japan, so the rest is being represented here.)
+  * Added Sovetskaya Gavan as a victory point on the coast.
+  * Upgraded the naval base at Sovetskaya Gavan from 1 -> 2.
+  * Added 1 Civilian Factory.
+  * Added 17 base Coal. (Compensating for all North Sakhalin resources belonging to Japan)
+
+* State 655: North Sakhalin
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 2.
+  * Removed Chromium.
+  * Added Okha as a victory point.
+  * Added a level 1 Naval Base to Okha.
+
+* State 537: Karafuto
+  * Upgraded region type from Rural -> Large Town.
+  * Increased local supplies from 0 -> 5.
+  * Increased the Naval Base level from 1 -> 3.
+  * Added 1 base Oil. (They were just barely starting to produce)
+  * Increased base Coal from 2 -> 33. (Massive coal producer)
+
+* State 657: Birobidzhan
+  * Added Birobidzhan as a Victory Point.
+  * Increased local supplies from 0 -> 1.
+  * Upgraded region type from Pastoral -> Rural.
+  * Added 3 base Aluminum (Zinc proxy).
+  * Added 17 base Coal.
+
+* State 560: Nikolayevsk
+ * Upgraded region type from Rural -> Large Town. (This comes entirely from the one & only city in the region)
+ * Removed Steel (migrated to Vladivostok)
+ * Added 7 base Coal.
+ * Added 4 base Aluminum (Zinc proxy).
+ * Increased local supplies from 0 -> 4.
+ * Added Nikolayevsk-on-Amur as a Victory Point.
+ * Added a level 2 Naval Base to Nikolayevsk-on-Amur.
+ * Added 1 Dockyard.
+
+* State 637: Kamchatka
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 2.
+  * Added Petropavlovsk-Kamchatskiy as a Victory Point.
+  * Moved the naval base from province 1823 to Petropavlovsk-Kamchatskiy.
+
+* State 822: Chukotka
+  * Added an airbase.
+  * Added a level 1 Naval base to Anadyr.
+  * Increased local supplies from 0 -> 1.
