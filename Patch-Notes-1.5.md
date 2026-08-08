@@ -5,7 +5,7 @@
 * Korean State Updates
 * Bhutan State Update
 * Tibetan State Updates
-* Soviet State Updates - Primarily focused around Asian regions in an attempt to make gameplay in the area a bit less painful & barren in feeling.
+* Various Soviet Updates - Primarily focused around Asian region states & a variety of additions + tweaks. Check the Soviet Updates section for details.
 * Fixed RoC Units that were being started in Sichuan's territory.
 * New Portraits:
   * Li Zongren
