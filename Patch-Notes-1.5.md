@@ -5,6 +5,7 @@
 * Tibetan State Updates
 * Soviet State Updates - Primarily focused around Asian regions in an attempt to make gameplay in the area a bit less painful & barren in feeling.
 * Fixed RoC Units that were being started in Sichuan's territory.
+* Fixed missing state cores for the RoC in the Sichuan Clique.
 * New Portraits:
   * Li Zongren
   * Eurico Gaspar Dutra
@@ -310,3 +311,7 @@ I spitballed numbers for Chinese territories since records are messy & in most c
   * Added an airbase.
   * Added a level 1 Naval base to Anadyr.
   * Increased local supplies from 0 -> 1.
+
+* State 1,046: Yulin
+  * Transferred from the PRC to Shanxi Clique's ownership for more accurate borders.
+  * Increased local supplies from 0 -> 2.
