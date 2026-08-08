@@ -1,11 +1,12 @@
 # General Changes + Fixes
 * Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer. Keep in mind that a lot of resources are hazy at best because of how messy things were back then, so I'm loosely spitballing a lot of numbers on resources.
+  * Fixed missing state cores for the RoC in the Sichuan Clique.
+  * Transferred Yulin to Shanxi Clique, giving the PRC a more historically accurate starting size.
 * Korean State Updates
 * Bhutan State Update
 * Tibetan State Updates
 * Soviet State Updates - Primarily focused around Asian regions in an attempt to make gameplay in the area a bit less painful & barren in feeling.
 * Fixed RoC Units that were being started in Sichuan's territory.
-* Fixed missing state cores for the RoC in the Sichuan Clique.
 * New Portraits:
   * Li Zongren
   * Eurico Gaspar Dutra
