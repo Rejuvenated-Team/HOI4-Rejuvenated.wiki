@@ -1,16 +1,26 @@
-# General Changes + Fixes
+# General Changes
 * Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer. Keep in mind that a lot of resources are hazy at best because of how messy things were back then, so I'm loosely spitballing a lot of numbers on resources.
-  * Fixed missing state cores for the RoC in the Sichuan Clique.
   * Transferred Yulin to Shanxi Clique, giving the PRC a more historically accurate starting size.
 * Korean State Updates
 * Bhutan State Update
 * Tibetan State Updates
 * Various Soviet Updates - Primarily focused around Asian region states & a variety of additions + tweaks. Check the Soviet Updates section for details.
-* Fixed RoC Units that were being started in Sichuan's territory.
+
 * New Portraits:
   * Li Zongren
   * Eurico Gaspar Dutra
 
+# Fixes
+* Handled various backend fixes that you won't notice.
+* Fixed RoC Units that were being started in Sichuan's territory.
+* Fixed missing state cores for the RoC in the Sichuan Clique.
+* Repaired missing Portuguese decision + event.
+* Removed invalid checks for some Danish focuses.
+* Fixed missing Australian game rules (TAOG)
+* Fixed invalid building slot checks for Indonesia (TAOG)
+* Fixed Siamese invalid focus check.
+* Added lots of missing AI subunit templates.
+* Removed a bunch of broken dynamic focus icons for TOA's shared military tree.
 
 ## Soviet Updates
 * Updated parts of the Soviet focus tree.
