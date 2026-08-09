@@ -6,7 +6,7 @@
 * Tibetan State Updates
 * Various Soviet Updates - Primarily focused around Asian region states & a variety of additions + tweaks. Check the Soviet Updates section for details.
 
-* New Portraits:
+* New Portraits
   * Li Zongren
   * Eurico Gaspar Dutra
 
