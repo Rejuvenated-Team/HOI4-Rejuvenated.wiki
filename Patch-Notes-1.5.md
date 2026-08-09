@@ -21,6 +21,7 @@
 * Fixed Siamese invalid focus check.
 * Added lots of missing AI subunit templates.
 * Removed a bunch of broken dynamic focus icons for TOA's shared military tree.
+* Added missing TAOG technologies.
 
 ## Soviet Updates
 * Updated parts of the Soviet focus tree.
