@@ -25,6 +25,7 @@
 ## Soviet Updates
 * Updated parts of the Soviet focus tree.
   * Reinforce Eastern Naval Bases now requires 50 days, but also now reflects new state updates in the region (a total of 4 new naval bases, & adding Chukchi Peninsula's as well).
+ * Develop the Urals now upgrades state regions as a bonus.
 
 
 
