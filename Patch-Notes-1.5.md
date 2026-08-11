@@ -33,6 +33,7 @@
   * Improve Railway Network - Now requires only 50 days instead of 70.
   * Buffed Finish the Five Year Plan
   * Added a new "Continue Eastern Development" mini-branch - This should help the AI (& players) to get more out of the far-eastern states, including better supply (which should alleviate the region being a slow slog).
+  * Increase Aircraft Production - Buffed from a -5% production cost to a -20% production cost, helping to compensate for being substantially worse.
 
 
 
