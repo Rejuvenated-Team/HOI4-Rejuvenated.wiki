@@ -26,14 +26,16 @@
 
 ## Soviet Updates
 * Localization cleanups/improvements.
-* Many updated focus & idea icons.
+* A variety of updated graphics.
 * Updated parts of the Soviet focus tree.
   * Reinforce Eastern Naval Bases now requires 50 days, but also now reflects new state updates in the region (a total of 4 new naval bases, & adding Chukchi Peninsula's as well).
   * Develop the Urals now upgrades state regions as a bonus.
   * Improve Railway Network - Now requires only 50 days instead of 70.
   * Buffed Finish the Five Year Plan
   * Added a new "Continue Eastern Development" mini-branch - This should help the AI (& players) to get more out of the far-eastern states, including better supply (which should alleviate the region being a slow slog).
-  * Increase Aircraft Production - Buffed from a -5% production cost to a -20% production cost, helping to compensate for being substantially worse.
+  * Increase Aircraft Production - Buffed from a -5% production cost to a -15% production cost, helping to compensate for being the otherwise worse choice. Now you can better choose between a better airforce, & being able to pump out more mediocre planes.
+  * Added a new Gulags branch under NKVD Primacy. Get more out of those lazy rebellious civilians!
+  * Several other/miscellaneous focuses have been added in different areas.
 
 
 
