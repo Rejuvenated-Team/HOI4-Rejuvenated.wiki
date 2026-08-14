@@ -1,30 +1,30 @@
-# General Changes
-* Massive Chinese & Soviet State Updates - Tons of changes across the regions, from southern China & the ports, to the Far Easter Krai, to Soviet Asia, with a few outliers (such as parts of the Urals). Lots of resources were reworked, & the Soviets get some new victory points.
-  * Transferred Yulin to Shanxi Clique, giving the PRC a more historically accurate starting size.
-* Korean State Updates
-* Bhutan State Update
-* Tibetan State Updates
-* Significant Soviet Updates - Primarily focused around Asian region states & a variety of additions + tweaks. Check the Soviet Updates section for details.
+# Highlights
+* Massive State Updates - Most of these are concentrated around Asia & surrounding regions, though a few extend towards Europe. Chinese & Soviet states are most heavily affected. Check the State Update Details section for specific change information.
+* New Portraits
+  * Li Zongren - Will come back to tweak this one later on to fix a handful of issues.
+  * Eurico Gaspar Dutra
+* Soviet Updates - Fairly substantial in nature, & certainly not the end of them. Check out the relevant section below for details.
+
+
+## General/Smaller Changes
 * A few focus tweaks for Cuba - Namely, some focuses have had time required reduced.
 * France has had a few focus changes - The changes are old & poorly documented by the team member who originally did them, so that's about as specific as I can get this time around.
 
-* New Portraits
-  * Li Zongren
-  * Eurico Gaspar Dutra
 
-# Fixes
-* Handled various backend fixes that you won't notice.
-* Fixed a major crash that prevented playing properly as the Soviet Union - Sorry this wasn't noticed before, fellas.
+## Fixes
+* Handled various backend errors that you won't notice.
+* Fixed a major crash that prevented playing properly as the Soviet Union.
 * Fixed RoC Units that were being started in Sichuan's territory.
 * Fixed missing state cores for the RoC in the Sichuan Clique.
 * Repaired missing Portuguese decision + event.
 * Removed invalid checks for some Danish focuses.
 * Fixed missing Australian game rules (TAOG)
 * Fixed invalid building slot checks for Indonesia (TAOG)
-* Fixed Siamese invalid focus check.
+* Fixed Siamese invalid focus check. (TAOG)
 * Added lots of missing AI subunit templates.
 * Removed a bunch of broken dynamic focus icons for TOA's shared military tree.
 * Added missing TAOG technologies.
+
 
 ## Soviet Updates
 * Localization cleanups/improvements.
@@ -51,7 +51,23 @@
 
 
 ## State Update Details
-I spitballed numbers for Chinese territories since records are messy & in most cases give either no specific numbers, or a rough estimate. A lot of Soviet records are also iffy, so I spitballed there as well, though a bit less so.
+Resources in a lot of these regions were anywhere between rough estimates to barely documented, so a lot of numbers got spitballed where relevant. The various Chinese territories benefit the most heavily from these changes, though the Soviets also benefit a bit.
+
+Countries affected:
+  * Chinese Warlords
+  * Korea
+  * Bhutan
+  * Manchuria
+  * Republic of China
+  * United Kingdom (Hong Kong)
+  * Portugal (Macau)
+  * Soviet Union
+  * Tannu Tuva
+  * Tibet
+  * Finland
+
+* Transferred Yulin to Shanxi Clique, giving the PRC a more historically accurate starting size.
+
 * State 325: Yunnan.
   * Upgraded region type from Town -> City.
   * Increased local supplies from 3 -> 6.
