@@ -443,3 +443,7 @@ I spitballed numbers for Chinese territories since records are messy & in most c
 
 * State 654: Oyrot Region
   * Upgraded region type from Wasteland -> Rural.
+
+* State 406: Guryev
+  * Upgraded region type from Wasteland -> Pastoral.
+  * Increased local supplies from 0 -> 1.
