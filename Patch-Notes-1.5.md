@@ -1,5 +1,5 @@
 # General Changes
-* Massive Chinese State Updates - A lot of notable increases, especially in regards to Tungsten, Coal, & Steel. Also upgraded some states' region types. Chinese countries should be more enjoyable to play now, & should be far more rewarding for Japan to conquer. Keep in mind that a lot of resources are hazy at best because of how messy things were back then, so I'm loosely spitballing a lot of numbers on resources.
+* Massive Chinese & Soviet State Updates - Tons of changes across the regions, from southern China & the ports, to the Far Easter Krai, to Soviet Asia, with a few outliers (such as parts of the Urals).
   * Transferred Yulin to Shanxi Clique, giving the PRC a more historically accurate starting size.
 * Korean State Updates
 * Bhutan State Update
