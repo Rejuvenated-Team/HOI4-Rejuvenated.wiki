@@ -344,3 +344,99 @@ I spitballed numbers for Chinese territories since records are messy & in most c
 * State 1,046: Yulin
   * Transferred from the PRC to Shanxi Clique's ownership for more accurate borders.
   * Increased local supplies from 0 -> 2.
+
+* State 561: Amur
+  * Added 7 base Coal.
+  * Added 3 base Steel.
+  * Reduced local supplies from 6 -> 3.
+
+* State 563: Chita
+  * Upgraded region type from Rural -> Large Town.
+  * Increased local supplies from 0 -> 4.
+  * Increased Chita's VP value from 1 -> 2.
+  * Increased base Chromium from 8 -> 10.
+  * Added 26 base Tungsten.
+  * Added 13 base Coal.
+
+* State 564: Buryatia
+  * Upgraded region type from Rural -> City (regional capital/hub).
+  * Increased VP value of Ulan Ude from 2 -> 7.
+  * Increased local supplies from 0 -> 6.
+
+* State 566: Irkutsk
+  * Upgraded region type from Rural -> Town.
+  * Increased local supplies from 0 -> 3.
+  * Added 29 base coal.
+
+* State 573: Zlatoust
+  * Upgraded region type from Pastoral -> Large Town.
+  * Increased base Chromium from 23 -> 30.
+
+* State 398: Perm
+  * Upgraded region type from Rural -> Town.
+  * Added 65 base Chromium. (Vast majority came from here)
+  * Added 16 base Coal.
+  * Added 3 base Oil.
+  * Added 4 base Steel.
+  * Removed aluminum.
+  * Increased local supplies from 0 -> 4.
+
+* State 229: Azerbaijan
+  * Upgraded region type from Large Town -> Metropolis.
+  * Increased local supplies from 7 -> 14.
+
+* State 584: Ashkabad
+  * Upgraded region type from Pastoral -> Large Town.
+  * Increased local supplies from 4 -> 5.
+  * Increased Infrastructure from 1 -> 2.
+  * Added 27 base Oil.
+  * Added 3 base Steel.
+
+* State 830: Bukhara
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 2 -> 5.
+  * Added 20 base Oil.
+
+* State 742: Stalinabad
+  * Upgraded region type from Wasteland -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased infrastructure from 1 -> 2.
+  * Added a Civilian Factory.
+  * Increased Stalinabad's VP value from 1 -> 3.
+  * Added 2 base Oil.
+  * Added 17 base Coal.
+  * Added 3 base Steel.
+  * Added 28 base Tungsten.
+  * Added 15 base Chromium.
+  * Added 14 base Aluminum.
+
+* State 732: Pamir
+  * Upgraded region type from Wasteland -> Pastoral.
+  * Added 1 base Steel.
+  * Increase local supplies from 0 -> 1.
+
+* State 585: Navoi
+  * Removed victory point (city didn't exist until the late 50s).
+  * Increased local supplies from 0 -> 2.
+
+* State 404: Kyzyl Orda
+  * Upgraded region type from Pastoral -> Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 586: Alma-Ata
+  * Upgraded region type from City -> Large City.
+  * Increased local supplies from 2 -> 8.
+  * Increased Alma-Ata's Victory Point value from 3 -> 5.
+  * Added a level 2 Airbase.
+
+* State 329: Aq-Tal
+  * Upgraded region type from Rural -> Large Town.
+  * Increased local supplies from 1 -> 5.
+
+* State 236: Astrakhan
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 7.
+
+* State 111: Uusimaa
+  * Upgraded region type from Large Town -> Large City.
+  * Increased local supplies from 0 -> 15.
