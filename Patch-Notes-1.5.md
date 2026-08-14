@@ -440,3 +440,6 @@ I spitballed numbers for Chinese territories since records are messy & in most c
 * State 111: Uusimaa
   * Upgraded region type from Large Town -> Large City.
   * Increased local supplies from 0 -> 15.
+
+* State 654: Oyrot Region
+  * Upgraded region type from Wasteland -> Rural.
