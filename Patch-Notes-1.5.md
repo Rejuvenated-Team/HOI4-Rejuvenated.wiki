@@ -51,7 +51,7 @@
 
 
 ## State Update Details
-I spitballed numbers for Chinese territories since records are messy & in most cases give either no specific numbers, or a rough estimate.
+I spitballed numbers for Chinese territories since records are messy & in most cases give either no specific numbers, or a rough estimate. A lot of Soviet records are also iffy, so I spitballed there as well, though a bit less so.
 * State 325: Yunnan.
   * Upgraded region type from Town -> City.
   * Increased local supplies from 3 -> 6.
