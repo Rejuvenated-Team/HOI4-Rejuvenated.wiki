@@ -4,7 +4,7 @@
 * Korean State Updates
 * Bhutan State Update
 * Tibetan State Updates
-* Various Soviet Updates - Primarily focused around Asian region states & a variety of additions + tweaks. Check the Soviet Updates section for details.
+* Significant Soviet Updates - Primarily focused around Asian region states & a variety of additions + tweaks. Check the Soviet Updates section for details.
 * A few focus tweaks for Cuba - Namely, some focuses have had time required reduced.
 * France has had a few focus changes - The changes are old & poorly documented by the team member who originally did them, so that's about as specific as I can get this time around.
 
