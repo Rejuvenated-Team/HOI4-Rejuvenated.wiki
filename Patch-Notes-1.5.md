@@ -32,7 +32,7 @@
 * Added a research slot - This is largely for eventual tech tree content & keeping up with other countries that have already had slot increases.
 * Updated parts of the Soviet focus tree.
   * Reinforce Eastern Naval Bases now requires 50 days, but also now reflects new state updates in the region (a total of 4 new naval bases, & adding Chukchi Peninsula's as well).
-  * Develop the Urals now upgrades state regions as a bonus.
+  * Develop the Urals & Eastern Development now upgrades state regions as a bonus.
   * Improve Railway Network - Now requires only 50 days instead of 70.
   * Buffed Finish the Five Year Plan
   * Added a new "Continue Eastern Development" mini-branch - This should help the AI (& players) to get more out of the far-eastern states, including better supply (which should alleviate the region being a slow slog).
