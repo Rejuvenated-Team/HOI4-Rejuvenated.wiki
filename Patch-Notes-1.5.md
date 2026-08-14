@@ -14,7 +14,7 @@
 
 # Fixes
 * Handled various backend fixes that you won't notice.
-* Fixed a major crash that prevented playing as the Soviet Union - This may have some broken localization thanks to it, but it's better than an entirely broken nation.
+* Fixed a major crash that prevented playing properly as the Soviet Union - Sorry this wasn't noticed before, fellas.
 * Fixed RoC Units that were being started in Sichuan's territory.
 * Fixed missing state cores for the RoC in the Sichuan Clique.
 * Repaired missing Portuguese decision + event.
