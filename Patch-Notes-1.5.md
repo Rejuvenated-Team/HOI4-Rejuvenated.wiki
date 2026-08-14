@@ -71,8 +71,9 @@ Countries affected:
   * Bhutan
   * Manchuria
   * Republic of China
-  * United Kingdom (Hong Kong)
+  * United Kingdom (Hong Kong + African Territories)
   * Portugal (Macau)
+  * France (African Territory)
   * Soviet Union
   * Tannu Tuva
   * Tibet
