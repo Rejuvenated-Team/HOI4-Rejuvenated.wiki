@@ -25,6 +25,7 @@
 * Added lots of missing AI subunit templates.
 * Removed a bunch of broken dynamic focus icons for TOA's shared military tree.
 * Added missing TAOG technologies.
+* Fixed the Generic tree's "The Vision of One" focus - Was giving Democratic Idealism by accident.
 
 
 ## Soviet Updates
