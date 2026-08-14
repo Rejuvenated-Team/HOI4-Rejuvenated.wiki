@@ -1,5 +1,5 @@
 # General Changes
-* Massive Chinese & Soviet State Updates - Tons of changes across the regions, from southern China & the ports, to the Far Easter Krai, to Soviet Asia, with a few outliers (such as parts of the Urals).
+* Massive Chinese & Soviet State Updates - Tons of changes across the regions, from southern China & the ports, to the Far Easter Krai, to Soviet Asia, with a few outliers (such as parts of the Urals). Lots of resources were reworked, & the Soviets get some new victory points.
   * Transferred Yulin to Shanxi Clique, giving the PRC a more historically accurate starting size.
 * Korean State Updates
 * Bhutan State Update
