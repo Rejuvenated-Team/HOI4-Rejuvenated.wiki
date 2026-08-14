@@ -5,6 +5,8 @@
 * Bhutan State Update
 * Tibetan State Updates
 * Various Soviet Updates - Primarily focused around Asian region states & a variety of additions + tweaks. Check the Soviet Updates section for details.
+* A few focus tweaks for Cuba - Namely, some focuses have had time required reduced.
+* France has had a few focus changes - The changes are old & poorly documented by the team member who originally did them, so that's about as specific as I can get this time around.
 
 * New Portraits
   * Li Zongren
@@ -27,6 +29,7 @@
 ## Soviet Updates
 * Localization cleanups/improvements.
 * A variety of updated graphics.
+* Added a research slot - This is largely for eventual tech tree content & keeping up with other countries that have already had slot increases.
 * Updated parts of the Soviet focus tree.
   * Reinforce Eastern Naval Bases now requires 50 days, but also now reflects new state updates in the region (a total of 4 new naval bases, & adding Chukchi Peninsula's as well).
   * Develop the Urals now upgrades state regions as a bonus.
@@ -36,6 +39,11 @@
   * Increase Aircraft Production - Buffed from a -5% production cost to a -15% production cost, helping to compensate for being the otherwise worse choice. Now you can better choose between a better airforce, & being able to pump out more mediocre planes.
   * Added a new Gulags branch under NKVD Primacy. Get more out of those lazy rebellious civilians!
   * Several other/miscellaneous focuses have been added in different areas.
+  * Buffed Restore Cossack Units - Grants higher speed & attack for Cavalry units now, making them far more viable long-term.
+  * Military Reorganization - Now grants a small reduction to training time & a small bonus to organization regain.
+  * An Adaptable Army - No longer requires both Rehabilitated Military & Desperate Measures.
+  * Oil Production - Boosted the value for Synthetic Oil gain from +5% -> +10%.
+  * Steel Casting Industry - Slightly boosted the provided Steel from 5 -> 8.
 
 
 
