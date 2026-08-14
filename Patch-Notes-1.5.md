@@ -4,6 +4,7 @@
   * Li Zongren - Will come back to tweak this one later on to fix a handful of issues.
   * Eurico Gaspar Dutra
 * Soviet Updates - Fairly substantial in nature, & certainly not the end of them. Check out the relevant section below for details.
+* Conditional Peace - Details below (Credit to the Millennium Dawn team!)
 
 
 ## General/Smaller Changes
@@ -38,14 +39,24 @@
   * Added a new "Continue Eastern Development" mini-branch - This should help the AI (& players) to get more out of the far-eastern states, including better supply (which should alleviate the region being a slow slog).
   * Increase Aircraft Production - Buffed from a -5% production cost to a -15% production cost, helping to compensate for being the otherwise worse choice. Now you can better choose between a better airforce, & being able to pump out more mediocre planes.
   * Added a new Gulags branch under NKVD Primacy. Get more out of those lazy rebellious civilians!
-  * Several other/miscellaneous focuses have been added in different areas.
   * Buffed Restore Cossack Units - Grants higher speed & attack for Cavalry units now, making them far more viable long-term.
   * Military Reorganization - Now grants a small reduction to training time & a small bonus to organization regain.
   * An Adaptable Army - No longer requires both Rehabilitated Military & Desperate Measures.
   * Oil Production - Boosted the value for Synthetic Oil gain from +5% -> +10%.
   * Steel Casting Industry - Slightly boosted the provided Steel from 5 -> 8.
+* New miscellaneous focuses have been added:
+  * Assembly Line Heavy Tanks
+  * Military Excellence
+  * Deep Operations
+  * Militarized Schools
+  * Socialized Science
+  * Partisan Suppression
 
 
+## Conditional Peace Deals
+Ever been frustrated that the game doesn't allow you to make peace to end a war without total capitulation? Mad that you can't just go to war for a state or two because the U.K. or France happens to own them, & then get out of the greater war with your assets in tact?
+
+Well we've got a solution for you! Courtesy of the kind Millennium Dawn team & the efforts of one of our devs, we've ported a conditional peace feature of theirs & adjusted it for use with Rejuvenated! Now you can experience conditional peace in WW2. Go ahead, club the U.K. over the head for Qatar & Kuwait! Steal that Panama Canal from the U.S. without getting your whole head blown off in the process! There's all sorts of options to experiment with, so check them out when you next start a war. 😄 
 
 
 
