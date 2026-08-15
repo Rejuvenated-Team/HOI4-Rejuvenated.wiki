@@ -1,7 +1,7 @@
 # Highlights
 * Massive State Updates - Most of these are concentrated around Asia & surrounding regions, though a few extend towards Europe. Chinese & Soviet states are most heavily affected. Check the State Update Details section for specific change information.
 * New Portraits
-  * Li Zongren - Will come back to tweak this one later on to fix a handful of issues.
+  * Li Zongren
   * Eurico Gaspar Dutra
 * Soviet Updates - Fairly substantial in nature, & certainly not the end of them. Check out the relevant section below for details.
 * Conditional Peace - Details below (Credit to the Millennium Dawn team!)
