@@ -66,6 +66,8 @@ Well we've got a solution for you! Courtesy of the kind Millennium Dawn team & t
 ## State Update Details
 Resources in a lot of these regions were anywhere between rough estimates to barely documented, so a lot of numbers got spitballed where relevant. The various Chinese territories benefit the most heavily from these changes, though the Soviets also benefit a bit.
 
+Most region types got upgraded as well, largely in an effort to reduce the amount of "worthless" states, especially outside of the core of Europe. Changes are based in the historical regional development of overall regions and/or points of interest (towns, cities, settlements, etc.) at the time of 1936. Bhutan is about the only exception, getting an upgrade solely to make it slightly more playable.
+
 Countries affected (on-map starts):
   * Chinese Warlords
   * Korea
@@ -73,7 +75,7 @@ Countries affected (on-map starts):
   * Manchuria
   * Republic of China
   * United Kingdom (Hong Kong + African Territories)
-  * Portugal (Macau)
+  * Portugal (Macau, Sao Tome)
   * France (African Territory)
   * Soviet Union
   * Tannu Tuva
@@ -541,3 +543,7 @@ Countries affected (on-map starts):
   * Renamed Malabo to Santa Isabel (the historical name for that period).
   * Upgraded region type from Enclave -> Town.
   * Increased local supplies from 0 -> 4.
+
+* State 705: Sao Tome
+  * Upgraded region type from Tiny Island -> Small Island.
+  * Increased local supplies from 0 -> 1.
