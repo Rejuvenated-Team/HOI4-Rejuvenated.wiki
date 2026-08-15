@@ -536,3 +536,8 @@ Countries affected (on-map starts):
 * State 178: Islas Canarias (Canary Islands)
   * Upgraded region type from Small Island -> Rural.
   * Increased local supplies from 0 -> 2.
+
+* State 297: Equatorial Guinea
+  * Renamed Malabo to Santa Isabel (the historical name for that period).
+  * Upgraded region type from Enclave -> Town.
+  * Increased local supplies from 0 -> 4.
