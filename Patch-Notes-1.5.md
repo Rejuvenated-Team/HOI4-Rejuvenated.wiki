@@ -10,6 +10,7 @@
 ## General/Smaller Changes
 * A few focus tweaks for Cuba - Namely, some focuses have had time required reduced.
 * France has had a few focus changes - The changes are old & poorly documented by the team member who originally did them, so that's about as specific as I can get this time around.
+* Turkey has had a few updated focus icons & other small tweaks.
 
 
 ## Fixes
@@ -65,7 +66,7 @@ Well we've got a solution for you! Courtesy of the kind Millennium Dawn team & t
 ## State Update Details
 Resources in a lot of these regions were anywhere between rough estimates to barely documented, so a lot of numbers got spitballed where relevant. The various Chinese territories benefit the most heavily from these changes, though the Soviets also benefit a bit.
 
-Countries affected:
+Countries affected (on-map starts):
   * Chinese Warlords
   * Korea
   * Bhutan
@@ -78,6 +79,9 @@ Countries affected:
   * Tannu Tuva
   * Tibet
   * Finland
+  * Italy (African Territories + Rome)
+  * Egypt
+  * Spain (African Territory + Canary Islands)
 
 * Transferred Yulin to Shanxi Clique, giving the PRC a more historically accurate starting size.
 
@@ -476,3 +480,59 @@ Countries affected:
 * State 406: Guryev
   * Upgraded region type from Wasteland -> Pastoral.
   * Increased local supplies from 0 -> 1.
+
+* State 269: British Somaliland
+  * Upgraded region type from Enclave -> Pastoral.
+  * Increased local supplies from 0 -> 1.
+
+* State 268: Djibouti
+  * Upgraded region type from Enclace -> Rural.
+  * Increased local supplies from 0 -> 1.
+
+* State 844: Jubaland
+  * Upgraded region type from Pastoral -> Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 559: Somaliland
+  * Upgraded region type from Rural -> Large Town.
+  * Increased local supplies from 0 -> 5.
+  * Increased VP value of Mogadiscio from 3 -> 5.
+
+* State 550: Eritrea
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased VP value of Asmara from 3 -> 5.
+
+* State 452: Matrouh
+  * Upgraded region type from Wasteland -> Pastoral.
+
+* State 451: Derna
+  * Upgraded region type from Wasteland -> Rural.
+
+* State 450: Benghasi
+  * Upgraded region type from Wasteland -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 449: El Agheila
+  * Upgraded region type from Wasteland -> Pastoral.
+  * Reduced infrastructure from 2 -> 1.
+  * Increased local supplies from 0 -> 1.
+
+* State 448: Tripoli
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 2: Lazio
+  * Upgraded region type from City -> Metropolis.
+  * Increased local supplies from 0 -> 15.
+
+* State 701: Gambia
+  * Upgraded region type from Enclave -> Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 699: Rio de Oro
+  * Upgraded region type from Wasteland -> Pastoral.
+
+* State 178: Islas Canarias (Canary Islands)
+  * Upgraded region type from Small Island -> Rural.
+  * Increased local supplies from 0 -> 2.
