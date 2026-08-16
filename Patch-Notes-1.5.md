@@ -6,7 +6,7 @@
   * Francisco Morato
 * Soviet Updates - Fairly substantial in nature, & certainly not the end of them. Check out the relevant section below for details.
 * Conditional Peace - Details below (Credit to the Millennium Dawn team!)
-* Updated the Chinese Warlord focus tree (WTT).
+* Did a basic overhaul of the Chinese Warlord focus tree (WTT).
 
 
 ## General/Smaller Changes
