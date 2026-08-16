@@ -57,6 +57,40 @@
   * Partisan Suppression
 
 
+## Chinese Warlord Focus Tree
+Did a little bit of cleanup + general updating here to make them a little comfier & more modernized.
+
+* Cooperation With the Nationalists, Cooperation With the Communists, & Opposition focuses have all been reduced from 70 days to 35 days.
+* Replaced many focus icons with newer/more fitting ones (including from modern Chinese DLC).
+* Focus Changes:
+  * Added "Coastal Economics" as a new focus - Gives 3 dockyards, presuming you have coastal territory.
+  * Added an extra factory to Industrial Investment & Local Arms Production.
+  * Long Term Economic Planning - Grants a wider variety of buffs, now also affecting railroad & infrastructure construction.
+  * Added "Electrification Scheme" as a new focus - Grants a spirit/idea that gives +15% construction speed to both electrical grid types, while also electrifying the state that houses the capitol.
+  * Reduced completion times for Local Arms Development & Heavy Weapons Development.
+  * Added Medical Modernization focus - Grants 2 field hospital research bonuses, as well as an idea/spirit for monthly population & casualty trickleback.
+  * Uplift the Cavalry Regiments - Shortened focus time to 50 days, & now gives it's own unique idea.
+  * Uplift the Mountain Brigades - Shortened focus time to 50 days, & now gives it's own unique idea.
+  * Reduced focus time for Cult of Personality from 70 days to 50 days.
+  * War Taxes - Reduced consumer goods factor from -25% -> -15%, & added a +5% bonus to Military Factory construction speed.
+  * Seek Japanese Support - Reduced focus time from 70 days to 35 days.
+  * Defensive Posture - Now also gives +5% core attack, & +15% construction speed for forts.
+  * Border Clashes With the Nationalists - Reduced focus time from 70 days to 35 days.
+  * Rapid Mobilization - Slightly faster mobilization speed now, with 10% recruitable population factor now added.
+  * Rural Militias - Increased the recruitable population from 1% -> 2.5%. Now also enables building Militia units, & grants +10% to Militia organization.
+  * Public Works - Removed. Effects rolled into Long Term Economic Planning.
+  * Labor Reform - Now part of the industrial branch. Also buffed to give +3% more factory output, & +15% free repair speed.
+  * Embrace the Opium Trade - Now gives a -10% stability penalty. Opium has consequences.
+  * Communist Administrators - Gives a unique idea that grants more political power gain, daily communist support, & communist diplomatic acceptance.
+  * Ideological Education - Boosted the daily communism gain slightly, & added +1% research speed for fun.
+  * Land Redistribution - Now adds +2 building slots per state instead of +1.
+  * Cross Border Raids + Anti-Opposition Campaigns - Reduced focus times from 70 days to 50 days.
+  * Root Out Corruption - Now gives +150pp.
+  * Land Reform - Effects now mirror Land Redistribution.
+  * Technological Cooperation - Reduced focus time from 70 days to 35 days.
+  * Reform the Administration - Now provides a unique idea that gives weekly stability, political power, & ideology drift defense.
+
+
 ## Conditional Peace Deals
 Ever been frustrated that the game doesn't allow you to make peace to end a war without total capitulation? Mad that you can't just go to war for a state or two because the U.K. or France happens to own them, & then get out of the greater war with your assets in tact?
 
