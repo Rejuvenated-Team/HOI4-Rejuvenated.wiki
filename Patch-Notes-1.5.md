@@ -3,6 +3,7 @@
 * New Portraits
   * Li Zongren
   * Eurico Gaspar Dutra
+  * Francisco Morato
 * Soviet Updates - Fairly substantial in nature, & certainly not the end of them. Check out the relevant section below for details.
 * Conditional Peace - Details below (Credit to the Millennium Dawn team!)
 
