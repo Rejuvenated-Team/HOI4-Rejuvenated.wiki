@@ -58,7 +58,7 @@
 
 
 ## Chinese Warlord Focus Tree
-Did a little bit of cleanup + general updating here to make them a little comfier & more modernized.
+Did a little bit of cleanup + general updating here to make them a little comfier & more modernized. The base tree was largely fine, but it was definitely outdated. A lot of focuses were too long or simply gave iffy rewards, & the GFX were quite old.
 
 * Cooperation With the Nationalists, Cooperation With the Communists, & Opposition focuses have all been reduced from 70 days to 35 days.
 * Replaced many focus icons with newer/more fitting ones (including from modern Chinese DLC).
