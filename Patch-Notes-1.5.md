@@ -60,9 +60,9 @@
 ## Chinese Warlord Focus Tree
 Did a little bit of cleanup + general updating here to make them a little comfier & more modernized. The base tree was largely fine, but it was definitely outdated. A lot of focuses were too long or simply gave iffy rewards, & the GFX were quite old.
 
-* Cooperation With the Nationalists, Cooperation With the Communists, & Opposition focuses have all been reduced from 70 days to 35 days.
 * Replaced many focus icons with newer/more fitting ones (including from modern Chinese DLC).
 * Focus Changes:
+  * Cooperation With the Nationalists, Cooperation With the Communists, & Opposition focuses have all been reduced from 70 days to 35 days.
   * Added "Coastal Economics" as a new focus - Gives 3 dockyards, presuming you have coastal territory.
   * Added an extra factory to Industrial Investment & Local Arms Production.
   * Long Term Economic Planning - Grants a wider variety of buffs, now also affecting railroad & infrastructure construction.
