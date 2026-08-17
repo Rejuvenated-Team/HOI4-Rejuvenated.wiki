@@ -15,6 +15,7 @@
 * France has had a few focus changes - The changes are old & poorly documented by the team member who originally did them, so that's about as specific as I can get this time around.
 * Turkey has had a few updated focus icons & other small tweaks.
 * Turned Bai Chongxi from a generic Navy Chief for China & Guangxi, into a more historically accurate Army Chief as a Maneuvers genius. Similarly, I leveled him up as a general & gave some more fitting traits.
+* Increased Li Zongren's levels to better match his capabilities.
 
 
 ## Fixes
