@@ -4,7 +4,7 @@
   * Li Zongren
   * Eurico Gaspar Dutra
   * Francisco Morato
-  * Bai Chongxi - Poor dude had no proper portrait at all, was incorrectly labeled as a naval leader, & has two separate portrait portrayals between China & Guangxi. Paradox, the heck were you on when you made WTT?
+  * Bai Chongxi - Poor dude had no proper portrait at all, was incorrectly labeled as a naval leader, & has two separate portrait portrayals between China & Guangxi. Paradox, the heck were you on when you made WTT? Might make him a possible country leader, at least for the GXC, because of how happy I am about how his portrait turned out.
 * Soviet Updates - Fairly substantial in nature, & certainly not the end of them. Check out the relevant section below for details.
 * Conditional Peace - Details below (Credit to the Millennium Dawn team!)
 * Did a basic overhaul of the Chinese Warlord focus tree (WTT).
