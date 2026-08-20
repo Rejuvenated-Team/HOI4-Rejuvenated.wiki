@@ -5,6 +5,7 @@
   * Eurico Gaspar Dutra
   * Francisco Morato
   * Bai Chongxi - Poor dude had no proper portrait at all, was incorrectly labeled as a naval leader, & has two separate portrait portrayals between China & Guangxi. Paradox, the heck were you on when you made WTT? Might make him a possible country leader, at least for the GXC, because of how happy I am about how his portrait turned out.
+  * Chen Jitang - Non-DLC version. Also more accurate than Paradox' own.
 * Soviet Updates - Fairly substantial in nature, & certainly not the end of them. Check out the relevant section below for details.
 * Conditional Peace - Details below (Credit to the Millennium Dawn team!)
 * Did a basic overhaul of the Chinese Warlord focus tree (WTT).
@@ -16,6 +17,8 @@
 * Turkey has had a few updated focus icons & other small tweaks.
 * Turned Bai Chongxi from a generic Navy Chief for China & Guangxi, into a more historically accurate Army Chief as a Maneuvers genius. Similarly, I leveled him up as a general & gave some more fitting traits.
 * Increased Li Zongren's levels to better match his capabilities.
+* Made Chen Jitang a field marshal under Rejuvenated WTT content. Army chief version now mirrors Republic of China's version. If we add our own Guandong, he'll be transferred there.
+* Improved Guangxi Clique's army - Divisions are now 10 battalions, with a total of 9 divisions added. Fielded manpower & division organization is much closer now to where it should be for the combined forces of Guandong & Guangxi.
 
 
 ## Fixes
