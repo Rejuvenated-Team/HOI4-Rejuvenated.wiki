@@ -5,4 +5,4 @@
   * William Friedman - Intelligence advisor for the USA.
   * Elizabeth Friedman - Intelligence advisor for the USA.
   * Vojtech Tuka - Advisor + General for Slovakia.
-  * 
+  * Jan Ursiny - Leader + Advisor for Slovakia.
