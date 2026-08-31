@@ -6,3 +6,4 @@
   * Elizabeth Friedman - Intelligence advisor for the USA.
   * Vojtech Tuka - Advisor + General for Slovakia.
   * Jan Ursiny - Leader + Advisor for Slovakia.
+  * Karol Smidke - Slovakian communist politician; Leader + Advisor
