@@ -8,6 +8,7 @@
   * Jan Ursiny - Leader + Advisor for Slovakia.
   * Karol Smidke - Slovakian communist politician; Leader + Advisor
   * Chiang Kai Shek - Beautiful new portrait by Xixzru.
+  * Rudolf Viest - Slovokian military officer & a chief leader of the uprising.
 * Updated Portraits:
   * Liu Wenhui - Updated the original one I did. Shading, lighting, & various outlines have been substantially improved.
   * Mario Garcia Menocal - Added missing blush, updated lighting/shading, cleaned up the outfit, improved some outlines.
