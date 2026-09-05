@@ -9,10 +9,12 @@
   * Karol Smidke - Slovakian communist politician; Leader + Advisor
   * Chiang Kai Shek - Beautiful new portrait by Xixzru.
   * Rudolf Viest - Slovokian military officer & a chief leader of the uprising.
+  * Genovevo Perez Damera - One of my first portraits I ever did, the original was pretty lacking. Pale, lacked blush, poorly lit. I've done a completely new one now that blows the old one out of the water!
 * Updated Portraits:
   * Liu Wenhui - Updated the original one I did. Shading, lighting, & various outlines have been substantially improved.
   * Mario Garcia Menocal - Added missing blush, updated lighting/shading, cleaned up the outfit, improved some outlines.
-  * Genovevo Perez Damera - The original was one of the first portraits I did, & it looked pretty bad IMO. The new one is my best work yet!
+  * David Lloyd George - Proper skin tone, added blush, & improved the lighting a bit.
+ 
 
 ## General & Miscellaneous
 * Reworked Genovevo Perez Damera - He now more accurately is an army drill chief. Brilliant strategist was swapped with Skilled Staffer. He was also given an extra level, with points reallocated into planning & logistics.
