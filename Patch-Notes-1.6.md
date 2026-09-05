@@ -12,3 +12,7 @@
 * Updated Portraits:
   * Liu Wenhui - Updated the original one I did. Shading, lighting, & various outlines have been substantially improved.
   * Mario Garcia Menocal - Added missing blush, updated lighting/shading, cleaned up the outfit, improved some outlines.
+  * Genovevo Perez Damera - The original was one of the first portraits I did, & it looked pretty bad IMO. The new one is my best work yet!
+
+## General & Miscellaneous
+* Reworked Genovevo Perez Damera - He now more accurately is an army drill chief. Brilliant strategist was swapped with Skilled Staffer. He was also given an extra level, with points reallocated into planning & logistics.
