@@ -10,6 +10,7 @@
   * Chiang Kai Shek - Beautiful new portrait by Xixzru.
   * Rudolf Viest - Slovokian military officer & a chief leader of the uprising.
   * Genovevo Perez Damera - One of my first portraits I ever did, the original was pretty lacking. Pale, lacked blush, poorly lit. I've done a completely new one now that blows the old one out of the water!
+  * Jozef Turanec - Slovakian general.
 * Updated Portraits:
   * Liu Wenhui - Updated the original one I did. Shading, lighting, & various outlines have been substantially improved.
   * Mario Garcia Menocal - Added missing blush, updated lighting/shading, cleaned up the outfit, improved some outlines.
