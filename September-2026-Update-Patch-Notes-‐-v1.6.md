@@ -36,3 +36,9 @@ This was a massive undertaking, & it's still not completed. I've incorporated my
 ### Industrial
 * Completed the missing icons & added them in.
 * Fixed missing localization.
+* Added Steelworks technology!
+  * When researched, this unlocks the Steelworks building. It provides +12 Steel in the state that it gets built in. Each subsequent upgrade adds another +3, maxing out at 21.
+
+### Engineering & Electronics
+* Added a proper icon for Advanced Fortification Engineering.
+* Added research specialization for Fortification technologies.
