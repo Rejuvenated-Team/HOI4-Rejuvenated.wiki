@@ -27,6 +27,7 @@
 * Ported some missing vanilla content.
 * Bookmarks Redone - New content countries are displayed prominently now, & selecting Gathering Storm is no longer buggy.
 * Assembly Line Heavy Tanks - Updated the idea for it to take effect instantly. Also now affects Super Heavies.
+* Changed a few country colors - Does it do anything? No. But it looks nice.
 
 # Tech Tree + Unit (Partial) Overhaul
 This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward.
