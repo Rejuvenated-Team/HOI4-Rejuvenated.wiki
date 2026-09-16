@@ -44,3 +44,10 @@ This was a massive undertaking, & it's still not completed. I've incorporated my
 ### Engineering & Electronics
 * Added a proper icon for Advanced Fortification Engineering.
 * Added research specialization for Fortification technologies.
+* Added Modern Fire Control.
+* Reduced IC of Advanced Fire Control from 225 -> 200.
+* Added Naval research specialization to Fire Control tech.
+* Identification Friend Or Foe (IFF):
+  * Branches off of Radar
+  * 3 Levels
+  * Reduces Air Accident rate & adds slight Air Detection globally.
