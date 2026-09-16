@@ -1,6 +1,8 @@
 # Highlights
 * Integrated the "The Agency" mod into Rejuvenated.
   * Check out the original mod for details, here: https://steamcommunity.com/workshop/filedetails/?id=2387530567
+* Tech Tree + Unit (Partial) Overhaul.
+  * It's finally here! Massive list of details at the bottom of the page.
 * New Portraits:
   * William Friedman - Intelligence advisor for the USA.
   * Elizabeth Friedman - Intelligence advisor for the USA.
@@ -17,9 +19,20 @@
   * David Lloyd George - Proper skin tone, added blush, & improved the lighting a bit.
  
 
-## General & Miscellaneous
+## General, Fixes, & Miscellaneous
 * Reworked Genovevo Perez Damera - He now more accurately is an army drill chief. Brilliant strategist was swapped with Skilled Staffer. He was also given an extra level, with points reallocated into planning & logistics.
 * Increased performance by optimizing random and every country checks.
 * Map improvements for Brazil.
 * Fixed the commie US path selection.
 * Ported some missing vanilla content.
+* Bookmarks Redone - New content countries are displayed prominently now, & selecting Gathering Storm is no longer buggy.
+* Assembly Line Heavy Tanks - Updated the idea for it to take effect instantly. Also now affects Super Heavies.
+
+# Tech Tree + Unit (Partial) Overhaul
+This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward.
+
+## Tech Tree
+
+# Industrial
+* Completed the missing icons & added them in.
+* Fixed missing localization.
