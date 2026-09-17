@@ -30,8 +30,11 @@
 * Changed a few country colors - Does it do anything? No. But it looks nice.
 * Fixed support companies being usable as regimental support.
 
-# Tech Tree + Unit (Partial) Overhaul
+# Tech Tree, Buildings, & Unit (Partial) Overhaul
 This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward.
+
+### Miscellaneous Changes
+* Increased global base research slots from 2 -> 3.
 
 ## Tech Tree
 Special Projects will be in a separate section.
@@ -204,6 +207,12 @@ Special Projects will be in a separate section.
 * General requirements for research reduced heavily - There were already jet engine prototypes by late 1941, with service-used models by 1944.
 * Axial Jet Engines have also had reduced requirements, including 1 less breakthrough point.
 
+### Stronghold Network
+* Reduced Breakthrough cost from 2 -> 1.
+* Slightly reduced time required to complete the project.
+* Reduced IC from 20,000 -> 10,000 - If Paradox ever fixes a base-game modifier application bug, this will be increased.
+* Added +20% construction speed bonus to all fortifications in the state this gets built in.
+
 ## Units
 * Mothership:
   * Air Attack buffed from 190 -> 200.
@@ -236,3 +245,16 @@ Special Projects will be in a separate section.
   * Max Organization increased from 20 -> 33 - This makes them viable on their own, & a lot more viable when added to varying divisions.
   * Decreased training time from 150 -> 120 - It's a car with a machine gun. That's not more complicated than a horse.
   * Decreased supply consumption from 0.10 -> 0.08.
+
+## Buildings
+* Multi-Charge Large Caliber Gun:
+  * No longer uses shared building slots.
+  * IC reduced from 20,000 -> 18,000.
+  * Range increased from 600 -> 750.
+* Reduced IC of the Naval Supply Hub from 12,500 -> 11,000.
+* Reduced IC of the Supply Hub from 16,500 -> 12,000.
+* Reduced the extra IC per level of Railways from 130 -> 100.
+* Reduced the IC of Infrastructure from 6,000 -> 5,000.
+* Naval Base:
+  * Reduced IC from 5,000 -> 3,500 - Naval Bases aren't nearly as crucial outside of Naval Supply Hubs these days. Given they no longer extend naval range, a faster build time seemed reasonable.
+  * Reduced the extra IC per level from 750 -> 150.
