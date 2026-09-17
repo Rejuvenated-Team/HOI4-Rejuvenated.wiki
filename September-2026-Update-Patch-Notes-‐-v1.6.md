@@ -34,6 +34,7 @@
 This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward.
 
 ## Tech Tree
+Special Projects will be in a separate section.
 
 ### Industrial
 * Completed the missing icons & added them in.
@@ -57,3 +58,78 @@ This was a massive undertaking, & it's still not completed. I've incorporated my
 * Added Semi-Modern & Modern Radio (as well as respective tank modules).
   * Radio Navigation 3 was added, coming off of Semi-Modern Radio.
   * Land Cruiser radio modules were also added, & all of them have had reduced IC.
+* Added Air-Air & Air-Ground Radar III as a part of Radar tech.
+
+
+### Air Tech
+* Added Bunker Buster Bombs - These are substantially stronger, but can only be used for strat bombing, & come with heavy debuffs.
+* Heavy Bombs pulled back to 1939.
+  * Heavy Bomb Locks were slightly buffed for ground & naval attack, to give them an actual advantage over standard bomb locks.
+* Moved Improved Air Launched Torpedoes back to 1939.
+* Moved Advanced Air Launched Torpedoes back to 1942.
+* Added Modern Air Launched Torpedoes to 1944.
+* Added Naval research specialization to Air Launched Torpedo tech.
+* Large Cannons has been renamed to Cannons II, & moved to 1942.
+* Cannons II is now Cannons III, moved to 1944. It's also been buffed slightly.
+* Cannons IV added for 1945.
+* Added 75mm Cannon at 1943 - Branches off of Cannons II.
+  * This is a unique module, allowing both ground & air missions. It does come with notable penalties to represent the unusual size & weight.
+* Heavy Machine Guns moved back to 1938.
+* Armor Plates have swapped range penalties for agility penalties, in an attempt to make them a bit more useful.
+* Added Enhanced Armoring to 1942.
+* Engine techs moved back slightly to match air frames better.
+* New Aerial Rockets tech:
+  * Starts in 1939.
+  * Has 4 researchable levels.
+  * Unlocks modules for Air-Air, Air-Ground, & Air-Sea.
+  * Weaker than other weapon options, but compensates with no agility debuffs.
+* Flying Boat has substantially lower penalties now, making it a bit more viable for use.
+* Mothership techs moved back a year each.
+* Dive Brakes have had IC & weight both lowered from 2 -> 1.
+* Added a new tech, Improved Landing Gear - Simply adds +10% reliability. Only usable on small air frames for now; primarily designed for use by smaller nations with weaker industrial capabilities.
+* Non-Strategic Materials has been buffed from -7.5% IC -> -10% IC.
+* Floats have been buffed - Speed penalty removed, less agility penalty, & adds slight range.
+* All Modern Airframes moved from 1945 -> 1943.
+* All Advanced Airframes moved from 1944 -> 1941.
+* All Improved Airframes moved from 1940 -> 1939.
+* New Modern Airframes II added for each size - These require Axial Jet Engines for unlock.
+* Initial Modern Airframes now only require Jet Engines to be unlocked.
+* Large Airframe:
+  * Reduced manpower from 80 -> 35.
+  * Slight IC reduction.
+  * Fuel Cost reduced from 0.80 -> 0.65.
+* Medium Airframe:
+  * Reduced manpower from 40 -> 20.
+  * Slight IC reduction.
+  * Reduced lend-lease cost from 10 -> 8.
+* Small Airframes:
+  * Slightly reduced IC of Carrier variants.
+  * Reduced lend-lease cost from 8 -> 5.
+  * Reduced manpower from 20 -> 11.
+* Jet Engine:
+  * Range Penalty reduced from 35% -> 25%.
+  * Max Speed increased slightly from 0.6 -> 0.65.
+  * Reduced IC by 1.
+* Axial Jet Engine:
+  * Removed Range Penalty - These were substantially better than their predecessors, & fixed a lot of the flaws, including range.
+  * Max Speed increased from 0.7 -> 0.9.
+  * Doubled the Thrust - More than you'll ever need, & it's still not as strong as it could get IRL.
+  * Halved fuel usage - Again, this was a flaw that was fixed in real life by the Axial models.
+
+### Naval Tech
+* 1942 shells were moved to 1940.
+* 1944 batteries were moved to 1942.
+* Added Modern batteries to 1944.
+* A few light tweaks to a few batteries, which I forgot to document. Added a 3rd level of Ship-Plane Catapult.
+* Added a new tier of Damage Control tech: Foamite Anti-Fire Systems.
+* Nuclear Engines:
+  * Non-Nuclear engine ships can now be retrofitted for Nuclear.
+  * Buffed Submarine nuclear engine by +50% range.
+  * Added a Cruiser nuclear engine.
+  * Added a Destroyer nuclear engine - Explicitly meant for fitting in with gameplay. It was technically plausible, just never actually done.
+
+### Artillery Tech
+* Added basic extensions of each line.
+* Added relevant ship & tank module progression.
+* Removed Rocket Rails from Rocket Artillery (replaced by Aerial Rockets).
+* Tech buffs to SPGs have been increased from +5% -> +10%.
