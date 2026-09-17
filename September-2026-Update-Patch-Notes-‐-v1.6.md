@@ -1,7 +1,7 @@
 # Highlights
 * Integrated the "The Agency" mod into Rejuvenated.
   * Check out the original mod for details, here: https://steamcommunity.com/workshop/filedetails/?id=2387530567
-* Tech Tree + Unit (Partial) Overhaul.
+* Tech Tree, Buildings, & Unit (Partial) Overhaul.
   * It's finally here! Massive list of details at the bottom of the page.
 * New Portraits:
   * William Friedman - Intelligence advisor for the USA.
@@ -133,3 +133,80 @@ Special Projects will be in a separate section.
 * Added relevant ship & tank module progression.
 * Removed Rocket Rails from Rocket Artillery (replaced by Aerial Rockets).
 * Tech buffs to SPGs have been increased from +5% -> +10%.
+* Added Land research specialization to Rocket Artillery.
+
+### Tank Tech
+* Added a bunch of basic new modules extending from current modules (such as a new level of each of the current cannon types).
+  * Improved Optics
+  * Binocular Telescope
+  * Improved Grousers
+  * Enhanced Rotation Mechanism
+  * Gun Ramming Mechanism
+* Added Superheavy Howitzers (currently this replaces the Superheavy Howitzer special project).
+* Small tweaks & buffs to a variety of guns.
+* Heavy Howitzer:
+  * Soft Attack increased from 55 -> 60.
+  * Reliability debuff reduced from -30% -> -20%.
+  * Breakthrough significantly buffed from -4 -> +3.
+  * Speed reduction reduced from -50% -> -30%.
+* Super Heavy Cannon:
+  * Switched up resources required - Also halved tungsten requirement & added 2 Steel.
+  * Slight overall buff. Forgot to document.
+* Amphibious Drive no longer murders reliability.
+* Buffed a variety of modules slightly:
+  * Additional Machine Guns
+  * Extra Ammunition Storage
+  * Super Heavy Turret
+  * Diesel Engine - Much better fuel usage, which was one of their draws.
+  * Gas-Turbine Engine - Slightly better fuel usage.
+  * Petrol-Electric Engine - Less reliability debuff, & less fuel use.
+* Pulled all 1943 tanks to 1942.
+* Heavy Tank Chassis:
+  * Notable IC reduction.
+  * General stat buffs.
+  * 1940 Heavy pushed back to 1939.
+* Super-Heavy Chassis: (Later plans to reintroduce this as a regular unit)
+  * Substantial IC reduction.
+  * Substantial base-stat buff.
+  * Added Improved Super-Heavy Chassis.
+* Light Tank Chassis:
+  * Moved the 1941 model back to 1940.
+  * Added a Modern chassis to 1943.
+  * Buffs to speed & reduced IC.
+* Replaced Modern Tanks with Modern Mediums - This is just modern tanks with a different ID. It's just been done so you don't need an entirely new unit & production line.
+
+
+### Infantry Tech
+* Added Land research Specialization to infantry technologies.
+* Buffed support weapon technologies' effects for Cavalry, which now matches Infantry.
+
+### Support Tech
+* Added Land research specialization to Support Equipment.
+* Slight breakthrough bonus for Signal Companies.
+  * Also buffed Armored Signal Company research bonuses.
+* Repaired Maintenance Company III (base-game error; gives incorrect buffs).
+* Buffed Armored Maintenance Company slightly.
+* Slight buff to Military Police bonuses.
+
+## Special Projects
+
+### Land Cruiser
+* Can now have 10 factories assigned instead of just 5.
+* Base armor value increased from 150 -> 200.
+* Base defense increased from 12 -> 15.
+* Breakthrough point cost reduced from 3 -> 2.
+* Project moved back to 1941, when the actual project began.
+
+### Jet Engines
+* Breakthrough points require only 2 instead of 3, now.
+* Prototype development time reduced.
+* Days needed reduced.
+* General requirements for research reduced heavily - There were already jet engine prototypes by late 1941, with service-used models by 1944.
+* Axial Jet Engines have also had reduced requirements, including 1 less breakthrough point.
+
+## Units
+* Mothership:
+  * Air Attack buffed from 190 -> 200.
+  * Air Defense buffed from 60 -> 65.
+  * Range buffed from 3,600 -> 3,800.
+  * Reliability increased from 80% -> 90%.
