@@ -210,3 +210,29 @@ Special Projects will be in a separate section.
   * Air Defense buffed from 60 -> 65.
   * Range buffed from 3,600 -> 3,800.
   * Reliability increased from 80% -> 90%.
+* Cavalry:
+  * Suppression buffed from 2 -> 2.5.
+  * Supply Consumption nerfed, increasing from 0.06 -> 0.07 (horses have needs, too).
+  * Removed Hills attack debuff.
+  * Added a +15% movement bonus for Plains.
+* Camelry:
+  * Speed increased from 4 -> 4.4 - This is to make it slightly better than infantry.
+  * Reduced training time from 160 -> 120 - This puts it on par with standard Cavalry.
+  * Removed Hills debuffs - Sand dunes are pretty large & steep, too.
+* Elephantry:
+  * Removed Soft & Hard attack debuffs.
+  * Increased max strength from 30 -> 40.
+* Signal Company:
+  * Added a base +1% breakthrough bonus.
+* Maintenance Company: 
+  * Base reliability bonus increased from +5% -> +10%. (+2% -> +6% for the armored variant)
+* Military Police:
+  * Base suppression increased from 20% -> 25%.
+  * Reduced training time from 180 -> 120.
+* Helicopter Med-Evac:
+  * Buffed Casualty Trickleback & Experience Loss by 5% each.
+  * Nerfed training time, pushing it up from 120 -> 150 - Helicopters kinda take a bit of extra effort to train usage of, no?
+* Armored Cars:
+  * Max Organization increased from 20 -> 33 - This makes them viable on their own, & a lot more viable when added to varying divisions.
+  * Decreased training time from 150 -> 120 - It's a car with a machine gun. That's not more complicated than a horse.
+  * Decreased supply consumption from 0.10 -> 0.08.
