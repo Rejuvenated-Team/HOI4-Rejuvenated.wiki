@@ -47,7 +47,13 @@ This was a massive undertaking, & it's still not completed. I've incorporated my
 * Added Modern Fire Control.
 * Reduced IC of Advanced Fire Control from 225 -> 200.
 * Added Naval research specialization to Fire Control tech.
+* Added Ground research specialization to Radio tech.
 * Identification Friend Or Foe (IFF):
   * Branches off of Radar
   * 3 Levels
   * Reduces Air Accident rate & adds slight Air Detection globally.
+* Advanced Radio was moved from 1941 -> 1940.
+  * Also added +1% to the reinforce rate granted.
+* Added Semi-Modern & Modern Radio (as well as respective tank modules).
+  * Radio Navigation 3 was added, coming off of Semi-Modern Radio.
+  * Land Cruiser radio modules were also added, & all of them have had reduced IC.
