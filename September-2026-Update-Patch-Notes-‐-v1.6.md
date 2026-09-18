@@ -33,6 +33,7 @@
   * Generate Wargoal Tension Limit has been dropped from 50% -> 25%.
   * Lend-Lease & Send Volunteers Tension Limit have both been dropped from 60% -> 30%.
 
+
 # Tech Tree, Buildings, & Unit (Partial) Overhaul
 This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward. Gameplay feedback is greatly appreciated, & any values that need adjusting will be done so for the next update.
 
