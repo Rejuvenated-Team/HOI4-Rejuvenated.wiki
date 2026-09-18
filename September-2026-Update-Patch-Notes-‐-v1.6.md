@@ -29,6 +29,9 @@
 * Assembly Line Heavy Tanks - Updated the idea for it to take effect instantly. Also now affects Super Heavies.
 * Changed a few country colors - Does it do anything? No. But it looks nice.
 * Fixed support companies being usable as regimental support.
+* Updated the overall "Neutrality" ideology:
+  * Generate Wargoal Tension Limit has been dropped from 50% -> 25%.
+  * Lend-Lease & Send Volunteers Tension Limit have both been dropped from 60% -> 30%.
 
 # Tech Tree, Buildings, & Unit (Partial) Overhaul
 This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward.
