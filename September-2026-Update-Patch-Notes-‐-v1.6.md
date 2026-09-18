@@ -34,7 +34,7 @@
   * Lend-Lease & Send Volunteers Tension Limit have both been dropped from 60% -> 30%.
 
 # Tech Tree, Buildings, & Unit (Partial) Overhaul
-This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward.
+This was a massive undertaking, & it's still not completed. I've incorporated my current work that's been finished up, which provides a lot of valuable changes. I'll be continuing to do more work going forward. Gameplay feedback is greatly appreciated, & any values that need adjusting will be done so for the next update.
 
 ### Miscellaneous Changes
 * Increased global base research slots from 2 -> 3.
