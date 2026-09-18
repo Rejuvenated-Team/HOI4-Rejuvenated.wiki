@@ -20,6 +20,7 @@
  
 
 ## General, Fixes, & Miscellaneous
+* Updated for the latest game version (1.19.3).
 * Reworked Genovevo Perez Damera - He now more accurately is an army drill chief. Brilliant strategist was swapped with Skilled Staffer. He was also given an extra level, with points reallocated into planning & logistics.
 * Increased performance by optimizing random and every country checks.
 * Map improvements for Brazil.
