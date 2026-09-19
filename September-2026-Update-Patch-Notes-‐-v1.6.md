@@ -35,6 +35,7 @@
   * Lend-Lease & Send Volunteers Tension Limit have both been dropped from 60% -> 30%.
 * Added a missing part of Egypt's Western Desert Rail line.
 * Added an event for Egypt & England for the completion of the Cairo-Matrouh rail extension.
+* Added missing Libyan rail lines - They're minimal, but at least they're there now.
 
 
 # Tech Tree, Buildings, & Unit (Partial) Overhaul
