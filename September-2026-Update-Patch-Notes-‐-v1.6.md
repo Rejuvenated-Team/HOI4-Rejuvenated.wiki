@@ -33,6 +33,8 @@
 * Updated the overall "Neutrality" ideology:
   * Generate Wargoal Tension Limit has been dropped from 50% -> 25%.
   * Lend-Lease & Send Volunteers Tension Limit have both been dropped from 60% -> 30%.
+* Added a missing part of Egypt's Western Desert Rail line.
+* Added an event for Egypt & England for the completion of the Cairo-Matrouh rail extension.
 
 
 # Tech Tree, Buildings, & Unit (Partial) Overhaul
