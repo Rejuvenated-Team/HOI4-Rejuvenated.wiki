@@ -237,9 +237,6 @@ Special Projects will be in a separate section.
   * Speed increased from 4 -> 4.4 - This is to make it slightly better than infantry.
   * Reduced training time from 160 -> 120 - This puts it on par with standard Cavalry.
   * Removed Hills debuffs - Sand dunes are pretty large & steep, too.
-* Elephantry:
-  * Removed Soft & Hard attack debuffs.
-  * Increased max strength from 30 -> 40.
 * Signal Company:
   * Added a base +1% breakthrough bonus.
 * Maintenance Company: 
@@ -267,3 +264,4 @@ Special Projects will be in a separate section.
 * Naval Base:
   * Reduced IC from 5,000 -> 3,500 - Naval Bases aren't nearly as crucial outside of Naval Supply Hubs these days. Given they no longer extend naval range, a faster build time seemed reasonable.
   * Reduced the extra IC per level from 750 -> 150.
+* Fixed Electrical Grids using shared slots & being mutually exclusive.
