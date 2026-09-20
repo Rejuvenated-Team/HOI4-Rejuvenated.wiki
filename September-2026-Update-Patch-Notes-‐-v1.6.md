@@ -17,6 +17,10 @@
   * Liu Wenhui - Updated the original one I did. Shading, lighting, & various outlines have been substantially improved.
   * Mario Garcia Menocal - Added missing blush, updated lighting/shading, cleaned up the outfit, improved some outlines.
   * David Lloyd George - Proper skin tone, added blush, & improved the lighting a bit.
+* New Ideology Icons:
+  * Democracy - Generic for now for all democratic ideologies.
+  * Communism (general/generic), Stalinism, Leninism - Credit to Frances the Doomer for the lovely icons!
+  * Nazism (German & non-German) - Also credit to Frances.
  
 
 ## General, Fixes, & Miscellaneous
@@ -251,6 +255,10 @@ Special Projects will be in a separate section.
   * Max Organization increased from 20 -> 33 - This makes them viable on their own, & a lot more viable when added to varying divisions.
   * Decreased training time from 150 -> 120 - It's a car with a machine gun. That's not more complicated than a horse.
   * Decreased supply consumption from 0.10 -> 0.08.
+  * Variant Creations:
+    * Added an extra 0.01 point of speed for every armored car engine upgrade, & increased the cap to 8 levels.
+    * Mechanized production cost lowers reliability by 1% less now.
+    * Reliability upgrade added to Infantry Equipment, Motorized, Railway Guns, & Support Equipment.
 
 ## Buildings
 * Multi-Charge Large Caliber Gun:
