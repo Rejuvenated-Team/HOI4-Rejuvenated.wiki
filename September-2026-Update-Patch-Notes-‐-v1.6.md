@@ -48,6 +48,10 @@ This was a massive undertaking, & it's still not completed. I've incorporated my
 
 ### Miscellaneous Changes
 * Increased global base research slots from 2 -> 3.
+* Variant Creations:
+  * Added an extra 0.01 point of speed for every armored car engine upgrade, & increased the cap to 8 levels.
+  * Mechanized production cost lowers reliability by 1% less now.
+  * Reliability upgrade added to Infantry Equipment, Motorized, Railway Guns, & Support Equipment.
 
 ## Tech Tree
 Special Projects will be in a separate section.
@@ -255,10 +259,6 @@ Special Projects will be in a separate section.
   * Max Organization increased from 20 -> 33 - This makes them viable on their own, & a lot more viable when added to varying divisions.
   * Decreased training time from 150 -> 120 - It's a car with a machine gun. That's not more complicated than a horse.
   * Decreased supply consumption from 0.10 -> 0.08.
-  * Variant Creations:
-    * Added an extra 0.01 point of speed for every armored car engine upgrade, & increased the cap to 8 levels.
-    * Mechanized production cost lowers reliability by 1% less now.
-    * Reliability upgrade added to Infantry Equipment, Motorized, Railway Guns, & Support Equipment.
 
 ## Buildings
 * Multi-Charge Large Caliber Gun:
