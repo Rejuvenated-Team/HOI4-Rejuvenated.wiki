@@ -20,7 +20,7 @@
 * New Ideology Icons:
   * Democracy - Generic for now for all democratic ideologies.
   * Communism (general/generic), Stalinism, Leninism - Credit to Frances the Doomer for the lovely icons!
-  * Nazism (German & non-German) - Also credit to Frances.
+  * Nazism (German & non-German), Falangism, & general Fascism - Also credit to Frances.
  
 
 ## General, Fixes, & Miscellaneous
