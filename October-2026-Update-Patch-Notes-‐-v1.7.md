@@ -103,6 +103,7 @@
 * State 1,018 - Minami Kyushu
   * Upgraded region type from Rural -> Town.
   * Added 11 base coal.
+  * Added a level 3 Naval Base to Kagoshima.
 
 * State 528 - Kitakyushu
   * Upgraded region type from City -> Metropolis
@@ -110,6 +111,7 @@
   * Increased local supplies from 10 -> 12.
   * Added 14 base Steel.
   * Added 3 base Tungsten.
+  * Added a level 6 Naval Base to Kokura.
 
 * State 530 - Shikoku
   * Increased local supplies from 0 -> 5.
@@ -158,6 +160,7 @@
 
 * State 1,019 - Minami Tohoku
   * Upgraded region type from Town -> Large City.
+  * Added level 5 Naval Base to Sendai.
 
 * State 536 - Hokkaido
   * Increased local supplies from 0 -> 9.
