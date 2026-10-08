@@ -2,7 +2,14 @@
 * New Zealand Content! - A new focus tree, an entire roster of new portraits, new advisors, & more!
 * Various new focus icons - Many of the generic icons I made so long ago have been updated.
 * USA Tweaks - A few touch-ups, such as improved idea values, a few better focus effects, & some focus time reworks. AI should also now take more focuses properly when not on historical. It was effectively impossible to get through all of the proper focuses in a timely manner, so now it should be a lot more viable.
-* A few state tweaks in the Pacific region.
+* Many state tweaks in the Pacific region.
+* Pacific resource tweaks (largely minimal outside of Japan & New Zealand).
+  * On this note, I'm starting to count Gold & Silver as Chromium for the sake of gameplay, as naturally occurring sources are inadequate for the base-game.
+
+## Minor & Miscellaneous Changes
+* Gave Japan a 4th starting research slot.
+* Gave Germany a 5th starting research slot.
+* Synthetic Refinery now provides a base of 8 rubber.
 
 
 ## State Changes
@@ -14,6 +21,13 @@
   * Increased local supplies from 0 -> 6.
   * Upgraded state category from Rural -> City.
   * Increased the naval base level from 1 -> 4.
+
+* State 521 - Queensland
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 7.
+
+* State 1,079 - Auckland
+  * Added 75 base Chromium.
 
 * State 1,081 - Otago
   * Upgraded region type from Rural -> Town.
@@ -78,8 +92,88 @@
   * Increased primary naval base level from 1 -> 3.
   * Added a naval supply hub.
   * Increased infrastructure from 2 -> 3.
+  * Renamed victory point to Garapan.
+  * Increased VP value from 1 -> 3.
 
 * State 526 - Okinawa
   * Upgraded region type from Small Island -> Rural.
   * Increased local supplies from 0 -> 2.
   * Increased base coal from 4 -> 13.
+
+* State 1,018 - Minami Kyushu
+  * Upgraded region type from Rural -> Town.
+  * Added 11 base coal.
+
+* State 528 - Kitakyushu
+  * Upgraded region type from City -> Metropolis
+  * Increased base coal from 15 -> 45.
+  * Increased local supplies from 10 -> 12.
+  * Added 14 base Steel.
+  * Added 3 base Tungsten.
+
+* State 530 - Shikoku
+  * Increased local supplies from 0 -> 5.
+  * Added 9 base Steel.
+  * Added 12 base Chromium.
+  * Added 3 base Aluminum.
+
+* State 529 - San'Yo
+  * Increased local supplies from 0 -> 10.
+  * Added 5 base Steel.
+  * Added 3 base Coal.
+  * Added 3 base Chromium.
+
+* State 1,020 - San'In
+  * Increased local supplies from 0 -> 3.
+  * Added 9 base Chromium.
+
+* State 531 - Kansai
+  * Upgraded region type from Metropolis -> Megalopolis.
+  * Increased local supplies from 9 -> 15.
+  * Added 5 base Coal.
+  * Added 3 base Steel.
+  * Removed aluminum.
+
+* State 532 - Tokai
+  * Increased local supplies from 0 -> 8.
+  * Added 2 base Steel.
+
+* State 535 - Hokuriku
+  * Increased local supplies from 0 -> 7.
+  * Removed Tungsten.
+  * Reduced base Steel from 27 -> 10.
+
+* State 534 - Koshinetsu
+  * Increased local supplies from 0 -> 6.
+  * Increased base oil from 3 -> 11.
+
+* State 282 - Kanto
+  * Increased local supplies from 10 -> 20.
+  * Added 15 base Steel.
+  * Added 3 base Chromium.
+  * Increased base Aluminum from 1 -> 4.
+  * Upgraded the naval base at Yokohama from 6 -> 9.
+  * Added a naval supply hub at Yokohama.
+  * Added defensible coastlines to Tokyo & Yokohama.
+
+* State 1,019 - Minami Tohoku
+  * Upgraded region type from Town -> Large City.
+
+* State 536 - Hokkaido
+  * Increased local supplies from 0 -> 9.
+  * Upgraded region type from Rural -> City.
+  * Upgraded infrastructure from 2 -> 3.
+  * Base coal increased from 10 -> 25.
+  * Added 27 base Chromium.
+  * Added 3 base Aluminum.
+  * Added a level 4 Naval Base at Sapporo.
+  * Added a logical level 1 Naval Base on the eastern end of the island.
+  * Added 1 Civilian Factory.
+  * Added 1 Military Factory.
+
+* State 555 - Kuril Islands
+  * Increased local supplies from 0 -> 2.
+  * Upgraded region type from Tiny Island -> Pastoral.
+  * Added 2 base Tungsten.
+  * Added 2 base Aluminum.
+  * Added 3 base Chromium.
