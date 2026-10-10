@@ -12,6 +12,7 @@
 * Gave Germany a 5th starting research slot.
 * Synthetic Refinery now provides a base of 8 rubber.
 * Prince of Terror & similar traits have had their non-core manpower values increased.
+* Agrarian Nationalist now gives +15% building slots instead of +10%.
 
 
 ## State Changes
