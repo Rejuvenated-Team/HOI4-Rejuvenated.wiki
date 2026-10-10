@@ -6,6 +6,7 @@
 * Many state tweaks in the Pacific region.
 * Pacific resource tweaks (largely minimal outside of Japan & New Zealand).
   * On this note, I'm starting to count Gold & Silver as Chromium for the sake of gameplay, as naturally occurring sources are inadequate for the base-game.
+*Australian state + resource adjustments - Many states have been brought up to parity (or better) with the TaoG state changes.
 
 ## Minor & Miscellaneous Changes
 * Gave Japan a 4th starting research slot.
