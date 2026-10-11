@@ -6,7 +6,13 @@
 * Many state tweaks in the Pacific region.
 * Pacific resource tweaks (largely minimal outside of Japan & New Zealand).
   * On this note, I'm starting to count Gold & Silver as Chromium for the sake of gameplay, as naturally occurring sources are inadequate for the base-game.
-*Australian state + resource adjustments - Many states have been brought up to parity (or better) with the TaoG state changes.
+* Australian state + resource adjustments - Many states have been brought up to parity (or better) with the TaoG state changes.
+* Supply Updates - I've taken more time to study the supply system, & it sucks. Badly. So here's some changes to make life a bit less painful:
+  * Doubled supply from capitals - Base game uses 5 points, I upped it to 10.
+  * Infrastructure supply (per level) has heavily increased - Base game grants 0.3 supply points per infrastructure level. I pushed it to 1.
+    * Similarly, damaged infrastructure supply has been pushed up to 0.5 - Base game is 0.15 (half of full)
+  * Victory Points now provide 0.5 supply each - Base game is 0.2.
+  * 
 
 ## Minor & Miscellaneous Changes
 * Gave Japan a 4th starting research slot.
