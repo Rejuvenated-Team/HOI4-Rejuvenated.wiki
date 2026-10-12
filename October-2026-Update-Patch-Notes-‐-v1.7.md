@@ -12,7 +12,26 @@
   * Infrastructure supply (per level) has heavily increased - Base game grants 0.3 supply points per infrastructure level. I pushed it to 1.
     * Similarly, damaged infrastructure supply has been pushed up to 0.5 - Base game is 0.15 (half of full)
   * Victory Points now provide 0.5 supply each - Base game is 0.2.
-  * 
+  * Bumped Supply Hub supply value up to 4 - Base game is 2.8.
+  * Reduced the longer-range penalties per-province for supply hubs to 0.25 - Base game uses 0.70; you should find yourself relying less on supply hub spam.
+  * Increased the node flow bonus per rail level from the base game's 0.34 -> 0.50.
+  * Railways buffed to 15 base supply flow (base game 10), with an additional 8 per level of rail added (base game 5).
+  * Railway conversion times halved - This should make supply disruptions from capturing enemy rail a bit less obnoxious.
+  * Train supply points reverted to the original default Paradox had set, at 1.25 - Base game current: 1
+* Naval Tweaks - Trying to get navy into a slightly more interesting & nuanced place, offering better options for nations that are more lacking in naval capabilities.
+  * Increased maximum mines in a region from 1,000 -> 1,200.
+  * Slightly increased mine critical hit chance from 0.14 -> 0.25.
+  * Increased mine hit chance from 5% -> 8% - This is partially offset by the increased region cap for mines, as well as the hit-chance penalties for most sea zones (which are quite steep).
+  * Re-Enabled naval mine penalties on speed - I set this at a value of 10% (at full mine density), while it used to be a value of 80% in base-game in the past.
+  * Slightly increased mine hit chance in regular Oceans & Deep Oceans. (Shallow seas had a -5% chance for some reason, which I removed outright)
+  * Added a +15% hit chance on mines in Fjords & Archipelagos.
+* Updated state categories:
+  * Tiny Islands - Increased building slots from 0 -> 1.
+  * Small Islands - Increased building slots from 1 -> 3.
+  * Large Islands - Increased building slots from 3 -> 5.
+  * Pastoral - Increased building slots from 1 -> 2.
+  * Rural - Increased building slots from 2 -> 3.
+  * Enclave - Increased building slots from 0 -> 1.
 
 ## Minor & Miscellaneous Changes
 * Gave Japan a 4th starting research slot.
@@ -20,6 +39,7 @@
 * Synthetic Refinery now provides a base of 8 rubber.
 * Prince of Terror & similar traits have had their non-core manpower values increased.
 * Agrarian Nationalist now gives +15% building slots instead of +10%.
+* Stronghold Network - No longer shares slots with regular buildings. Have fun fortifying Iwo Jima.
 
 
 ## State Changes
