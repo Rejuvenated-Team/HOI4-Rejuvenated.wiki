@@ -56,6 +56,33 @@
   * Upgraded region type from Town -> City.
   * Increased local supplies from 0 -> 7.
 
+* State 517 - Victoria
+  * Reduced population from 2.2M -> 1.85M (migrated elsewhere for accuracy)
+  * Increased local supplies from 0 -> 8.
+  * Removed steel.
+  * Increased base chromium from 4 -> 12.
+  * Added 17 base Coal.
+
+* State 518 - Tasmania
+  * Upgraded region type from Small Island -> Large Island.
+  * Increased local supplies from 0 -> 3.
+  * Added 6 base Chromium.
+  * Added 11 base Tungsten.
+
+* State 519 - South Australia
+  * Increased population from 200,800 -> 589,312
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased infrastructure from 1 -> 2.
+
+* State 285 - New South Wales
+  * Increased local supplies from 0 -> 9.
+  * Changed population to 2,690,736.
+  * Added 7 base Chromium.
+  * Increased base coal from 16 -> 33.
+  * Added 20 base Tungsten.
+  * Added 31 base Aluminum.
+
 * State 1,079 - Auckland
   * Added 75 base Chromium.
 
