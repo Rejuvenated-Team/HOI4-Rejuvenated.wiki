@@ -288,11 +288,11 @@
   * Added 1 Dockyard.
 
 * State 625 - Eastern Visayas
- * Added 4 base Chromium.
- * Upgraded region type from Town -> Large Town.
- * Added Calbayog as a VP (value of 1).
- * Added a level 2 Naval Base at Calbayog.
- * Increased local supplies from 0 -> 4.5.
+  * Added 4 base Chromium.
+  * Upgraded region type from Town -> Large Town.
+  * Added Calbayog as a VP (value of 1).
+  * Added a level 2 Naval Base at Calbayog.
+  * Increased local supplies from 0 -> 4.5.
 
 * State 1,026 - Northern Mindanao
   * Upgraded region type from Rural -> Town.
