@@ -19,7 +19,7 @@
   * Train supply points reverted to the original default Paradox had set, at 1.25 - Base game current: 1
 * Naval Tweaks - Trying to get navy into a slightly more interesting & nuanced place, offering better options for nations that are more lacking in naval capabilities.
   * Increased maximum mines in a region from 1,000 -> 1,200.
-  * Slightly increased mine critical hit chance from 0.14 -> 0.25.
+  * Slightly increased mine critical hit chance from 0.14 -> 0.20.
   * Increased mine hit chance from 5% -> 8% - This is partially offset by the increased region cap for mines, as well as the hit-chance penalties for most sea zones (which are quite steep).
   * Re-Enabled naval mine penalties on speed - I set this at a value of 10% (at full mine density), while it used to be a value of 80% in base-game in the past.
   * Slightly increased mine hit chance in regular Oceans & Deep Oceans. (Shallow seas had a -5% chance for some reason, which I removed outright)
