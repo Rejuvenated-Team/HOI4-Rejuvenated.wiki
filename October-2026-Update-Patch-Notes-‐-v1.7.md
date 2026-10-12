@@ -39,6 +39,8 @@
 * Prince of Terror & similar traits have had their non-core manpower values increased.
 * Agrarian Nationalist now gives +15% building slots instead of +10%.
 * Stronghold Network - No longer shares slots with regular buildings. Have fun fortifying Iwo Jima.
+* Fixed support weapons not unlocking fire support; it now unlocks & buffs these, as well as the traditional buffs.
+  * Similar issues have been fixed in the rest of infantry technology.
 
 
 ## State Changes
