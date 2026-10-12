@@ -4,9 +4,8 @@
 * USA Tweaks - A few touch-ups, such as improved idea values, a few better focus effects, & some focus time reworks. AI should also now take more focuses properly when not on historical. It was effectively impossible to get through all of the proper focuses in a timely manner, so now it should be a lot more viable.
   * Note: This may seem overpowered, but so was the real USA when they mobilized.
 * Many state tweaks in the Pacific region.
-* Pacific resource tweaks (largely minimal outside of Japan & New Zealand).
   * On this note, I'm starting to count Gold & Silver as Chromium for the sake of gameplay, as naturally occurring sources are inadequate for the base-game.
-* Australian state + resource adjustments - Many states have been brought up to parity (or better) with the TaoG state changes.
+* Australian, Japanese, & Philippine state + resource adjustments.
 * Supply Updates - I've taken more time to study the supply system, & it sucks. Badly. So here's some changes to make life a bit less painful:
   * Doubled supply from capitals - Base game uses 5 points, I upped it to 10.
   * Infrastructure supply (per level) has heavily increased - Base game grants 0.3 supply points per infrastructure level. I pushed it to 1.
@@ -44,17 +43,24 @@
 
 ## State Changes
 * State 520 - Northern Territory:
-  * Increased local supplies from 0 -> 1.
-  * Upgraded state category from Wasteland -> Pastoral.
+  * Increased local supplies from 0 -> 2.
+  * Upgraded state category from Wasteland -> Rural.
+  * Reduced population to 5,000.
+  * Reduced base Steel from 22 -> 6.
 
 * State 522 - Western Australia:
   * Increased local supplies from 0 -> 6.
   * Upgraded state category from Rural -> City.
   * Increased the naval base level from 1 -> 4.
+  * Increased population to 451,000.
 
 * State 521 - Queensland
   * Upgraded region type from Town -> City.
   * Increased local supplies from 0 -> 7.
+  * Added ~50,000 population.
+  * Added 13 base Chromium.
+  * Removed Tungsten
+  * Added 7 base Steel.
 
 * State 517 - Victoria
   * Reduced population from 2.2M -> 1.85M (migrated elsewhere for accuracy)
@@ -80,8 +86,13 @@
   * Changed population to 2,690,736.
   * Added 7 base Chromium.
   * Increased base coal from 16 -> 33.
-  * Added 20 base Tungsten.
-  * Added 31 base Aluminum.
+  * Added 27 base Tungsten.
+  * Added 35 base Aluminum.
+
+* State 870 - Pilbara-Kimberly
+  * Upgraded region type from Wasteland -> Pastoral.
+  * Increased population to 3,000.
+  * Increased local supplies from 0 -> 1.
 
 * State 1,079 - Auckland
   * Added 75 base Chromium.
@@ -237,3 +248,79 @@
   * Added 2 base Tungsten.
   * Added 2 base Aluminum.
   * Added 3 base Chromium.
+
+* State 979 - New Guinea
+  * Added 70 base Chromium.
+  * Increased local supplies from 0 -> 2.
+
+* State 523 - Southern East Papua
+  * Added 12 base Chromium.
+  * Increased local supplies from 0 -> 2.
+
+* State 623 - Luzon
+  * Upgraded region type from Rural -> Large Town.
+  * Increased local supplies from 0 -> 5.
+  * Added 56 base Chromium.
+  * Increased infrastructure from 2 -> 3.
+  * Increased the naval base here from 1 -> 5.
+  * Increased the VP value of Aparri from 1 -> 3.
+  * Added 8 base Steel.
+
+* State 1,027 - Bataan
+  * Increased local supplies from 0 -> 3.
+
+* State 327 - Manila
+  * Upgraded region type from Large Town -> Metropolis.
+  * Increased local supplies from 0 -> 12.
+  * Upgraded infrastructure from 3 -> 4.
+  * Increased the naval base level here from 5 -> 9.
+  * Added a naval supply hub.
+  * Added strategic defensible location to Manila.
+  * Added an extra dockyard & civilian factory.
+  * Increased base coal from 1 -> 2.
+
+* State 624 - Central Islands
+  * Added defensive chokepoint locations.
+  * Increased local supplies from 0 -> 5.
+  * Added Legazpi City.
+  * Added a level 5 naval base at Legazpi City.
+  * Upgraded region type from Town -> Large Town.
+  * Added 1 Dockyard.
+
+* State 625 - Eastern Visayas
+ * Added 4 base Chromium.
+ * Upgraded region type from Town -> Large Town.
+ * Added Calbayog as a VP (value of 1).
+ * Added a level 2 Naval Base at Calbayog.
+ * Increased local supplies from 0 -> 4.5.
+
+* State 1,026 - Northern Mindanao
+  * Upgraded region type from Rural -> Town.
+  * Increased local supplies from 0 -> 3.
+  * Added 3 base Rubber.
+  * Added a level 1 Airbase.
+  * Added a level 1 Naval Base at Cagayan de Oro.
+
+* State 627 - Davao
+  * Upgraded region type from Rural -> Large Town.
+  * Increased infrastructure from 2 -> 3.
+  * Increased local supplies from 0 -> 5.
+  * Increased the naval base from 2 -> 6.
+  * Added 1 Civilian Factory.
+  * Added 1 Military Factory.
+  * Added 5 base Rubber.
+  * Added 3 base Chromium.
+  * Strategic location added to Davao VP.
+
+* State 1,025 - Zamboanga
+  * Upgraded region type from Pastoral -> Large Town.
+  * Increased local supplies from 0 -> 7.
+  * Increased infrastructure from 1 -> 3.
+  * Increased the naval base at Zamboanga VP from 1 -> 7.
+  * Increased VP value of Zamoanga from 2 -> 5.
+  * Added 1 Civilian Factory.
+
+* State 626 - Palawan
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 2.
+  * Added 9 base Steel.
