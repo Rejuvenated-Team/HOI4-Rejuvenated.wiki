@@ -31,6 +31,7 @@
   * Pastoral - Increased building slots from 1 -> 2.
   * Rural - Increased building slots from 2 -> 3.
   * Enclave - Increased building slots from 0 -> 1.
+* Continuous Focus Tweaks - Changed the effects for several, while adding in a new one (should help smaller countries with manpower).
 
 ## Minor & Miscellaneous Changes
 * Gave Japan a 4th starting research slot.
