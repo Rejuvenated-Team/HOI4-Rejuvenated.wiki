@@ -32,6 +32,7 @@
   * Rural - Increased building slots from 2 -> 3.
   * Enclave - Increased building slots from 0 -> 1.
 * Continuous Focus Tweaks - Changed the effects for several, while adding in a new one (should help smaller countries with manpower).
+* Cuban focus tweaks - Replaced some GFX, reduced some times, improved a few rewards.
 
 ## Minor & Miscellaneous Changes
 * Gave Japan a 4th starting research slot.
