@@ -45,6 +45,7 @@
 * Fixed support weapons not unlocking fire support; it now unlocks & buffs these, as well as the traditional buffs.
   * Similar issues have been fixed in the rest of infantry technology.
 * Portrait for Ho Chi Minh.
+* Some more of Frances' lovely ideology icons have been added in.
 
 
 ## State Changes
