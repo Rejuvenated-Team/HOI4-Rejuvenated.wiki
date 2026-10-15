@@ -44,7 +44,7 @@
 * Stronghold Network - No longer shares slots with regular buildings. Have fun fortifying Iwo Jima.
 * Fixed support weapons not unlocking fire support; it now unlocks & buffs these, as well as the traditional buffs.
   * Similar issues have been fixed in the rest of infantry technology.
-*Portrait for Ho Chi Minh.
+* Portrait for Ho Chi Minh.
 
 
 ## State Changes
