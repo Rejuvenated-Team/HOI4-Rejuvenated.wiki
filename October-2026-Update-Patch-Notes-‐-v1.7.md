@@ -48,6 +48,8 @@
 * Portrait for Ho Chi Minh.
 * Some more of Frances' lovely ideology icons have been added in.
 * Fixed Chiang Kai Shek's portrait - Should appear properly for DLC owners now.
+* Slightly reduced IC of all research facilities - Air, Naval, & Ground are all 9,000 IC now (normally 12,000), while Nuclear is 12,000 (normally 15,000). This is to help smaller nations get better established on special research.
+* Temporarily handed Yulin back to the PRC (broke some focus access; this will be reverted in the future once work in this area is done).
 
 
 ## State Changes
