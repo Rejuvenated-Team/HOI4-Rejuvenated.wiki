@@ -24,6 +24,7 @@
   * Re-Enabled naval mine penalties on speed - I set this at a value of 10% (at full mine density), while it used to be a value of 80% in base-game in the past.
   * Slightly increased mine hit chance in regular Oceans & Deep Oceans. (Shallow seas had a -5% chance for some reason, which I removed outright)
   * Added a +15% hit chance on mines in Fjords & Archipelagos.
+  * Reworked manpower requirements for all ships.
 * Updated state categories:
   * Tiny Islands - Increased building slots from 0 -> 1.
   * Small Islands - Increased building slots from 1 -> 3.
@@ -46,6 +47,7 @@
   * Similar issues have been fixed in the rest of infantry technology.
 * Portrait for Ho Chi Minh.
 * Some more of Frances' lovely ideology icons have been added in.
+* Fixed Chiang Kai Shek's portrait - Should appear properly for DLC owners now.
 
 
 ## State Changes
