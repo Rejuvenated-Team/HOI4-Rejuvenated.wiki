@@ -50,6 +50,9 @@
 * Fixed Chiang Kai Shek's portrait - Should appear properly for DLC owners now.
 * Slightly reduced IC of all research facilities - Air, Naval, & Ground are all 9,000 IC now (normally 12,000), while Nuclear is 12,000 (normally 15,000). This is to help smaller nations get better established on special research.
 * Temporarily handed Yulin back to the PRC (broke some focus access; this will be reverted in the future once work in this area is done).
+* Added new research facilities to various countries (check state changes for details).
+* Tweaked a bit of the German focus tree, including new focuses for the Peenemünde air/rocket & land facilities.
+* Germany now starts with Steelworks & Experimental Rockets already researched.
 
 
 ## State Changes
@@ -236,6 +239,7 @@
   * Upgraded the naval base at Yokohama from 6 -> 9.
   * Added a naval supply hub at Yokohama.
   * Added defensible coastlines to Tokyo & Yokohama.
+  * Added an air research facility (Army Aviation Technical Research Institute; technically army, but was aviation-focused)
 
 * State 1,019 - Minami Tohoku
   * Upgraded region type from Town -> Large City.
@@ -335,3 +339,48 @@
   * Upgraded region type from Pastoral -> Rural.
   * Increased local supplies from 0 -> 2.
   * Added 9 base Steel.
+
+* State 65 - Sachsen
+  * Increased local supplies from 0 -> 8.
+
+* State 64 - Brandenburg
+  * Increased local supplies from 0 -> 10.
+  * Added Deutsche Versuchsanstalt für Luftfahrt air research facility.
+
+* State 58 - Holstein
+  * Increased local supplies from 0 -> 7.
+  * Added the Torpedoversuchsanstalt as a naval research facility.
+
+* State 127 - Sussex
+  * Added the Mechanical Warfare Experimental Establishment as a land research facility.
+
+* State 126 - Greater London Area
+  * Added the Royal Aircraft Establishment as an air research facility.
+
+* State 16 - Ile de France
+  * Added an air research facility.
+  * Increased local supplies from 0 -> 12.
+  * Added a second air research facility: Chalais-Meudon.
+
+* State 2 - Lazio
+  * Added a land research facility (Guidonia Center).
+  * Added an air research facility (Direzione Superiore Studi ed Esperienze)
+
+* State 162 - Toscana
+  * Increased local supplies from 0 -> 7.
+  * Added the Regio Istituto di Elettronica e Telecomunicazioni as a naval research facility (operated under the Regia Marina).
+
+* State 219 - Moscow
+  * Added an air research facility (TsAGI).
+  * Increased local supplies from 6 -> 10.
+
+* State 9 - Bohemia
+  * Increased local supplies from 0 -> 8.
+  * Upgraded region type from Large City -> Metropolis.
+  * Added an air research facility (Vojenský letecký ústav studijní).
+  * Added a land research facility (Vědecký ústav vojenský).
+
+* State 141 - Sodermanland
+  * Added an air research facility (KTH).
+  * Increased local supplies from 0 -> 10.
+  * Upgraded region type from City -> Metropolis.
