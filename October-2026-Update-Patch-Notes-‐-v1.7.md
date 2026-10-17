@@ -53,6 +53,8 @@
 * Added new research facilities to various countries (check state changes for details).
 * Tweaked a bit of the German focus tree, including new focuses for the Peenemünde air/rocket & land facilities.
 * Germany now starts with Steelworks & Experimental Rockets already researched.
+* Land Cruiser research can now be started after researching Improved Heavy Tank.
+* Slightly reduced more advanced armored car IC - It's now cheaper than light tanks (as it should be).
 
 
 ## State Changes
