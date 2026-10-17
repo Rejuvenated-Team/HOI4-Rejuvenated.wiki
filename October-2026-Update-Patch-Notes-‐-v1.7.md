@@ -55,6 +55,10 @@
 * Germany now starts with Steelworks & Experimental Rockets already researched.
 * Land Cruiser research can now be started after researching Improved Heavy Tank.
 * Slightly reduced more advanced armored car IC - It's now cheaper than light tanks (as it should be).
+* Division designer costs a good bit less now, being around half of base-game's cost.
+* Updated a Brazilian event that adds cores. It now includes all states for Uruguay & Paraguay.
+* Added events for Saudi oil in Dammam.
+  * These events go from 1937 - 1940 for now with ranging effects from increasing base oil (universal), to adding infrastucture, VP value, & upgrading the region for more building slots.
 
 
 ## State Changes
@@ -386,3 +390,42 @@
   * Added an air research facility (KTH).
   * Increased local supplies from 0 -> 10.
   * Upgraded region type from City -> Metropolis.
+
+* State 1127 - Oriente
+  * Increased local supplies from 2 -> 4.
+  * Increased base chromium from 22 -> 37.
+  * Increased base steel from 62 -> 76. (Didn't have the Manganese steel proxy back then).
+
+* State 1131 - Western Panama
+  * Added 4 base Chromium.
+  * Increased local supplies from 0.5 -> 2.
+
+* State 316 - Costa Rica
+  * Increased local supplies from 0 -> 4.
+  * Added 7 base Chromium.
+
+* State 1132 - Jinotega
+  * Added 15 base Chromium.
+  * Increased local supplies from 0 -> 2.
+
+* State 312 - Honduras
+  * Added 10 base Chromium.
+  * Added 2 base Tungsten.
+  * Increased local supplies from 1 -> 4.
+
+* State 859 - Dammam
+  * Removed oil (switched to events for accuracy + growth).
+  * Increased local supplies from 0 -> 2.
+
+* State 292 - Nejd
+  * Increased local supplies from 0 -> 5.
+
+* State 679 - Madinah
+  * Upgraded region category from Pastoral -> Large Town.
+  * Increased local supplies from 0 -> 5.
+  * Added 4 base Chromium.
+
+* State 856 - Assir-Makkah
+  * Upgraded region category from Pastoral -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased infrastructure from 1 -> 2.
