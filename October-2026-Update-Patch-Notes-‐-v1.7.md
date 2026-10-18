@@ -34,7 +34,6 @@
   * Enclave - Increased building slots from 0 -> 1.
 * Continuous Focus Tweaks - Changed the effects for several, while adding in a new one (should help smaller countries with manpower).
 * Cuban focus tweaks - Replaced some GFX, reduced some times, improved a few rewards.
-* Increased default non-core recruitable population slightly.
 
 ## Minor & Miscellaneous Changes
 * Gave Japan a 4th starting research slot.
@@ -63,6 +62,7 @@
 * Default ideology boosting characters now have 0.15 daily gain instead of 0.10.
   * Similarly, other boosts will be going higher from now on to compensate for the harsh un-moddable base-game scaling.
 * Reduced Supply Hub IC a bit further to 10,000.
+* Increased default non-core recruitable population slightly.
 
 
 ## State Changes
