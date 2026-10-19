@@ -57,7 +57,7 @@
 * Updated a Brazilian event that adds cores. It now includes all states for Uruguay & Paraguay.
 * Added events for Saudi oil in Dammam.
   * These events go from 1937 - 1940 for now with ranging effects from increasing base oil (universal), to adding infrastucture, VP value, & upgrading the region for more building slots.
-* Increased base daily political power from 2 -> 2.5.
+* Slight increase to base daily political power from 2 -> 2.25.
 * Default ideology boosting characters now have 0.15 daily gain instead of 0.10.
   * Similarly, other boosts will be going higher from now on to compensate for the harsh un-moddable base-game scaling.
 * Reduced Supply Hub IC a bit further to 10,000.
