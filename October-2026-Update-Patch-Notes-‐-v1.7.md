@@ -18,9 +18,8 @@
   * Railway conversion times halved - This should make supply disruptions from capturing enemy rail a bit less obnoxious.
   * Train supply points reverted to the original default Paradox had set, at 1.25 - Base game current: 1
 * Naval Tweaks - Trying to get navy into a slightly more interesting & nuanced place, offering better options for nations that are more lacking in naval capabilities.
-  * Increased maximum mines in a region from 1,000 -> 1,200.
   * Slightly increased mine critical hit chance from 0.14 -> 0.20.
-  * Increased mine hit chance from 5% -> 8% - This is partially offset by the increased region cap for mines, as well as the hit-chance penalties for most sea zones (which are quite steep).
+  * Increased mine hit chance from 5% -> 8% - Most sea zones make this chance substantially lower.
   * Re-Enabled naval mine penalties on speed - I set this at a value of 10% (at full mine density), while it used to be a value of 80% in base-game in the past.
   * Slightly increased mine hit chance in regular Oceans & Deep Oceans. (Shallow seas had a -5% chance for some reason, which I removed outright)
   * Added a +15% hit chance on mines in Fjords & Archipelagos.
@@ -33,7 +32,7 @@
   * Rural - Increased building slots from 2 -> 3.
   * Enclave - Increased building slots from 0 -> 1.
 * Continuous Focus Tweaks - Changed the effects for several, while adding in a new one (should help smaller countries with manpower).
-* Cuban focus tweaks - Replaced some GFX, reduced some times, improved a few rewards.
+* Cuban focus tweaks - Replaced some GFX, reduced many focus times, improved a few rewards.
 
 ## Minor & Miscellaneous Changes
 * Gave Japan a 4th starting research slot.
@@ -63,6 +62,15 @@
   * Similarly, other boosts will be going higher from now on to compensate for the harsh un-moddable base-game scaling.
 * Reduced Supply Hub IC a bit further to 10,000.
 * Increased default non-core recruitable population slightly.
+* Upped the amount of dockyards per ship to 30.
+  * Note - I got inspired to do this by Agora: Europe in Flames, which has a much higher cap. This is experimental & may be changed depending on feedback. Trying to solve the issue of Naval feeling like an obnoxious mess to deal with.
+* New Land Cruiser Adjustments - After a lot of testing, oh my gosh these things are STILL terrible, even with a lot of my buffs. These changes are experimental & may be further adjusted going forward. This is in an effort to actually make these things have some manner of real value.
+  * Reduced IC substantially from 330 -> 180 - Most modules add a substantial amount on their own, & those have had a few slight reductions.
+  * Reduced fuel consumption from 12 -> 8.
+  * Increased base reliability to 130 - While this isn't realistic from a terminology standpoint (all things considered), it's kind of necessary from a gameplay standpoint. During testing, divisions sitting still with no attrition & holding off attacks from weak Guangxi Clique divisions, were bleeding land cruisers like crazy. Even with a lot of buffs.
+  * Reduced resource requirements for the chassis + modules - Most of these are slight, but also necessary if you hope to ever be able to build any. Or at least build anything else while you also build these...
+  * Increased base defense from 15 (base game 12) up to 20.
+  * Boosted armor value from 200 (base game 150) up to 225 - This is to compensate for improved super heavies being 180, & the substantial reduction it gets added onto most divisions.
 
 
 ## State Changes
@@ -433,3 +441,6 @@
   * Upgraded region category from Pastoral -> City.
   * Increased local supplies from 0 -> 6.
   * Increased infrastructure from 1 -> 2.
+
+* State 737 - Bismarck
+  * Increased local supplies from 0 -> 3.
