@@ -71,6 +71,10 @@
   * Reduced resource requirements for the chassis + modules - Most of these are slight, but also necessary if you hope to ever be able to build any. Or at least build anything else while you also build these...
   * Increased base defense from 15 (base game 12) up to 20.
   * Boosted armor value from 200 (base game 150) up to 225 - This is to compensate for improved super heavies being 180, & the substantial reduction it gets added onto most divisions.
+* Did a few light Soviet focus tweaks.
+  * Adjusted a few focus times, & a few focus rewards that were disappointing.
+  * Changed out Five Year Plan focus & idea icons.
+  * Large number of state updates - Quite a few states have increased state categories, improved resources, & better local supply numbers.
 
 
 ## State Changes
@@ -444,3 +448,244 @@
 
 * State 737 - Bismarck
   * Increased local supplies from 0 -> 3.
+
+* State 560 - Nikolayevsk
+  * Added 12 base Chromium.
+
+* State 409 - Khabarovsk
+  * Added 8 base Chromium.
+
+* State 563 - Chita
+  * Increased base Chromium from 10 -> 75.
+
+* State 249 - Khazan
+  * Increased local supplies from 0 -> 5.
+  * Upgraded region type from Town -> Large Town.
+
+* State 226 - Dnipropetrovsk
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 8.
+  * Added 67 base Steel.
+
+* State 582 - Magnitogorsk
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased VP value from 3 - 7.
+  * Added 1 Civilian Factory.
+  * Increased base Steel from 40 -> 61.
+
+* State 231 - Georgia
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+  * Added 50 base Steel (massive Manganese source).
+
+* State 229 - Azerbaijan
+  * Increased base oil from 70 -> 120.
+
+* State 821 - Chechnya-Ingushetia
+  * Upgraded region type from Rural -> Large City.
+  * Increased base oil from 9 - > 68.
+  * Increased local supplies from 0 -> 8.
+  * Increased infrastructure from 2 -> 3.
+
+* State 244 - Volkhov
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+  * Added 22 base Aluminum.
+
+* State 216 - Olonets
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 215 - Onega
+  * Increased local supplies from 0 -> 2.
+
+* State 213 - Murmansk
+  * Upgraded region type from Rural -> City.
+  * Increased infrastructure from 1 -> 2.
+  * Increased local supplies from 3 -> 7.
+
+* State 214 - Arkhangelsk
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 206 - Minsk
+  * Upgraded region type from City -> Large City.
+  * Increased local supplies from 5 -> 8.
+
+* State 241 - Gomel
+  * Upgraded region type from Rural -> Large Town.
+  * Increased local supplies from 0 -> 5.
+
+* State 224 - Bryansk
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+  * Added 1 Civilian Factory.
+
+* State 207 - Vitebsk
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 5 -> 8.
+
+* State 571 - Omsk
+  * Upgraded region type from Town -> City.
+  * Increased VP value from 3 -> 5.
+
+* State 590 - Akmolinsk
+  * Upgraded region type from Pastoral -> Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 583 - Kostanay
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 572 - Chelyabinsk
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+  * Added 7 base Tungsten.
+  * Added 47 base Steel.
+  * Increased base Coal from 8 -> 30.
+  * Added 10 base Chromium.
+  * Added 12 base Aluminum.
+
+* State 403 - Tyumen
+  * Upgraded region type from Rural -> Town.
+  * Increased local supplies from 3 - > 4.
+
+* State 570 - Novosibirsk
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 10.
+  * Increased infrastructure from 2 - > 3.
+  * Increased VP value from 3 -> 5.
+
+* State 578 - Tomsk
+  * Upgraded region type from Rural -> Large City. 
+  * Increased local supplies from 0 -> 8.
+
+* State 576 - Yeniseisk
+  * Upgraded region type from Wasteland -> Town.
+
+* State 568 - Krasnoyarsk
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 577 - Surgut
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 2.
+
+* State 881 - Karagandy
+  * Upgraded region type from Pastoral -> Large Town.
+  * Increased local supplies from 0 -> 5.
+  * Increased base coal from 6 -> 20.
+
+* State 589 - Ayaguz
+  * Upgraded region type from Pastoral -> Town.
+  * Increased local supplies from 3 -> 4.
+
+* State 588 - Semipalatinsk
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 8.
+
+* State 398 - Perm
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 4 -> 8.
+  * Increased VP value from 1 -> 9.
+
+* State 397 - Syktyvkar
+  * Upgraded region type from Pastoral -> Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 400 - Kirov
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 - > 6.
+
+* State 251 - Kuybyshev
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 8.
+
+* State 249 - Kazan
+  * Upgraded region type from Large Town -> Large City.
+  * Increased local supplies from 5 -> 8.
+
+* State 829 - Engels-Marxstadt
+  * Upgraded region type from Rural -> Large Town.
+
+* State 239 - Saratov
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 8.
+  * Added 1 Civilian Factory.
+
+* State 255 - Penza
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 260 - Voronezh
+  * Upgraded region type from Town -> Large City.
+
+* State 222 - Orel
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 929 - Oulu
+  * Upgraded region type from Rural -> Town.
+  * Increased local supplies from 0 - > 4.
+
+* State 150 - Kuopio
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 - > 6.
+
+* State 146 - Karjala
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 8.
+  * Increased VP value of Viipuri from 3 -> 5.
+
+* State 124 - Gotland
+  * Upgraded region type from Small Island -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased the naval base level here from 1 -> 3.
+
+* State 925 - Finnmark
+  * Upgraded region type from Pastoral -> Rural.
+  * Increased local supplies from 0 -> 3.
+
+* State 924 - Troms
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased infrastructure from 1 -> 2.
+  * Increased the naval base level at Tromso from 2 -> 5.
+  * Upped the VP value of Tromso from 1 -> 3.
+
+* State 144 - Nordland
+  * Upgraded region type from Rural -> Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 922 - Agder
+  * Increased local supplies from 0 -> 4.
+  * Added 14 base Chromium.
+
+* State 142 - Vestlandet
+  * Upgraded region type from Town -> Large Town.
+  * Increased local supplies from 0 -> 5.
+
+* State 666 - Norrbotten
+  * Upgraded region type from Rural -> City.
+  * Increased local supplies from 0 -> 6.
+
+* State 918 - Vasterbotten
+  * Upgraded region type from Rural -> Town.
+  * Increased local supplies from 0 -> 4.
+
+* State 38 - Gavleborg
+  * Upgraded region type from Town -> City.
+  * Increased local supplies from 0 -> 6.
+  * Increased infrastructure from 2 -> 3.
+
+* State 140 - Vastergotland
+  * Upgraded region type from Town -> Large City.
+  * Increased local supplies from 0 -> 8.
+
+* State 138 - Skane
+  * Upgraded region type from City -> Large City.
+  * Increased local supplies from 0 -> 8.
+
+* State 913 - Ostergotland
+  * Upgraded region type from Town -> City.
