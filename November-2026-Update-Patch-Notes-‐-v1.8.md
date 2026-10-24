@@ -1,6 +1,7 @@
 # Highlights
 * More Soviet Updates - Check below for more details.
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
+* Tech + Unit Adjustments - Read below for details.
 
 
 
