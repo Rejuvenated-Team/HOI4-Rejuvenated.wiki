@@ -1,5 +1,6 @@
 # Highlights
 * More Soviet Updates - Check below for more details.
+* Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer.
 
 
 
@@ -29,6 +30,7 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
   * Somalia to Socotra
   * Kurzeme to Saaremaa
   * Chukchi to Chukotka (big gap, but it represents the actual land connection further north that's not visible)
+    * Technical difficulties. Might not make it into release.
 
 * Soviet State Updates:
   * Updated some more region types.
