@@ -1,6 +1,6 @@
 # Highlights
 * More Soviet Updates - Check below for more details.
-* Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer.
+* Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 
 
 
@@ -15,7 +15,12 @@
   * Various focus reward adjustments & additions.
   * Added some missing starting techs.
   * NKVD now already exists at game start as it should.
-* Made some tweaks to some technologies - Primarily altered a few times slightly, & made a few improvements to the rocketry branch.
+* Made some tweaks to some technologies - Primarily altered a variety of research times slightly, & made a few improvements to the rocketry branch.
+  * Buffed Aerial Rockets - They were far too weak to be worth anything.
+  * Pulled the 2nd Armored Car iteration back to 1939 research.
+  * General buffs to armored cars - Still trying to get these to feel right; their stats were still fairly pathetic to be worth much.
+  * Motorized - A few light buffs, especially to IC.
+* Added some minor starting tech to a few countries (primarily Steelworks).
 
 
 ## State Changes
