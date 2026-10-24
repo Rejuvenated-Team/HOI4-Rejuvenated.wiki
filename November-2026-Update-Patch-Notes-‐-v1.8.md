@@ -24,8 +24,9 @@
     * Experimental Rockets
     * Basic Cruiser Armor (Kirov-Class Heavy Cruisers were in the works)
     * Basic Heavy Tanks (they already had the T-35 in production by this point)
-  * Adjusted various ships & land units to be a bit more accurate.
+  * Tweaked cruisers.
   * Added in T-35 Heavy Tanks to production.
+  * Added a new division template for heavy tanks, with 2 divisions now fielded.
   * NKVD now already exists at game start as it should.
 * Made some tweaks to some technologies:
   * Slightly reduced research times on a variety of technologies - Testing to see how this feels, trying to make research a bit easier to keep up with all the research that has to be done.
