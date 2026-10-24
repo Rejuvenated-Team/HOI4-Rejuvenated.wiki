@@ -18,15 +18,22 @@
 
 
 ## State Changes
-Note: I'm no longer listing every change for every state. I'm just giving a brief summary & what countries are affected.
+Note: I'm no longer listing every change for every state. I'm just giving a brief summary & what countries are affected, & any miscellaneous notes.
 
 * Soviet State Updates:
   * Updated some more region types.
   * Updated more local supply values.
   * Added factories in a variety of locations.
-* Middle Eastern State Updates:
-  * Region types + a few factories in a variety of areas. Mandate of Palestine & Syria got the most work following Iran.
-* Swiss State Updates:
-  * Region Types
-  * Local Supplies
-  * Resources
+* Syria
+* Lebanon
+* Iran
+* Mandatory Palestine
+* Jordan
+* Bahrain
+* Trucial States
+* Italian States
+* Switzerland
+* Yugoslavia - Resources & factories got fairly noticeable updates.
+* Hungary
+* Albania
+* Italy
