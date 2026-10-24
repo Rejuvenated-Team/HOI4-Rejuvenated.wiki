@@ -27,11 +27,15 @@
   * Adjusted various ships & land units to be a bit more accurate.
   * Added in T-35 Heavy Tanks to production.
   * NKVD now already exists at game start as it should.
-* Made some tweaks to some technologies - Primarily altered a variety of research times slightly, & made a few improvements to the rocketry branch.
+* Made some tweaks to some technologies:
+  * Slightly reduced research times on a variety of technologies - Testing to see how this feels, trying to make research a bit easier to keep up with all the research that has to be done.
   * Buffed Aerial Rockets - They were far too weak to be worth anything.
   * Pulled the 2nd Armored Car iteration back to 1939 research.
   * General buffs to armored cars - Still trying to get these to feel right; their stats were still fairly pathetic to be worth much.
   * Motorized - Faster to research (for countries that don't start with it), & reduced the IC a bit.
+  * Atomic Research - Reduced the time to 400 days & upped the research speed bonus to 8%. Time reduction largely because of the requirement to do a full special project nowadays for proper nuclear reactors, & then another for nuclear bombs.
+  * Improved Guidance - Reduced time & moved back to 1940.
+  * Slightly increased the range of the Multi-Charge Large Caliber Gun - While I'd already increased it before, I wanted just a bit more range for it to be more practical, especially since you can only fit 1 per state. I was going to make it a research bonus, but Paradox doesn't have that built in, so I can't.
 * Added some missing starting tech to several major nations.
 * Added missing starting intelligence agencies to several nations:
   * Poland
@@ -41,6 +45,7 @@
   * Italy
   * China
   * Communist China
+* Albania now has Rejuvenated's generic tree instead of the base game's.
 
 
 ## State Changes
