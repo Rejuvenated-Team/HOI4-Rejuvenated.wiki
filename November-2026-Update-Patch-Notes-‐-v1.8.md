@@ -19,6 +19,16 @@
 
 ## State Changes
 Note: I'm no longer listing every change for every state. I'm just giving a brief summary & what countries are affected, & any miscellaneous notes.
+* New Oceanic Crossings:
+  * Bahrain-Qatar
+  * Bahamas - All islands are now connected.
+  * Kuril Island to Kamchatka
+  * Sri Lanka to Southern Madras
+  * Cameroon to Equatorial Guinea
+  * Various Pacific islands (making the island hopping less painful).
+  * Somalia to Socotra
+  * Kurzeme to Saaremaa
+  * Chukchi to Chukotka (big gap, but it represents the actual land connection further north that's not visible)
 
 * Soviet State Updates:
   * Updated some more region types.
