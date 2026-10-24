@@ -19,7 +19,7 @@
   * Buffed Aerial Rockets - They were far too weak to be worth anything.
   * Pulled the 2nd Armored Car iteration back to 1939 research.
   * General buffs to armored cars - Still trying to get these to feel right; their stats were still fairly pathetic to be worth much.
-  * Motorized - A few light buffs, especially to IC.
+  * Motorized - Faster to research (for countries that don't start with it), & reduced the IC a bit.
 * Added some minor starting tech to a few countries (primarily Steelworks).
 
 
