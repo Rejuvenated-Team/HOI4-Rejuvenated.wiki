@@ -68,7 +68,6 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Jordan
 * Bahrain
 * Trucial States
-* Italian States
 * Switzerland
 * Yugoslavia - Resources & factories got fairly noticeable updates.
 * Hungary
