@@ -1,5 +1,5 @@
 # Highlights
-* More Soviet Updates - Check below for more details.
+* Major Soviet Updates - Check below for more details.
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
 
@@ -14,14 +14,33 @@
   * Added 2 - 3 military factories.
   * More focus time tweaks.
   * Various focus reward adjustments & additions.
-  * Added some missing starting techs.
+  * Added some missing starting techs that the Soviets did have by 1936:
+    * Basic Sonar
+    * Basic Machine Tools - Will probably add this to a few others as well. Felt fitting given their heavy industrialization, which relied on having these.
+      * Note: Will likely be testing to see how well this works, & adding it to other major industrial powers as well.
+    * Basic Fortification
+    * Smoke Generator
+    * Steelworks
+    * Experimental Rockets
+    * Basic Cruiser Armor (Kirov-Class Heavy Cruisers were in the works)
+    * Basic Heavy Tanks (they already had the T-35 in production by this point)
+  * Adjusted various ships & land units to be a bit more accurate.
+  * Added in T-35 Heavy Tanks to production.
   * NKVD now already exists at game start as it should.
 * Made some tweaks to some technologies - Primarily altered a variety of research times slightly, & made a few improvements to the rocketry branch.
   * Buffed Aerial Rockets - They were far too weak to be worth anything.
   * Pulled the 2nd Armored Car iteration back to 1939 research.
   * General buffs to armored cars - Still trying to get these to feel right; their stats were still fairly pathetic to be worth much.
   * Motorized - Faster to research (for countries that don't start with it), & reduced the IC a bit.
-* Added some minor starting tech to a few countries (primarily Steelworks).
+* Added some missing starting tech to several major nations.
+* Added missing starting intelligence agencies to several nations:
+  * Poland
+  * Germany
+  * U.K.
+  * France
+  * Italy
+  * China
+  * Communist China
 
 
 ## State Changes
