@@ -7,27 +7,6 @@
 
 ## General + Minor Changes & Fixes
 * Updated some hidden content!
-* Did some more tinkering in the Soviet Union - Trying to get them to a somewhat more realistic place industrially, while giving the player more options for optimizing. Real life industrial growth was massive & explosive, being one of the largest in the world. A lot of their issues were related to quality & consumer goods, which is represented already by way of Five Year Plan consumer goods factor or PCDI debuffs.
-  * More state changes.
-  * Added quite a few civilian factories - Five Year Plan factory requirements heavily increased to compensate.
-  * Added a few dockyards.
-  * Added 2 - 3 military factories.
-  * More focus time tweaks.
-  * Various focus reward adjustments & additions.
-  * Added some missing starting techs that the Soviets did have by 1936:
-    * Basic Sonar
-    * Basic Machine Tools - Will probably add this to a few others as well. Felt fitting given their heavy industrialization, which relied on having these.
-      * Note: Will likely be testing to see how well this works, & adding it to other major industrial powers as well.
-    * Basic Fortification
-    * Smoke Generator
-    * Steelworks
-    * Experimental Rockets
-    * Basic Cruiser Armor (Kirov-Class Heavy Cruisers were in the works)
-    * Basic Heavy Tanks (they already had the T-35 in production by this point)
-  * Tweaked cruisers.
-  * Added in T-35 Heavy Tanks to production.
-  * Added a new division template for heavy tanks, with 2 divisions now fielded.
-  * NKVD now already exists at game start as it should.
 * Made some tweaks to some technologies:
   * Slightly reduced research times on a variety of technologies - Testing to see how this feels, trying to make research a bit easier to keep up with all the research that has to be done.
   * Buffed Aerial Rockets - They were far too weak to be worth anything.
@@ -47,6 +26,7 @@
   * China
   * Communist China
 * Albania now has Rejuvenated's generic tree instead of the base game's.
+* Minor Swiss enhancements - States, some fortifications that were missing, starting techs, & a few focus tweaks. I'd do more, but I can't make sense of the schizo tree Paradox made.
 
 
 ## State Changes
@@ -79,3 +59,28 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Hungary
 * Albania
 * Italy
+* Austria - Also added a fairly significant victory point to Vorarlberg.
+* Czechoslovakia
+
+## Soviet Updates
+* Did some more tinkering in the Soviet Union - Trying to get them to a somewhat more realistic place industrially, while giving the player more options for optimizing. Real life industrial growth was massive & explosive, being one of the largest in the world. A lot of their issues were related to quality & consumer goods, which is represented already by way of Five Year Plan consumer goods factor or PCDI debuffs.
+  * More state changes.
+  * Added quite a few civilian factories - Five Year Plan factory requirements heavily increased to compensate.
+  * Added a few dockyards.
+  * Added 2 - 3 military factories.
+  * More focus time tweaks.
+  * Various focus reward adjustments & additions.
+  * Added some missing starting techs that the Soviets did have by 1936:
+    * Basic Sonar
+    * Basic Machine Tools - Felt fitting given their heavy industrialization, which relied on having these.
+      * Note: This has also been added to other majors (France, U.K., Germany, etc.), & will be tested to see how well it works.
+    * Basic Fortification
+    * Smoke Generator
+    * Steelworks
+    * Experimental Rockets
+    * Basic Cruiser Armor (Kirov-Class Heavy Cruisers were in the works)
+    * Basic Heavy Tanks (they already had the T-35 in production by this point)
+  * Tweaked cruisers.
+  * Added in T-35 Heavy Tanks to production.
+  * Added a new division template for heavy tanks, with 2 divisions now fielded.
+  * NKVD now already exists at game start as it should.
