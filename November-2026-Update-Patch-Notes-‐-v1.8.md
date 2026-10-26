@@ -2,6 +2,7 @@
 * Major Soviet Updates - Check below for more details.
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
+* Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
 
 
 
