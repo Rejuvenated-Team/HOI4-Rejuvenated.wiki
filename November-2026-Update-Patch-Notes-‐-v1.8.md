@@ -88,7 +88,7 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
     * Steelworks
     * Experimental Rockets
     * Basic Cruiser Armor (Kirov-Class Heavy Cruisers were in the works)
-    * Basic Heavy Tanks (they already had the T-35 in production by this point)
+    * Basic Heavy Tanks (T-35 was technically behind the times, but game-wise there's a stage of heavy preceding the improved that the KV-1 would be based on)
   * Tweaked cruisers.
   * Added in T-35 Heavy Tanks to production.
   * Added a new division template for heavy tanks, with 2 divisions now fielded.
