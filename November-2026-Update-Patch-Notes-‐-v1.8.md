@@ -3,12 +3,15 @@
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
+* Romanian Updates - Did some general work on the country to make it a little better.
 
 
 
 ## General + Minor Changes & Fixes
 * Updated some hidden content!
-* Made some tweaks to some technologies:
+* New portraits:
+  * Gheorghe Tatarescu
+* Made some tweaks to some technologies & related:
   * Slightly reduced research times on a variety of technologies - Testing to see how this feels, trying to make research a bit easier to keep up with all the research that has to be done.
   * Buffed Aerial Rockets - They were far too weak to be worth anything.
   * Pulled the 2nd Armored Car iteration back to 1939 research.
@@ -17,6 +20,11 @@
   * Atomic Research - Reduced the time to 400 days & upped the research speed bonus to 8%. Time reduction largely because of the requirement to do a full special project nowadays for proper nuclear reactors, & then another for nuclear bombs.
   * Improved Guidance - Reduced time & moved back to 1940.
   * Slightly increased the range of the Multi-Charge Large Caliber Gun - While I'd already increased it before, I wanted just a bit more range for it to be more practical, especially since you can only fit 1 per state. I was going to make it a research bonus, but Paradox doesn't have that built in, so I can't.
+  * Moderate range increase for the first ballistic missile iteration - This is strictly for gameplay purposes.
+  * Reduced the breakthrough points needed for the first ballistic missile iteration to 2.
+  * Increased the speed of ballistic missiles (this is to prevent any chance of practical interception, since they were far too fast for planes of the era to target).
+  * Reduced the breakthrough cost of Flying Bombs to 1.
+  * Increased range & speed of guided missiles (also too fast for realistic interception in real life; range is for gameplay purposes).
 * Added some missing starting tech to several major nations.
 * Added missing starting intelligence agencies to several nations:
   * Poland
