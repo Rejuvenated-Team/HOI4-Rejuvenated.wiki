@@ -3,7 +3,7 @@
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
-* Romanian Updates - Did some general work on the country to make it a little better.
+* Romanian Focus Tree Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree; pretty much everything non-political is brand new!
 
 
 
@@ -25,6 +25,8 @@
   * Increased the speed of ballistic missiles (this is to prevent any chance of practical interception, since they were far too fast for planes of the era to target).
   * Reduced the breakthrough cost of Flying Bombs to 1.
   * Increased range & speed of guided missiles (also too fast for realistic interception in real life; range is for gameplay purposes).
+  * Fixed the Modern Light Tank chassis' name localization.
+  * Brought various changes up to parity (or better) with game version 1.19.4.
 * Added some missing starting tech to several major nations.
 * Added missing starting intelligence agencies to several nations:
   * Poland
@@ -36,6 +38,7 @@
   * Communist China
 * Albania now has Rejuvenated's generic tree instead of the base game's.
 * Minor Swiss enhancements - States, some fortifications that were missing, starting techs, & a few focus tweaks. I'd do more, but I can't make sense of the schizo tree Paradox made.
+* Pan Tai Empire is now properly formable.
 
 
 ## State Changes
@@ -70,6 +73,7 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Italy
 * Austria - Also added a fairly significant victory point to Vorarlberg.
 * Czechoslovakia
+* Romania
 
 ## Soviet Updates
 * Did some more tinkering in the Soviet Union - Trying to get them to a somewhat more realistic place industrially, while giving the player more options for optimizing. Real life industrial growth was massive & explosive, being one of the largest in the world. A lot of their issues were related to quality & consumer goods, which is represented already by way of Five Year Plan consumer goods factor or PCDI debuffs.
