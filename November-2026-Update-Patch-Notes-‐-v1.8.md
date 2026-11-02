@@ -80,6 +80,7 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Austria - Also added a fairly significant victory point to Vorarlberg.
 * Czechoslovakia
 * Romania
+* USA
 
 ## Soviet Updates
 * Did some more tinkering in the Soviet Union - Trying to get them to a somewhat more realistic place industrially, while giving the player more options for optimizing. Real life industrial growth was massive & explosive, being one of the largest in the world. A lot of their issues were related to quality & consumer goods, which is represented already by way of Five Year Plan consumer goods factor or PCDI debuffs.
