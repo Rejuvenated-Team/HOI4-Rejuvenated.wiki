@@ -39,6 +39,12 @@
 * Albania now has Rejuvenated's generic tree instead of the base game's.
 * Minor Swiss enhancements - States, some fortifications that were missing, starting techs, & a few focus tweaks. I'd do more, but I can't make sense of the schizo tree Paradox made.
 * Pan Tai Empire is now properly formable.
+* Updated stats for a handful of units, particularly in relation to supply consumption & terrain.
+  * Corrected Land Cruiser reliability.
+  * Reduced some harsh debuffs for various armor units.
+  * Reduced supply consumption for armor (heavies especially; they used 2.5x the supply of mediums).
+  * Pushed Land Cruiser factory cap up to 15.
+  * Heavily reduced supply consumption of Railway Guns.
 
 
 ## State Changes
