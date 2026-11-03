@@ -3,7 +3,7 @@
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
-* Romanian Focus Tree Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree; pretty much everything non-political is brand new!
+* Romanian Focus Tree Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree; pretty much everything non-political is brand new, & I tried to at least improve the political. Best part is, you don't have to pay for it! (And I don't over-complicate content, either ;))
 
 
 
