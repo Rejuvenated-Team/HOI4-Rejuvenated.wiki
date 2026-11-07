@@ -9,6 +9,7 @@
 
 ## General + Minor Changes & Fixes
 * Updated some hidden content!
+* Fixed up Brazil a bit - Adjusted some focus times & rewards, as well as a lot of state updates. They also start with a few new factories.
 * New portraits:
   * Gheorghe Tatarescu
 * Made some tweaks to some technologies & related:
@@ -81,6 +82,10 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Czechoslovakia
 * Romania
 * USA
+* Brazil
+* Argentina
+* Chile
+* 
 
 ## Soviet Updates
 * Did some more tinkering in the Soviet Union - Trying to get them to a somewhat more realistic place industrially, while giving the player more options for optimizing. Real life industrial growth was massive & explosive, being one of the largest in the world. A lot of their issues were related to quality & consumer goods, which is represented already by way of Five Year Plan consumer goods factor or PCDI debuffs.
