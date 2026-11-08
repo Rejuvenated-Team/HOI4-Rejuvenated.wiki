@@ -9,7 +9,11 @@
 
 ## General + Minor Changes & Fixes
 * Updated some hidden content!
-* Fixed up Brazil a bit - Adjusted some focus times & rewards, as well as a lot of state updates. They also start with a few new factories.
+* Polished up Brazil a bit:
+  * State Work - Mostly state categories & local supply. This should give you a lot more building slots to work with, as well as much better supply for your divisions on your own territory.
+    * Some new starting factories have also been provided as a part of this.
+  * Focus Tree - Reduced some focus times & improved a handful of rewards. Should be just a bit faster & easier to get on your feet now.
+  * Decisions - Updated a lot of outdated decisions that hadn't been touched since VF's days (hence so much infrastructure from the era of 10 max). Economic in particular should be a bit more reasonable, & take far less time to complete.
 * New portraits:
   * Gheorghe Tatarescu
 * Made some tweaks to some technologies & related:
@@ -85,7 +89,6 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Brazil
 * Argentina
 * Chile
-* 
 
 ## Soviet Updates
 * Did some more tinkering in the Soviet Union - Trying to get them to a somewhat more realistic place industrially, while giving the player more options for optimizing. Real life industrial growth was massive & explosive, being one of the largest in the world. A lot of their issues were related to quality & consumer goods, which is represented already by way of Five Year Plan consumer goods factor or PCDI debuffs.
