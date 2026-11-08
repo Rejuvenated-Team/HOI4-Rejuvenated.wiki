@@ -14,6 +14,7 @@
     * Some new starting factories have also been provided as a part of this.
   * Focus Tree - Reduced some focus times & improved a handful of rewards. Should be just a bit faster & easier to get on your feet now.
   * Decisions - Updated a lot of outdated decisions that hadn't been touched since VF's days (hence so much infrastructure from the era of 10 max). Economic in particular should be a bit more reasonable, & take far less time to complete.
+    * This also fixes a few decisions that had inaccurate or outdated effects, including buildings in the wrong state (due to old state designs for SA), or in states they couldn't be in (such as dockyards in Minas Gerais, which has no coastal access these days).
 * New portraits:
   * Gheorghe Tatarescu
 * Made some tweaks to some technologies & related:
