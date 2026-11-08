@@ -16,7 +16,7 @@
     * The Monarchist path now gains access to CIGS & modifies Cultural Anthropophagy.
   * Decisions - Updated a lot of outdated decisions that hadn't been touched since VF's days (hence so much infrastructure from the era of 10 max). Economic in particular should be a bit more reasonable, & take far less time to complete.
     * This also fixes a few decisions that had inaccurate or outdated effects, including buildings in the wrong state (due to old state designs for SA), or in states they couldn't be in (such as dockyards in Minas Gerais, which has no coastal access these days).
-  * Starting Tech - Updated starting technologies. It now includes the historic light tanks they had.
+  * Starting Tech - Updated starting technologies. It now includes the historic light tanks they had, as well as armored cars, Sonar 1 (hydrophones), & steelworks.
 * New portraits:
   * Gheorghe Tatarescu
 * Made some tweaks to some technologies & related:
