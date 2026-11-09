@@ -128,3 +128,4 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
   * Added a new division template for heavy tanks, with 2 divisions now fielded.
   * NKVD now already exists at game start as it should.
   * Updated numerous focus icons.
+  * Now starts with 5 research slots instead of 4.
