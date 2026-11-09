@@ -35,7 +35,19 @@
   * Increased range & speed of guided missiles (also too fast for realistic interception in real life; range is for gameplay purposes).
   * Fixed the Modern Light Tank chassis' name localization.
   * Brought various changes up to parity (or better) with game version 1.19.4.
+  * Nuclear engines are no longer restricted only to the nuclear ship variants that no one is ever getting.
+  * Nuclear torpedoes don't obliterate reliability now, & more heavily increase torpedo attack given their massive IC.
+  * Atomic research can now be started in 1939 (which is more realistically when it got started), & now grants a +5% speed boost to special projects.
+  * All computing technologies now grant special projects speed bonuses.
 * Added some missing starting tech to several major nations.
+* Further reduced supply hub construction cost from 10,000 -> 8,000.
+* Further reduced Naval Base construction cost from 3,500 -> 2,500.
+* Reduced Fuel Silo construction cost from 5,000 -> 2,000.
+* Reduced Multi-Charge Large Caliber Gun Emplacement construction cost from 18,000 -> 15,000 (it still sucks, really; it just sucks a bit less than it did before).
+* Naval Supply Hubs now only need up to a level 6 naval base to construct.
+* Reinforced Electrical Grids now provide a +30% construction speed bonus to buildings in the state (to make this more useful given this mod's significant adjustments to coal).
+* Slightly reduced aluminum cost for small airframes (to better help smaller nations with more limited resources).
+* Modern Small Airframe II now provides a properly functional air frame to build.
 * Added missing starting intelligence agencies to several nations:
   * Poland
   * Germany
