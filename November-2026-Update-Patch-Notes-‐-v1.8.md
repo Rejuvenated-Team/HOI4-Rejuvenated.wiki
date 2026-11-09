@@ -9,7 +9,7 @@
 
 ## General + Minor Changes & Fixes
 * Updated some hidden content!
-* Polished up Brazil a bit:
+* Polished up Brazil a bit - More work has to be done here, but I'm doing it slowly over time. It should gradually be improving at least.
   * State Work - Mostly state categories & local supply. This should give you a lot more building slots to work with, as well as much better supply for your divisions on your own territory.
     * Some new starting factories have also been provided as a part of this.
   * Focus Tree - Reduced some focus times & improved a handful of rewards. Should be just a bit faster & easier to get on your feet now.
