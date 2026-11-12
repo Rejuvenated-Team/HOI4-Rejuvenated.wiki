@@ -142,3 +142,4 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Separate Economic Branch - No longer relies on Balkans Dominance or Preserve Greater Romania, & is completely new.
 * Joint Air + Navy Branches - Brand new, & follows historical developments starting with the formation of the Ministry of Air & Navy.
 * Army Branch - Brand new version, which now splits off between a historical path that focuses more on infantry & artillery, a modernization path focusing more on mobile warfare, & a few shared focuses for factory development.
+* Added some historical fortifications, such as the Sereth Line.
