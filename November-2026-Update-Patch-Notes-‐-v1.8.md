@@ -3,7 +3,7 @@
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
-* Romanian Focus Tree Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree; pretty much everything non-political is brand new, & I tried to at least improve the political. Best part is, you don't have to pay for it! (And I don't over-complicate content, either ;))
+* Romanian Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree & updated some other content - Check below for details.
 
 
 
@@ -129,3 +129,16 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
   * NKVD now already exists at game start as it should.
   * Updated numerous focus icons.
   * Now starts with 5 research slots instead of 4.
+
+## Romania Updates
+* Added new starting technologies:
+  * Steelworks
+  * Armored Cars
+  * Sonar
+  * Smoke Generators
+* Now has 4 starting research slots.
+* New starting idea: Remnant of the Depression
+* Grand Doctrine of Grand Battleplan is now active by default.
+* Separate Economic Branch - No longer relies on Balkans Dominance or Preserve Greater Romania, & is completely new.
+* Joint Air + Navy Branches - Brand new, & follows historical developments starting with the formation of the Ministry of Air & Navy.
+* Army Branch - Brand new version, which now splits off between a historical path that focuses more on infantry & artillery, a modernization path focusing more on mobile warfare, & a few shared focuses for factory development.
