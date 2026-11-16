@@ -3,12 +3,14 @@
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
-* Romanian Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree & updated some other content - Check below for details.
+* Romanian Partial Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree & updated some other content - Check below for details.
 
 
 
 ## General + Minor Changes & Fixes
 * Updated some hidden content!
+* Fixed "Appeal to the Maori Population" for New Zealand's Communist path (was accidentally giving 50% communist support instead of 5%).
+* Fixed some idea modifiers for New Zealand (state population instead of recruitable population factor).
 * Polished up Brazil a bit - More work has to be done here, but I'm doing it slowly over time. It should gradually be improving at least.
   * State Work - Mostly state categories & local supply. This should give you a lot more building slots to work with, as well as much better supply for your divisions on your own territory.
     * Some new starting factories have also been provided as a part of this.
@@ -61,10 +63,14 @@
 * Pan Tai Empire is now properly formable.
 * Updated stats for a handful of units, particularly in relation to supply consumption & terrain.
   * Corrected Land Cruiser reliability.
+  * Further buffs for the Land Cruiser - I'm trying to make this thing actually useful, but the game seems determined to prevent that.
+    * Primarily reducing terrain penalties & giving more substantial boosts to stats such as HP, armor, defense, etc.
   * Reduced some harsh debuffs for various armor units.
   * Reduced supply consumption for armor (heavies especially; they used 2.5x the supply of mediums).
   * Pushed Land Cruiser factory cap up to 15.
   * Heavily reduced supply consumption of Railway Guns.
+  * Engineers - Now give movement bonuses on more terrains by default.
+  * Motorized Infantry - Less harsh debuffs for some terrains, & new boosts for urban.
 
 
 ## State Changes
@@ -131,6 +137,8 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
   * Now starts with 5 research slots instead of 4.
 
 ## Romania Updates
+Note: Army branch & more political work is still in progress. Got a bit busy & my health got a bit unstable, so I didn't get to finish what I was intending to for release. But it should at least be a good improvement for now.
+
 * Added new starting technologies:
   * Steelworks
   * Armored Cars
@@ -141,7 +149,6 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Grand Doctrine of Grand Battleplan is now active by default.
 * Separate Economic Branch - No longer relies on Balkans Dominance or Preserve Greater Romania, & is completely new.
 * Joint Air + Navy Branches - Brand new, & follows historical developments starting with the formation of the Ministry of Air & Navy.
-* Army Branch - Brand new version, which now splits off between a historical path that focuses more on infantry & artillery, a modernization path focusing more on mobile warfare, & a few shared focuses for factory development.
 * Added the historical Sereth Line fortifications.
 * Made the Eastern Carpathians impassible.
 * Romanian AI will now be less likely to cede territories to the Soviets if Bessarabia has been fortified.
