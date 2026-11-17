@@ -71,6 +71,7 @@
   * Heavily reduced supply consumption of Railway Guns.
   * Engineers - Now give movement bonuses on more terrains by default.
   * Motorized Infantry - Less harsh debuffs for some terrains, & new boosts for urban.
+* Ground Support chiefs now additionally grant a bit of bonus damage against enemy units via CAS.
 
 
 ## State Changes
