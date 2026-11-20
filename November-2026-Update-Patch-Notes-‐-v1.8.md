@@ -3,7 +3,7 @@
 * Large-scale State Updates - Common for this mod, but worth noting. This also includes a variety of new sea crossings to make life a little nicer (and more interesting) in places.
 * Tech + Unit Adjustments - Read below for details.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
-* Romanian Partial Overhaul - Did some nice work to overhaul Romania's extremely outdated focus tree & updated some other content - Check below for details.
+* Romanian Partial Overhaul - Did some nice work to overhaul Romania's extremely outdated (now base-game) focus tree & updated some other content - Check below for details.
 
 
 
@@ -47,6 +47,8 @@
 * Reduced Fuel Silo construction cost from 5,000 -> 2,000.
 * Reduced Multi-Charge Large Caliber Gun Emplacement construction cost from 18,000 -> 15,000 (it still sucks, really; it just sucks a bit less than it did before).
 * Naval Supply Hubs now only need up to a level 6 naval base to construct.
+* Infrastructure has been further reduced to an Industrial Cost of only 3,000.
+* Electrical grids have had IC cost reduced to 9,000.
 * Reinforced Electrical Grids now provide a +30% construction speed bonus to buildings in the state (to make this more useful given this mod's significant adjustments to coal).
 * Slightly reduced aluminum cost for small airframes (to better help smaller nations with more limited resources).
 * Modern Small Airframe II now provides a properly functional air frame to build.
