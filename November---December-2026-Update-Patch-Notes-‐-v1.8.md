@@ -10,6 +10,7 @@
 ## General + Minor Changes & Fixes
 * Updated some hidden content!
 * Reworked numerous focus times + rewards for Japan. Many times were excessive for poor rewards.
+  * This is primarily centered around the economic + historic/fascist branches.
 * Fixed "Appeal to the Maori Population" for New Zealand's Communist path (was accidentally giving 50% communist support instead of 5%).
 * Fixed some idea modifiers for New Zealand (state population instead of recruitable population factor).
 * New portraits:
