@@ -4,6 +4,7 @@
 * Tech + Unit Adjustments - Read below for details. Tech & Unit adjustments are an ongoing WIP as I continue to tweak & playtest.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
 * Romanian Partial Overhaul - Did some nice work to overhaul Romania's extremely outdated (now base-game) focus tree & updated some other content - Check below for details.
+* Ethiopian Updates
 
 
 
@@ -11,7 +12,6 @@
 * Updated some hidden content!
 * Reworked numerous focus times + rewards for Japan. Many times were excessive for poor rewards.
   * This is primarily centered around the economic + historic/fascist branches.
-* Updated Ethiopian focuses - Reduced a lot of focus times & improved quite a few focus rewards, in an effort to make Ethiopia a bit more worth playing.
 * Fixed "Appeal to the Maori Population" for New Zealand's Communist path (was accidentally giving 50% communist support instead of 5%).
 * Fixed some idea modifiers for New Zealand (state population instead of recruitable population factor).
 * New portraits:
@@ -165,3 +165,26 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Decisions - Updated a lot of outdated decisions that hadn't been touched since VF's days (hence so much infrastructure from the era of 10 max). Economic in particular should be a bit more reasonable, & take far less time to complete.
     * This also fixes a few decisions that had inaccurate or outdated effects, including buildings in the wrong state (due to old state designs for SA), or in states they couldn't be in (such as dockyards in Minas Gerais, which has no coastal access these days).
   * Starting Tech - Updated starting technologies. It now includes the historic light tanks they had, as well as armored cars, Sonar 1 (hydrophones), & steelworks.
+
+## Ethiopia
+* Heavy updates to most focuses.
+  * Economic branch now requires a lot less time & has better rewards, including more factories.
+    * Adapt and Improve & Increased Factory Output are no longer mutually exclusive.
+    * Ethiopian Industrial Research Institute & Invite Foreign Prospectors are no longer mutually exclusive.
+    * Animal Husbandry now gives much better buffs.
+    * Infrastructure Projects' reward idea is no longer timed.
+    * Railways built are now level 3 as a better reward.
+  * War branch now has faster focus times & better rewards for the defensive lines, as well as for The Lessons of War.
+  * Communist branch has some shorter times & more potent rewards further in.
+    * The Anarcho-Communist path in particular is a lot more potent, with the council getting far better bonuses.
+  * Military branch has reduced focus times & better rewards across the board.
+    * Ethiopian Officers & Bring in Foreign Advisors are no longer mutually exclusive.
+    * The Common Soldier is far more effective, offering better conscription bonuses.
+    * University of Addis Ababa gives a much more substantial relief of reduced research speed.
+    * Added a new focus for air: Professional Training Program. This allows you to finish removing debuffs, & actually gain some decent buffs.
+  * Italian Cooperative/Fascist branch has mostly reduced focus times.
+* Now gets War Economy at game start.
+* Added new prospecting decisions for Ethiopian states - These primarily target resources that were known about, but were never developed at the time.
+  * Newly excavatable resources: Steel, Chromium, Tungsten, & Aluminum.
+  * Sidamo rubber now gives 16 instead of just 6.
+* Starting idea "Conservative High Command" no longer debuffs research speed.
