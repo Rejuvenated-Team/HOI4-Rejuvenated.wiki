@@ -4,7 +4,7 @@
 * Tech + Unit Adjustments - Read below for details. Tech & Unit adjustments are an ongoing WIP as I continue to tweak & playtest.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
 * Romanian Partial Overhaul - Did some nice work to overhaul Romania's extremely outdated (now base-game) focus tree & updated some other content - Check below for details.
-* Ethiopian Updates
+* Ethiopian Updates - Read about it below. Made some nice QoL improvements!
 
 
 
@@ -186,8 +186,8 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Italian Cooperative/Fascist branch has mostly reduced focus times.
 * Now gets War Economy at game start.
 * Added new prospecting decisions for Ethiopian states - These primarily target resources that were known about, but were never developed at the time.
-  * Newly excavatable resources: Steel, Chromium, Tungsten, & Aluminum.
-  * Sidamo rubber now gives 16 instead of just 6.
+  * Newly excavatable resources: Steel, Chromium, Tungsten, Coal, & Aluminum - All based on historic mineral deposits.
+  * Sidamo rubber now gives 16 instead of just 6, & can be expanded further.
 * Starting idea "Conservative High Command" no longer debuffs research speed.
 * Now has some starting Chromium in Welaga (gold proxy).
 * Added an extra military factory to Shewa, along with 2 base steel (strictly for gameplay).
