@@ -68,6 +68,7 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Brazil
 * Argentina
 * Chile
+* Ethiopia
 
 ## Tech, Building, & Unit Updates
 * Made some tweaks to some technologies & related:
@@ -188,3 +189,5 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Newly excavatable resources: Steel, Chromium, Tungsten, & Aluminum.
   * Sidamo rubber now gives 16 instead of just 6.
 * Starting idea "Conservative High Command" no longer debuffs research speed.
+* Now has some starting Chromium in Welaga (gold proxy).
+* Added an extra military factory to Shewa, along with 2 base steel (strictly for gameplay).
