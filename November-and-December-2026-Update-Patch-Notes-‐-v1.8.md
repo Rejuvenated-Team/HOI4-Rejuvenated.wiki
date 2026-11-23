@@ -32,7 +32,7 @@
 
 
 ## State Changes
-Note: I'm no longer listing every change for every state. I'm just giving a brief summary & what countries are affected, & any miscellaneous notes.
+Note: I'm no longer listing every change for every state. I'm just giving a brief summary & what countries are affected, & any miscellaneous notes. These can include anything from region type & local supply changes, to buildings, resources, & new excavation/prospecting decisions.
 * New Oceanic Crossings:
   * Bahrain-Qatar
   * Bahamas - All islands are now connected.
@@ -69,6 +69,15 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Argentina
 * Chile
 * Ethiopia
+* Eritrea
+* Somalia
+* Sudan
+* Tanzania
+* Kenya
+* Uganda
+* Rwanda
+* Burundi
+* Saudi Arabia
 
 ## Tech, Building, & Unit Updates
 * Made some tweaks to some technologies & related:
