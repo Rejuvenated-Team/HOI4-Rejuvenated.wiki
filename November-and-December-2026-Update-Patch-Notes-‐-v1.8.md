@@ -87,9 +87,12 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
   * General buffs to armored cars - Still trying to get these to feel right; their stats were still fairly pathetic to be worth much.
   * Motorized - Faster to research (for countries that don't start with it), & reduced the IC a bit.
   * Atomic Research - Reduced the time to 400 days & upped the research speed bonus to 8%. Time reduction largely because of the requirement to do a full special project nowadays for proper nuclear reactors, & then another for nuclear bombs.
-  * Improved Guidance - Reduced time & moved back to 1940.
+  * Improved Guidance - Reduced time & moved back to 1940. Now also gives Ballistic Missiles range bonuses.
+  * Rocket Propelled Bombs (Tech Tree) - Research now improves the range of rockets & missiles by a small amount. Moved back to 1941 & 1943 start dates.
+  * Rocket Propelled Bombs (Modules) - Reduced weights & improved stats. Now acts like a more moderate option compared to Bunker Busters, with much better naval damage.
   * Slightly increased the range of the Multi-Charge Large Caliber Gun - While I'd already increased it before, I wanted just a bit more range for it to be more practical, especially since you can only fit 1 per state. I was going to make it a research bonus, but Paradox doesn't have that built in, so I can't.
   * Moderate range increase for the first ballistic missile iteration - This is strictly for gameplay purposes.
+  * Basic Fortification tech now also grants construction speed bonuses for forts.
   * Reduced the breakthrough points needed for the first ballistic missile iteration to 2.
   * Increased the speed of ballistic missiles (this is to prevent any chance of practical interception, since they were far too fast for planes of the era to target).
   * Reduced the breakthrough cost of Flying Bombs to 1.
@@ -176,7 +179,7 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
     * This also fixes a few decisions that had inaccurate or outdated effects, including buildings in the wrong state (due to old state designs for SA), or in states they couldn't be in (such as dockyards in Minas Gerais, which has no coastal access these days).
   * Starting Tech - Updated starting technologies. It now includes the historic light tanks they had, as well as armored cars, Sonar 1 (hydrophones), & steelworks.
 
-## Ethiopia
+## Ethiopia - By Blood Alone
 * Heavy updates to most focuses.
   * Economic branch now requires a lot less time & has better rewards, including more factories.
     * Adapt and Improve & Increased Factory Output are no longer mutually exclusive.
@@ -192,8 +195,11 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
     * The Common Soldier is far more effective, offering better conscription bonuses.
     * University of Addis Ababa gives a much more substantial relief of reduced research speed.
     * Added a new focus for air: Professional Training Program. This allows you to finish removing debuffs, & actually gain some decent buffs.
+    * Removed mutual exclusivity with Promote the War Heroes.
+    * Extended & enhanced the naval micro branch.
   * Italian Cooperative/Fascist branch has mostly reduced focus times.
 * Now gets War Economy at game start.
+* Now gets Limited Exports at game start.
 * Added new prospecting decisions for Ethiopian states - These primarily target resources that were known about, but were never developed at the time.
   * Newly excavatable resources: Steel, Chromium, Tungsten, Coal, & Aluminum - All based on historic mineral deposits.
   * Sidamo rubber now gives 16 instead of just 6, & can be expanded further.
@@ -204,3 +210,13 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Regular infantry now starts with full equipment & slightly higher experience.
 * Substantially strengthened communist anti-colonialism decisions - The idea was good, but Paradox's implementation was awful.
 * Encourage Local Development's random events were 150 days minimum between triggers, with the potential of closer to every 200 days, for pitiful effects. This has been changed to every 60 - 75 days in range.
+* Improved several advisors.
+  * Japanizer - Can now be accessed under any ideology (better fitting with Japanese Anarcho-Communism), & has much better buffs.
+  * Patroness of the Red Cross - Now adds casualty trickleback & experienced soldier loss buffs.
+  * Minister of the Interior (Abebe Aregai's version) now provides political power gain, as well as better surrender limit, construction speed, & enemy operative detection.
+  * Alemework Beyene can now be hired as an advisor (so long as you're not fascist & he's not country leader).
+* Horn of Africa decision now also cores Socotra.
+* Reworked Balance of Power.
+  * Mesafint vs. Mekwanint - Both sides are less harsh now. Mesafint is now more focused on simple bonuses for your army & factory output, while Mekwanint is more focused on political power, construction, & research speed. No more harsh debuffs against building slots, recruitable population, etc.
+  * Decisions to grant more influence to one side or the other now only costs political power gain (at a higher rate), instead of stability.
+  * Anarchist vs Communist - Completely reworked to be unique from the Mesafint vs. Mekwanint.
