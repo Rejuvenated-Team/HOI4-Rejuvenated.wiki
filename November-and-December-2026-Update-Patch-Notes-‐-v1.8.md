@@ -220,3 +220,4 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Mesafint vs. Mekwanint - Both sides are less harsh now. Mesafint is now more focused on simple bonuses for your army & factory output, while Mekwanint is more focused on political power, construction, & research speed. No more harsh debuffs against building slots, recruitable population, etc.
   * Decisions to grant more influence to one side or the other now only costs political power gain (at a higher rate), instead of stability.
   * Anarchist vs Communist - Completely reworked to be unique from the Mesafint vs. Mekwanint.
+  * Removed State Modifiers altogether - They weren't well implemented. They've been added as regular modifiers now.
