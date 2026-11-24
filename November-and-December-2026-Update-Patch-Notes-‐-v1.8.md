@@ -199,4 +199,8 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Sidamo rubber now gives 16 instead of just 6, & can be expanded further.
 * Starting idea "Conservative High Command" no longer debuffs research speed.
 * Now has some starting Chromium in Welaga (gold proxy).
-* Added an extra military factory to Shewa, along with 2 base steel (strictly for gameplay).
+* Added an extra military factory to Shewa, along with 5 base steel between Shewa & Gambella (strictly for gameplay).
+* Strengthened base infantry divisions & mountaineers, & added some additional starting divisions (in an attempt to make Ethiopia more survivable).
+  * Regular infantry now starts with full equipment & slightly higher experience.
+* Substantially strengthened communist anti-colonialism decisions - The idea was good, but Paradox's implementation was awful.
+* Encourage Local Development's random events were 150 days minimum between triggers, with the potential of closer to every 200 days, for pitiful effects. This has been changed to every 60 - 75 days in range.
