@@ -30,6 +30,11 @@
 * Minor Swiss enhancements - States, some fortifications that were missing, starting techs, & a few focus tweaks. More is on the way, but it's going to take me time to un-spaghetti this mess that Paradox made.
 * Pan Tai Empire is now properly formable.
 * Ground Support chiefs now additionally grant a bit of bonus damage against enemy units via CAS.
+* Halved naval invasion preparation days, making them a bit closer to what they used to be.
+* Increased fleet size penalties slightly, to help mitigate deathstacks (this should especially help against large AI alliances with massive naval power).
+* Fixed various localization errors.
+* A few more tweaks to the USA, as well as correcting some ideas that didn't give immediate effects.
+  * Added a new focus for the communist USA for intelligence bonuses.
 
 
 ## State Changes
@@ -125,6 +130,26 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Reinforced Electrical Grids now provide a +30% construction speed bonus to buildings in the state (to make this more useful given this mod's significant adjustments to coal).
 * Slightly reduced aluminum cost for small airframes (to better help smaller nations with more limited resources).
 * Modern Small Airframe II now provides a properly functional air frame to build.
+* Buffed Anechoic Tiles:
+  * Reduced rubber costs for research from 12 -> 6.
+  * One of the iterations now grants a bonus 10% reduction to visibility, instead of 5%.
+  * Now grants a base -40% visibility, to better compensate for the +25% production cost.
+* Submarine IV Has higher speed than III, now.
+* Buffed Cruiser Submarine to be a bit more on-par with Submarine III, with a few advantages, primarily in HP.
+* Superheavy Battleship 2 base-game armor value fixed (has no real effect atm, sadly). Heavily reduced IC (way overboard).
+  * Note: SHBS 2 isn't available ordinarily just yet. Working on an implementation.
+* Slightly buffed some battleship stats (Superheavy 2, Modern, & IV).
+* Buffed Superheavy armoring for ships, in an attempt to make them more worthwhile.
+* Fleet Submarine given a nice HP buff.
+* Midget submarines have substantially lower visibility now, to compensate for horrible stats otherwise.
+* Modern Battleships now have worthwhile advantages over Battleship IV.
+* Nuclear Submarine now has much better stats than Submarine IV, warranting the research.
+* Added anti-air slots for submarines (starting with Submarine II, excluding Midget). Many submarines used anti-air in the war, & I want to test to see how this works. (Might make a separate module for subs.)
+* Nuclear sub engines now give +100% range like other nuclear engines.
+* Adjusted destroyer base stats to give proper advantages to more modern hulls.
+* Fixed base-game cruiser speed issues & gave small buffs to Cruiser IV variants over III.
+* Ice Carriers now have a significant HP & dominance advantage over other carriers, to better justify their existence.
+* Modern Carriers have increased speed now.
 
 
 ## Soviet Updates
