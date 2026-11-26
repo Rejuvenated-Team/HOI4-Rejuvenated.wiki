@@ -9,7 +9,7 @@
 
 
 ## General + Minor Changes & Fixes
-* Updated some hidden content!
+* Updated & fixed some hidden content!
 * Increased supply range from hubs.
 * Reworked numerous focus times + rewards for Japan. Many times were excessive for poor rewards.
   * This is primarily centered around the economic + historic/fascist branches.
@@ -210,7 +210,11 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
 * Strengthened base infantry divisions & mountaineers, & added some additional starting divisions (in an attempt to make Ethiopia more survivable).
   * Regular infantry now starts with full equipment & slightly higher experience.
 * Substantially strengthened communist anti-colonialism decisions - The idea was good, but Paradox's implementation was awful.
-* Encourage Local Development's random events were 150 days minimum between triggers, with the potential of closer to every 200 days, for pitiful effects. This has been changed to every 60 - 75 days in range.
+  * Also reduced some costs & removed negative impact if you refuse to go to war with a major power over them refusing to cease a war with a broken-away state.
+  * Substantially reduced factory output debuff from taking these decisions.
+  * Now only costs 25 pp to demand peace. Overlord country is now 3x more likely to accept peace.
+* Encourage Local Development's random events were 150 days minimum between triggers, with the potential of closer to every 200 days, for pitiful effects. This has been changed to every 40 - 55 days in range.
+  * Political power cost of one of the events has been greatly reduced from 150 -> 25.
 * Improved several advisors.
   * Japanizer - Can now be accessed under any ideology (better fitting with Japanese Anarcho-Communism), & has much better buffs.
   * Patroness of the Red Cross - Now adds casualty trickleback & experienced soldier loss buffs.
@@ -227,3 +231,4 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Anarchist vs Communist - Completely reworked to be unique from the Mesafint vs. Mekwanint.
   * Removed State Modifiers altogether - They weren't well implemented. They've been added as regular modifiers now.
 * Replaced Flames Across the Sea decisions (worthless & outdated) with an idea instead.
+* Improve the Horn of Africa decisions no longer wipe out 50% of your construction speed while active, much less for only 1 infrastructure or a basic railway.
