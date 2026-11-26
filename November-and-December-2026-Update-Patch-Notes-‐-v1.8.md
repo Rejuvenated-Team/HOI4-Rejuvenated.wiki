@@ -4,7 +4,7 @@
 * Tech + Unit Adjustments - Read below for details. Tech & Unit adjustments are an ongoing WIP as I continue to tweak & playtest.
 * Updates to Land Doctrines + All Doctrinal Spirits - Most spirits have been given better effects. Land doctrine is now better accounting for cavalry & armored cars. Some sub-doctrines are also a bit better overall now.
 * Romanian Partial Overhaul - Did some nice work to overhaul Romania's extremely outdated (now base-game) focus tree & updated some other content - Check below for details.
-* Ethiopian Updates - Read about it below. Made some nice QoL improvements!
+* Ethiopian Overhaul (BBA) - Read about it below. Made lots of nice QoL improvements!
 
 
 
@@ -216,9 +216,14 @@ Note: Army branch & more political work is still in progress. Got a bit busy & m
   * Patroness of the Red Cross - Now adds casualty trickleback & experienced soldier loss buffs.
   * Minister of the Interior (Abebe Aregai's version) now provides political power gain, as well as better surrender limit, construction speed, & enemy operative detection.
   * Alemework Beyene can now be hired as an advisor (so long as you're not fascist & he's not country leader).
+  * International Anarchist - Reworked effects. Removed useless stuff like request lend-lease tension limit & ideology drift defense. Now has weekly manpower bonus alongside a recruitable population bonus.
+  * Anti-Union Pure Anarchist - Heavily boosted free repair speed.
+  * Transnational Anarchist - Now grants resistance decay speed bonus, as well as reduced garrison damage + requirements. +5% building slots buff removed (basically worthless).
+  * Black Cross Anarchist - Reduced stability debuff. Increased conscription & communism support. Swapped war support with a weekly boost, as well as a boost against combat casualties.
 * Horn of Africa decision now also cores Socotra.
 * Reworked Balance of Power.
   * Mesafint vs. Mekwanint - Both sides are less harsh now. Mesafint is now more focused on simple bonuses for your army & factory output, while Mekwanint is more focused on political power, construction, & research speed. No more harsh debuffs against building slots, recruitable population, etc.
   * Decisions to grant more influence to one side or the other now only costs political power gain (at a higher rate), instead of stability.
   * Anarchist vs Communist - Completely reworked to be unique from the Mesafint vs. Mekwanint.
   * Removed State Modifiers altogether - They weren't well implemented. They've been added as regular modifiers now.
+* Replaced Flames Across the Sea decisions (worthless & outdated) with an idea instead.
