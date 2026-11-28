@@ -30,11 +30,14 @@
 * Minor Swiss enhancements - States, some fortifications that were missing, starting techs, & a few focus tweaks. More is on the way, but it's going to take me time to un-spaghetti this mess that Paradox made.
 * Pan Tai Empire is now properly formable.
 * Ground Support chiefs now additionally grant a bit of bonus damage against enemy units via CAS.
-* Halved naval invasion preparation days, making them a bit closer to what they used to be.
+* Naval Invasion prep time has been reduced a bit, to be closer to old times.
 * Increased fleet size penalties slightly, to help mitigate deathstacks (this should especially help against large AI alliances with massive naval power).
 * Fixed various localization errors.
 * A few more tweaks to the USA, as well as correcting some ideas that didn't give immediate effects.
   * Added a new focus for the communist USA for intelligence bonuses.
+  * Fixed Research Cooperation - Was always adding the SOV tag to research sharing when completed. Also was being bypassed if at war with the Soviets/Russia, or if they didn't exist.
+  * Can now get Civilian Economy a bit earlier.
+* Civilian Economy now has a smaller penalty to civilian factory construction speed.
 
 
 ## State Changes
@@ -48,8 +51,6 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
   * Various Pacific islands (making the island hopping less painful).
   * Somalia to Socotra
   * Kurzeme to Saaremaa
-  * Chukchi to Chukotka (big gap, but it represents the actual land connection further north that's not visible)
-    * Technical difficulties. Might not make it into release.
 
 * Soviet State Updates:
   * Updated some more region types.
@@ -150,6 +151,7 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Fixed base-game cruiser speed issues & gave small buffs to Cruiser IV variants over III.
 * Ice Carriers now have a significant HP & dominance advantage over other carriers, to better justify their existence.
 * Modern Carriers have increased speed now.
+* Fixed Air-Sea Rockets not properly allowing certain missions & roles.
 
 
 ## Soviet Updates
