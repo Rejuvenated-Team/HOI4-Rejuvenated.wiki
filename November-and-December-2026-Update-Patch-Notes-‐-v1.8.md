@@ -152,6 +152,7 @@ Note: I'm no longer listing every change for every state. I'm just giving a brie
 * Ice Carriers now have a significant HP & dominance advantage over other carriers, to better justify their existence.
 * Modern Carriers have increased speed now.
 * Fixed Air-Sea Rockets not properly allowing certain missions & roles.
+* Small buff to railway guns.
 
 
 ## Soviet Updates
